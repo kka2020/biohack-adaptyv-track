@@ -1,0 +1,2414 @@
+{
+  "active_job_records": [],
+  "approval_history": [
+    {
+      "accepted_jobs": 1,
+      "approval_path": "artifacts/stage3/pilot-live/approval.json",
+      "approval_sha256": "4f63326689b49681c377026e7d154b6c1a815232a8d40da551b6f74d344d70b9",
+      "automatic_retries": 0,
+      "package_id": "STAGE3-BOLTZGEN-PILOT-001",
+      "package_normalized_digest": "22fe549eda23ca378f3e47b20eb482d41e465137885c38afa5efc352344b5687",
+      "package_path": "artifacts/stage3/pilot-preflight/pilot_package.json",
+      "package_sha256": "643c31639cef0da28201c9426ab219fb4e6ea759274ce63a9fe00f1fed89f620",
+      "pre_creation_rejections": 4,
+      "submission_attempts": 5,
+      "user_approval": "Approved exactly five normalized jobs through the interactive question."
+    },
+    {
+      "accepted_jobs": 4,
+      "approval_path": "artifacts/stage3/correction-live/approval.json",
+      "approval_sha256": "0f73230651dea962b2860e9251b6a6ab5d322982449e8d311789acb39364339a",
+      "automatic_retries": 0,
+      "correction": "Removed frameworkInputType only after four pre-creation rejections.",
+      "package_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+      "package_normalized_digest": "957cf5c63daa88c6f75fdf471941448fac9e705fafbf1c61d0486759a51ec288",
+      "package_path": "artifacts/stage3/pilot-correction-1/correction_package.json",
+      "package_sha256": "418a857dfd02f45b8c29a5e3850ba4637d9d2731416cfd4686a6bb08fd78f3f0",
+      "pre_creation_rejections": 0,
+      "submission_attempts": 4,
+      "user_approval": "Approved exactly four corrected BoltzGen requests through the interactive question."
+    },
+    {
+      "accepted_jobs": 1,
+      "approval_path": "artifacts/stage3/bindcraft-default-live/approval.json",
+      "approval_sha256": "cde73e3f99a06c30f3a46f1b73b164968b8e64594af8e8f2c8f62665e9c2be62",
+      "automatic_retries": 0,
+      "package_id": "STAGE3-BINDCRAFT-CORRECTION-002",
+      "package_normalized_digest": "f878503d62cad3541070938612753fbba69e73476e1bdafc6548e79184a88a2a",
+      "package_path": "artifacts/stage3/bindcraft-correction-2/correction_package.json",
+      "package_sha256": "d317327208b99d896e2bc00fa8dd40925e28fdce5df9ec1770a2074532f9338a",
+      "submission_attempts": 1,
+      "user_approval": "Approved exactly one default-filter BindCraft job through the interactive question."
+    },
+    {
+      "accepted_jobs": 0,
+      "approval_path": "artifacts/stage3/fixed-target-live/approval.json",
+      "approval_sha256": "c3a523ad153177654730810e55846d7f51148ba3bcfaaacb2c6ab13c76784eb6",
+      "automatic_retries": 0,
+      "package_id": "STAGE3-FIXED-TARGET-A5-CONTROL-001",
+      "package_normalized_digest": "f40e8776f940918a70f7ff58b2ffdf968ee5f4a72f7bb31f0c67c34663156076",
+      "pre_creation_rejections": 1,
+      "submission_attempts": 1,
+      "user_approval": "Approved one original fixed-target Boltz control; rejected before job creation because predictProteinAffinity was invalid with useBoltzServer=false."
+    },
+    {
+      "accepted_jobs": 1,
+      "approval_path": "artifacts/stage3/fixed-target-correction-live/approval.json",
+      "approval_sha256": "611188e560703ad96e8f32a482f1217d7ce15144701fe6f45e484c1b0f94d649",
+      "automatic_retries": 0,
+      "package_id": "STAGE3-FIXED-TARGET-A5-CORRECTION-001",
+      "package_normalized_digest": "2d6c18aba27a374aa767b39eead713848d0b8dd93382662d27504455ef9b27bb",
+      "pre_creation_rejections": 0,
+      "submission_attempts": 1,
+      "user_approval": "Approved one digest-corrected fixed-target Boltz control after removing only predictProteinAffinity."
+    }
+  ],
+  "background_resume_processes": [],
+  "bindcraft_cap_status": "cancelled_by_user",
+  "boltzgen_result": "20_evaluated_9_rejected_11_hold_none_submission_ready",
+  "candidate_submission_recommended": false,
+  "caveats": [
+    "The contact rule passed, but full atomic pose recovery is not certified and no design expansion is authorized.",
+    "The fixed-target result is one seed and one sample of computational evidence, not measured binding, affinity, specificity, expression, or viral neutralisation.",
+    "The 3D8 245/246/247/248 site is a stronger provisional hypothesis, not an observed atomic 3D8 interface.",
+    "Historical policies, rejected requests, cancelled jobs, and previous manifests are preserved."
+  ],
+  "code_and_test_inventory": [
+    {
+      "bytes": 5108,
+      "path": "config/stage3_fixed_target_control_policy.json",
+      "sha256": "51553e6f6389dd75e6b061284653c719b8146f2003a45d9655c5ddf8291293f3"
+    },
+    {
+      "bytes": 8825,
+      "path": "config/stage3_pilot_policy.json",
+      "sha256": "3aea05609535dd0af694667ac51bb078a72582896c4c060815b0f796768c7361"
+    },
+    {
+      "bytes": 53,
+      "path": "src/stage3/__init__.py",
+      "sha256": "878a07ae80aeb655af0f3dc40b3f9d6cc0d0728e6e12e586cb04645ed33d1dd9"
+    },
+    {
+      "bytes": 19840,
+      "path": "src/stage3/a5_reference.py",
+      "sha256": "16c5fea4300aaaa4c1f01e2628d03862a471697059502927cec1ba9b98b2ce94"
+    },
+    {
+      "bytes": 6173,
+      "path": "src/stage3/archive_inspector.py",
+      "sha256": "e15ed36aadd06ede58db6dff9773861689702e5979b86010dbe617c55d42e545"
+    },
+    {
+      "bytes": 14023,
+      "path": "src/stage3/boltzgen_results.py",
+      "sha256": "4380e8c3469d8406c920f6a556a7d92f2c86aec8b0c1ee571618598eb69ac718"
+    },
+    {
+      "bytes": 20008,
+      "path": "src/stage3/fixed_target_control.py",
+      "sha256": "d5d7d25179596897005b25632e038f7a5806528b85eee218947c54b51649a325"
+    },
+    {
+      "bytes": 16217,
+      "path": "src/stage3/fixed_target_control_review.py",
+      "sha256": "923be4c67dc00be5783c5e4237c57ed93d6aed9dcf6a45858247eafafb2e36fa"
+    },
+    {
+      "bytes": 15552,
+      "path": "src/stage3/live_pilot.py",
+      "sha256": "a7937f1fcd31606e57f4ab5294d1d0048583d8cf001dde775720a0551c170660"
+    },
+    {
+      "bytes": 14372,
+      "path": "src/stage3/offline_reset.py",
+      "sha256": "20a34922b693344822cafba794862267b0725aa8b854d975ede0132bd24a43ac"
+    },
+    {
+      "bytes": 21833,
+      "path": "src/stage3/pilot.py",
+      "sha256": "84c28a1bd99861ca71680397a381f20295376d4c7a7900f3bf2e6d04fd978e57"
+    },
+    {
+      "bytes": 14858,
+      "path": "src/stage3/result_evaluation.py",
+      "sha256": "d376d481fceb1a40031b39615298649e4402b56cd877c7498298fe63e2a53491"
+    },
+    {
+      "bytes": 6038,
+      "path": "tests/test_stage3_a5_reference.py",
+      "sha256": "b479e3d427f4ca52dcaba12ff3dffc3aa88cbc731b10b03353e08cc70499cc2d"
+    },
+    {
+      "bytes": 5378,
+      "path": "tests/test_stage3_archive_inspector.py",
+      "sha256": "da487351af64e38895ae95a376c1d5b3fe976ce8434d94d10ba45279af49e750"
+    },
+    {
+      "bytes": 3480,
+      "path": "tests/test_stage3_boltzgen_results.py",
+      "sha256": "ad07be773fb140640227d1267f5827bcbabec925b922c8247a95e6e394a4dcd1"
+    },
+    {
+      "bytes": 3600,
+      "path": "tests/test_stage3_documentation.py",
+      "sha256": "3be38fa2a135abe2392e4279ac8ad0b9e9249429be1ee0adfea3685b3e039e38"
+    },
+    {
+      "bytes": 13310,
+      "path": "tests/test_stage3_fixed_target_control.py",
+      "sha256": "8835b479e7010a9b9d9e318b99d55e289bf8632bfc4f7990a2aa4ca656508e75"
+    },
+    {
+      "bytes": 4504,
+      "path": "tests/test_stage3_fixed_target_control_review.py",
+      "sha256": "176709c0e9408f40b9596065ea53856c4c760dbfca7338d514aa3e7829c2bb26"
+    },
+    {
+      "bytes": 9457,
+      "path": "tests/test_stage3_live_pilot.py",
+      "sha256": "55b47382e41839eb7548f0442800fd32eef99e4be694df16c8cc10c4a1930f32"
+    },
+    {
+      "bytes": 3261,
+      "path": "tests/test_stage3_offline_reset.py",
+      "sha256": "e6ee50747aac7e1e067bc3698d7ee1fa4c12c50d23940915a22d767d525ea11a"
+    },
+    {
+      "bytes": 8364,
+      "path": "tests/test_stage3_pilot.py",
+      "sha256": "88b59459602705074e2adb44f5b6e3f4051c05ec71056e4b7699c9c4ff7abe88"
+    },
+    {
+      "bytes": 13405,
+      "path": "tests/test_stage3_result_evaluation.py",
+      "sha256": "fde51cb5d1015305b96f70036b39040d27e9cfba89d5b238671396ee69eaf213"
+    }
+  ],
+  "completed_job_records": [
+    {
+      "analysis_path": "artifacts/stage3/a5-msa-review/a5_msa_review.json",
+      "analysis_sha256": "a946a777b3ee2771ee860b7c5752718d33ddb87aa93811578ff2895b05ba617e",
+      "archive_path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip",
+      "archive_sha256": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060",
+      "case_id": "chai_a5_msa_control",
+      "control_passed": false,
+      "interpretation": "MSA improved global confidence but did not recover known A5 pose or any deposited contact pair within 10 angstrom; tags explain the apparent footprint.",
+      "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/live_record.json",
+      "live_record_sha256": "b949d4bf9ef64e11a968a5b1541bc9f011c65c86913bf2b5fb956fb269773787",
+      "request_digest": "46f82097bacc125219f4dfdcad4edee91bdee46adf80cc18bc8964d12306cb58",
+      "terminal_status": "Complete",
+      "timing": {
+        "completed": "2026-11-29 06:40:01",
+        "created": "2026-11-29 06:33:49",
+        "queue_seconds": 213,
+        "runtime_seconds": 159,
+        "started": "2026-11-29 06:37:22"
+      },
+      "type": "chai"
+    },
+    {
+      "case_id": "boltzgen_protein_3d8",
+      "control_passed": false,
+      "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+      "result_review": "artifacts/stage3/result-review/summary.json",
+      "result_review_sha256": "4154a40b075c5e767fb8e1ee8deb7cd06f5de95adf771952355b4cc3951d89d7",
+      "terminal_status": "Complete",
+      "type": "boltzgen"
+    },
+    {
+      "case_id": "boltzgen_protein_a5",
+      "control_passed": false,
+      "job_name": "stage3-gc-bg-protein-a5-fa020360",
+      "result_review": "artifacts/stage3/result-review/summary.json",
+      "result_review_sha256": "4154a40b075c5e767fb8e1ee8deb7cd06f5de95adf771952355b4cc3951d89d7",
+      "terminal_status": "Complete",
+      "type": "boltzgen"
+    },
+    {
+      "case_id": "boltzgen_nanobody_3d8",
+      "control_passed": false,
+      "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+      "result_review": "artifacts/stage3/result-review/summary.json",
+      "result_review_sha256": "4154a40b075c5e767fb8e1ee8deb7cd06f5de95adf771952355b4cc3951d89d7",
+      "terminal_status": "Complete",
+      "type": "boltzgen"
+    },
+    {
+      "case_id": "boltzgen_nanobody_a5",
+      "control_passed": false,
+      "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+      "result_review": "artifacts/stage3/result-review/summary.json",
+      "result_review_sha256": "4154a40b075c5e767fb8e1ee8deb7cd06f5de95adf771952355b4cc3951d89d7",
+      "terminal_status": "Complete",
+      "type": "boltzgen"
+    },
+    {
+      "cancellation": {
+        "batch_status": "Stopped",
+        "child_status_counts": {
+          "Stopped": 10
+        },
+        "local_resume_process_stopped": true,
+        "method": "POST /stop-job",
+        "parent_status": "Stopped",
+        "provider_message": "Stopped 11 job(s) in batch \"stage3-gc-bindcraft-3d8-fa020360\"",
+        "recorded_at": "2026-11-29T07:16:02Z",
+        "requested_by_user": true,
+        "stopped_count": 11
+      },
+      "case_id": "bindcraft_3d8_fallback",
+      "control_passed": false,
+      "handoff": "artifacts/stage3/bindcraft-default-live/handoff.json",
+      "handoff_sha256": "c3110a8e52ba2dd1c45723aaa61c0daa514d46cedbf581523caa46e01877437c",
+      "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+      "live_record": "artifacts/stage3/bindcraft-default-live/cases/bindcraft_3d8_fallback/live_record.json",
+      "live_record_sha256": "dfe4bf183133dbe5633bf1bdd80058ed2a1645a92474196f790baeb0f36e1e1d",
+      "receipt_label": "stage3-gc-bindcraft-3d8-fa020360 batch",
+      "terminal_status": "Stopped",
+      "type": "bindcraft"
+    },
+    {
+      "analysis_path": "artifacts/stage3/fixed-target-review/fixed_target_control_review.json",
+      "analysis_sha256": "f223121542c9e60e13e5b479bb4f1ceea224ac5000604469c30c86f868d3363a",
+      "archive_path": "artifacts/stage3/fixed-target-correction-live/cases/boltz_a5_fixed_target_control/results.zip",
+      "archive_sha256": "2d10f5e5183ea3d5d4d435c0f3f4bca760d7895ff7974758819d1aa417fd2384",
+      "case_id": "boltz_a5_fixed_target_control",
+      "control_passed": true,
+      "full_pose_certified": false,
+      "interpretation": "The contact rule passed, but full atomic pose recovery is not certified and no generation is authorized.",
+      "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+      "live_record": "artifacts/stage3/fixed-target-correction-live/cases/boltz_a5_fixed_target_control/live_record.json",
+      "live_record_sha256": "10cc468c326f70eb1110e757370e29d33eb80d6bae664a4431af793c4d705b6b",
+      "request_digest": "b949e7d638b817acb1957837a2286d0e0b501936b43cf29021d1e03bb12ee021",
+      "terminal_status": "Complete",
+      "timing": {
+        "completed": "2026-11-29 07:48:46",
+        "created": "2026-11-29 07:43:53",
+        "queue_seconds": 217,
+        "runtime_seconds": 76,
+        "started": "2026-11-29 07:47:30"
+      },
+      "type": "boltz"
+    }
+  ],
+  "created_utc": "2026-11-29T08:00:20Z",
+  "documentation_inventory": [
+    {
+      "bytes": 16173,
+      "path": "AGENTS.md",
+      "sha256": "de64bb0b4d74b4d148a2b1fdbd4839b4c2d4daa0b9d70022694e7e272bb897e7"
+    },
+    {
+      "bytes": 11844,
+      "path": "TEAMMATE_HANDOFF.md",
+      "sha256": "1d86e619e12e39c0c503002777f741d56c4c768c143a5afd52a9f50b7d780a95"
+    },
+    {
+      "bytes": 9601,
+      "path": "ROADMAP_STAGE3.md",
+      "sha256": "c244b17a3f54f785d5705088fa6bdd2a7b9af1bcb75f8cb18ed65ceeeebb7bcc"
+    },
+    {
+      "bytes": 5876,
+      "path": "IMPLEMENTATION_HANDOFF.md",
+      "sha256": "6f1ee66886a07e12937ccfe7e9edb785c0c52600f393b612c794d07a1fdddeb0"
+    },
+    {
+      "bytes": 13017,
+      "path": "docs/A5_GUIDED_EVALUATION_STRATEGY.md",
+      "sha256": "5884b58979cca1d925fc0a76430d726c6bd10b5dc9140fa76d912d3f4a7f9446"
+    },
+    {
+      "bytes": 12628,
+      "path": "docs/A5_REFERENCE_PACKAGE_SCHEMA.md",
+      "sha256": "869a3d20b7c92608deea6b0ca0e307a143969b129627c91b96c606dbf6b5f316"
+    },
+    {
+      "bytes": 11369,
+      "path": ".devin/orchestration/stage3/workstreams.json",
+      "sha256": "5227a938a62186d892f931923271d8646ee81092cd765e146103c8680479a463"
+    }
+  ],
+  "fixed_target_control": {
+    "archive_path": "artifacts/stage3/fixed-target-correction-live/cases/boltz_a5_fixed_target_control/results.zip",
+    "archive_sha256": "2d10f5e5183ea3d5d4d435c0f3f4bca760d7895ff7974758819d1aa417fd2384",
+    "confidence_diagnostics": {
+      "complex_plddt": 0.9154305458068848,
+      "confidence_score": 0.8696222305297852,
+      "ipSAE_AB": 0.253356,
+      "ipSAE_BA": 0.224134,
+      "ipSAE_interface": 0.253356,
+      "iptm": 0.6863892078399658,
+      "ptm": 0.7670727968215942
+    },
+    "correction_package": {
+      "path": "artifacts/stage3/fixed-target-correction-1/correction_package.json",
+      "sha256": "f99da44a47181eaf040b103a0c840200404738f4adf7a8ecd0ffe283969c7992"
+    },
+    "correction_revalidation": {
+      "path": "artifacts/stage3/fixed-target-correction-1/revalidation.json",
+      "sha256": "7489906b7c783dac222f1f4e917c76910e321ab0c35df95d2c832ca19255674d"
+    },
+    "custom_gc_template_used": true,
+    "generation_authorized": false,
+    "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+    "live_record": {
+      "path": "artifacts/stage3/fixed-target-correction-live/cases/boltz_a5_fixed_target_control/live_record.json",
+      "sha256": "10cc468c326f70eb1110e757370e29d33eb80d6bae664a4431af793c4d705b6b"
+    },
+    "metrics": {
+      "a5_footprint_target_ca_rmsd_after_global_fit_angstrom": 12.138257026672363,
+      "a5_interface_ca_rmsd_after_target_fit_angstrom": 16.613239288330078,
+      "a5_separate_domain_ca_rmsd_angstrom": {
+        "H": 0.5712364901666188,
+        "L": 0.44557425655957833
+      },
+      "a5_variable_domain_ca_rmsd_after_target_fit_angstrom": 27.746408462524414,
+      "binder_target_heavy_atom_pairs_below_2_angstrom": 0,
+      "deposited_pairs": [
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.897046,
+          "gc_position": 78,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 3.872136499206781,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.741142,
+          "gc_position": 82,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 5.5967790472699095,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "A",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.482337,
+          "gc_position": 82,
+          "predicted_b_position": 229,
+          "predicted_distance_angstrom": 4.19822113039372,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.327097,
+          "gc_position": 83,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 4.001007743563055,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.362496,
+          "gc_position": 84,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 4.01894844440528,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.251664,
+          "gc_position": 85,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 6.285223284817032,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 2.548619,
+          "gc_position": 85,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 7.585515632025504,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.456531,
+          "gc_position": 86,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 4.149112428956529,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.567882,
+          "gc_position": 86,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 5.5143154110024515,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.509122,
+          "gc_position": 94,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 3.2772578844306923,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 2.522934,
+          "gc_position": 95,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 3.290809077914739,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.386831,
+          "gc_position": 95,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 3.844201783618112,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 2.745959,
+          "gc_position": 95,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 3.09187557009701,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "101",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 2.593856,
+          "gc_position": 95,
+          "predicted_b_position": 107,
+          "predicted_distance_angstrom": 2.9128851872654007,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.489409,
+          "gc_position": 97,
+          "predicted_b_position": 57,
+          "predicted_distance_angstrom": 4.410022719996596,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.740368,
+          "gc_position": 97,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 3.602241073126244,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.21137,
+          "gc_position": 97,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 4.189117606517111,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.734134,
+          "gc_position": 98,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 4.795144251066532,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.385261,
+          "gc_position": 100,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.38883813337426,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 2.532864,
+          "gc_position": 100,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 2.6358217497481222,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.979249,
+          "gc_position": 100,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 3.3224314293861523,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.64312,
+          "gc_position": 101,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.7774614595894724,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.727449,
+          "gc_position": 101,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.5357543384206758,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "28",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.22879,
+          "gc_position": 102,
+          "predicted_b_position": 161,
+          "predicted_distance_angstrom": 2.622492221630558,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.922644,
+          "gc_position": 102,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.016580732895842,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.318798,
+          "gc_position": 102,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.079951291473257,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.691542,
+          "gc_position": 102,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.265218653954927,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.537638,
+          "gc_position": 102,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 3.602157964108548,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.454485,
+          "gc_position": 135,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.1749818035890502,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.941374,
+          "gc_position": 135,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 4.402146491334772,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.924837,
+          "gc_position": 137,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.978144555176381,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 2.438045,
+          "gc_position": 137,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 2.9866736013658723,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.382093,
+          "gc_position": 137,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 2.8864089678765095,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.927218,
+          "gc_position": 137,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 3.559977972245588,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.551298,
+          "gc_position": 138,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.3860168400327786,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.189413,
+          "gc_position": 139,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.2391342057745973,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.053453,
+          "gc_position": 139,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 2.9723431526427935,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "67",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.955907,
+          "gc_position": 232,
+          "predicted_b_position": 200,
+          "predicted_distance_angstrom": 2.583274444729525,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "contact_cutoff_angstrom": 4.0,
+          "deposited_distance_angstrom": 3.868495,
+          "gc_position": 234,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 4.339079853853299,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.025489,
+          "gc_position": 78,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 5.142300884617701,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.897046,
+          "gc_position": 78,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 3.872136499206781,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.225771,
+          "gc_position": 82,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 3.8084168197695547,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.741142,
+          "gc_position": 82,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 5.5967790472699095,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "A",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.482337,
+          "gc_position": 82,
+          "predicted_b_position": 229,
+          "predicted_distance_angstrom": 4.19822113039372,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.327097,
+          "gc_position": 83,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 4.001007743563055,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.309842,
+          "gc_position": 84,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 4.352949950352372,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.362496,
+          "gc_position": 84,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 4.01894844440528,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.251664,
+          "gc_position": 85,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 6.285223284817032,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 2.548619,
+          "gc_position": 85,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 7.585515632025504,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "55",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.190321,
+          "gc_position": 85,
+          "predicted_b_position": 62,
+          "predicted_distance_angstrom": 9.310915814906261,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.456531,
+          "gc_position": 86,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 4.149112428956529,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.567882,
+          "gc_position": 86,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 5.5143154110024515,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.015477,
+          "gc_position": 86,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 5.6887423332351315,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.418778,
+          "gc_position": 93,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 4.459349933893077,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.24952,
+          "gc_position": 94,
+          "predicted_b_position": 36,
+          "predicted_distance_angstrom": 3.355790955845214,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.404698,
+          "gc_position": 94,
+          "predicted_b_position": 37,
+          "predicted_distance_angstrom": 2.5350901612255496,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.509122,
+          "gc_position": 94,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 3.2772578844306923,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 2.522934,
+          "gc_position": 95,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 3.290809077914739,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.386831,
+          "gc_position": 95,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 3.844201783618112,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 2.745959,
+          "gc_position": 95,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 3.09187557009701,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "101",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 2.593856,
+          "gc_position": 95,
+          "predicted_b_position": 107,
+          "predicted_distance_angstrom": 2.9128851872654007,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.120934,
+          "gc_position": 96,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 2.790132515982965,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.327818,
+          "gc_position": 96,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 3.8359179639836163,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.320893,
+          "gc_position": 96,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 5.273627965997607,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.137641,
+          "gc_position": 97,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 4.082462737878835,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.489409,
+          "gc_position": 97,
+          "predicted_b_position": 57,
+          "predicted_distance_angstrom": 4.410022719996596,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.740368,
+          "gc_position": 97,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 3.602241073126244,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.21137,
+          "gc_position": 97,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 4.189117606517111,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.734134,
+          "gc_position": 98,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 4.795144251066532,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.385261,
+          "gc_position": 100,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.38883813337426,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 2.532864,
+          "gc_position": 100,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 2.6358217497481222,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.292543,
+          "gc_position": 100,
+          "predicted_b_position": 167,
+          "predicted_distance_angstrom": 4.484511765255224,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.979249,
+          "gc_position": 100,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 3.3224314293861523,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.64312,
+          "gc_position": 101,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.7774614595894724,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.727449,
+          "gc_position": 101,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.5357543384206758,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.354468,
+          "gc_position": 101,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 3.893672412108026,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "28",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.22879,
+          "gc_position": 102,
+          "predicted_b_position": 161,
+          "predicted_distance_angstrom": 2.622492221630558,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.922644,
+          "gc_position": 102,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.016580732895842,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.318798,
+          "gc_position": 102,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.079951291473257,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.691542,
+          "gc_position": 102,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.265218653954927,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.537638,
+          "gc_position": 102,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 3.602157964108548,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "66",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.191875,
+          "gc_position": 102,
+          "predicted_b_position": 199,
+          "predicted_distance_angstrom": 3.6557446387605945,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.454485,
+          "gc_position": 135,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.1749818035890502,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.941374,
+          "gc_position": 135,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 4.402146491334772,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.088191,
+          "gc_position": 136,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 4.182384319787471,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.924837,
+          "gc_position": 137,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.978144555176381,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 2.438045,
+          "gc_position": 137,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 2.9866736013658723,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "92",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.361918,
+          "gc_position": 137,
+          "predicted_b_position": 225,
+          "predicted_distance_angstrom": 4.532040804309898,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.382093,
+          "gc_position": 137,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 2.8864089678765095,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.371904,
+          "gc_position": 137,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 2.998135966889326,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.927218,
+          "gc_position": 137,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 3.559977972245588,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.551298,
+          "gc_position": 138,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.3860168400327786,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.35635,
+          "gc_position": 138,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 3.61627834151127,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.189413,
+          "gc_position": 139,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.2391342057745973,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.053453,
+          "gc_position": 139,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 2.9723431526427935,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.18835,
+          "gc_position": 141,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.7251388947275244,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "67",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.955907,
+          "gc_position": 232,
+          "predicted_b_position": 200,
+          "predicted_distance_angstrom": 2.583274444729525,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 3.868495,
+          "gc_position": 234,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 4.339079853853299,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.290583,
+          "gc_position": 235,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.187157482986662,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "contact_cutoff_angstrom": 4.5,
+          "deposited_distance_angstrom": 4.267361,
+          "gc_position": 235,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 4.366779196768442,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.025489,
+          "gc_position": 78,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 5.142300884617701,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.897046,
+          "gc_position": 78,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 3.872136499206781,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.225771,
+          "gc_position": 82,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 3.8084168197695547,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.741142,
+          "gc_position": 82,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 5.5967790472699095,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "A",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.482337,
+          "gc_position": 82,
+          "predicted_b_position": 229,
+          "predicted_distance_angstrom": 4.19822113039372,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.327097,
+          "gc_position": 83,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 4.001007743563055,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.309842,
+          "gc_position": 84,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 4.352949950352372,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.362496,
+          "gc_position": 84,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 4.01894844440528,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.251664,
+          "gc_position": 85,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 6.285223284817032,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 2.548619,
+          "gc_position": 85,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 7.585515632025504,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "55",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.190321,
+          "gc_position": 85,
+          "predicted_b_position": 62,
+          "predicted_distance_angstrom": 9.310915814906261,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.456531,
+          "gc_position": 86,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 4.149112428956529,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.567882,
+          "gc_position": 86,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 5.5143154110024515,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.641142,
+          "gc_position": 86,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 5.625251181683201,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.015477,
+          "gc_position": 86,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 5.6887423332351315,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.418778,
+          "gc_position": 93,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 4.459349933893077,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.24952,
+          "gc_position": 94,
+          "predicted_b_position": 36,
+          "predicted_distance_angstrom": 3.355790955845214,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.404698,
+          "gc_position": 94,
+          "predicted_b_position": 37,
+          "predicted_distance_angstrom": 2.5350901612255496,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.951236,
+          "gc_position": 94,
+          "predicted_b_position": 38,
+          "predicted_distance_angstrom": 3.4377645877376266,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.509122,
+          "gc_position": 94,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 3.2772578844306923,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.859611,
+          "gc_position": 94,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 3.746207223337359,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 2.522934,
+          "gc_position": 95,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 3.290809077914739,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.386831,
+          "gc_position": 95,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 3.844201783618112,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 2.745959,
+          "gc_position": 95,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 3.09187557009701,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "101",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 2.593856,
+          "gc_position": 95,
+          "predicted_b_position": 107,
+          "predicted_distance_angstrom": 2.9128851872654007,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.120934,
+          "gc_position": 96,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 2.790132515982965,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.327818,
+          "gc_position": 96,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 3.8359179639836163,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.320893,
+          "gc_position": 96,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 5.273627965997607,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.137641,
+          "gc_position": 97,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 4.082462737878835,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.489409,
+          "gc_position": 97,
+          "predicted_b_position": 57,
+          "predicted_distance_angstrom": 4.410022719996596,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.740368,
+          "gc_position": 97,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 3.602241073126244,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.21137,
+          "gc_position": 97,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 4.189117606517111,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.734134,
+          "gc_position": 98,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 4.795144251066532,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.969715,
+          "gc_position": 98,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 5.41615390915041,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.591687,
+          "gc_position": 100,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 4.6323277252271415,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.385261,
+          "gc_position": 100,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.38883813337426,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 2.532864,
+          "gc_position": 100,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 2.6358217497481222,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.292543,
+          "gc_position": 100,
+          "predicted_b_position": 167,
+          "predicted_distance_angstrom": 4.484511765255224,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.792231,
+          "gc_position": 100,
+          "predicted_b_position": 183,
+          "predicted_distance_angstrom": 5.295561675801174,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.979249,
+          "gc_position": 100,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 3.3224314293861523,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.64312,
+          "gc_position": 101,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.7774614595894724,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.727449,
+          "gc_position": 101,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.5357543384206758,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.354468,
+          "gc_position": 101,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 3.893672412108026,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "28",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.22879,
+          "gc_position": 102,
+          "predicted_b_position": 161,
+          "predicted_distance_angstrom": 2.622492221630558,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.922644,
+          "gc_position": 102,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.016580732895842,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.318798,
+          "gc_position": 102,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.079951291473257,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.691542,
+          "gc_position": 102,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.265218653954927,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.537638,
+          "gc_position": 102,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 3.602157964108548,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "66",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.191875,
+          "gc_position": 102,
+          "predicted_b_position": 199,
+          "predicted_distance_angstrom": 3.6557446387605945,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "68",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.577904,
+          "gc_position": 102,
+          "predicted_b_position": 201,
+          "predicted_distance_angstrom": 4.958011903596006,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.454485,
+          "gc_position": 135,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 3.1749818035890502,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.89212,
+          "gc_position": 135,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 5.08184974883068,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.941374,
+          "gc_position": 135,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 4.402146491334772,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.088191,
+          "gc_position": 136,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 4.182384319787471,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.924837,
+          "gc_position": 137,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.978144555176381,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 2.438045,
+          "gc_position": 137,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 2.9866736013658723,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "92",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.361918,
+          "gc_position": 137,
+          "predicted_b_position": 225,
+          "predicted_distance_angstrom": 4.532040804309898,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.382093,
+          "gc_position": 137,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 2.8864089678765095,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.371904,
+          "gc_position": 137,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 2.998135966889326,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.927218,
+          "gc_position": 137,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 3.559977972245588,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.551298,
+          "gc_position": 138,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 3.3860168400327786,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.35635,
+          "gc_position": 138,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 3.61627834151127,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.189413,
+          "gc_position": 139,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.2391342057745973,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.053453,
+          "gc_position": 139,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 2.9723431526427935,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.18835,
+          "gc_position": 141,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.7251388947275244,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "66",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.936355,
+          "gc_position": 232,
+          "predicted_b_position": 199,
+          "predicted_distance_angstrom": 4.7628151997210635,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "67",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.955907,
+          "gc_position": 232,
+          "predicted_b_position": 200,
+          "predicted_distance_angstrom": 2.583274444729525,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "68",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.549922,
+          "gc_position": 232,
+          "predicted_b_position": 201,
+          "predicted_distance_angstrom": 3.2052863562506415,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.68451,
+          "gc_position": 233,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 5.430749606189254,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 3.868495,
+          "gc_position": 234,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 4.339079853853299,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.290583,
+          "gc_position": 235,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 3.187157482986662,
+          "recovered_within_deposited_cutoff": true
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.703107,
+          "gc_position": 235,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 5.324344199625362,
+          "recovered_within_deposited_cutoff": false
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "contact_cutoff_angstrom": 5.0,
+          "deposited_distance_angstrom": 4.267361,
+          "gc_position": 235,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 4.366779196768442,
+          "recovered_within_deposited_cutoff": true
+        }
+      ],
+      "deposited_pairs_recovered_within_deposited_cutoff": 136,
+      "hotspots": [
+        {
+          "gc_position": 85,
+          "nearest_variable_domain_distance_angstrom": 6.285223284817032,
+          "within_5_angstrom": false
+        },
+        {
+          "gc_position": 86,
+          "nearest_variable_domain_distance_angstrom": 4.149112428956529,
+          "within_5_angstrom": true
+        },
+        {
+          "gc_position": 94,
+          "nearest_variable_domain_distance_angstrom": 2.5350901612255496,
+          "within_5_angstrom": true
+        },
+        {
+          "gc_position": 95,
+          "nearest_variable_domain_distance_angstrom": 2.9128851872654007,
+          "within_5_angstrom": true
+        },
+        {
+          "gc_position": 97,
+          "nearest_variable_domain_distance_angstrom": 3.602241073126244,
+          "within_5_angstrom": true
+        },
+        {
+          "gc_position": 100,
+          "nearest_variable_domain_distance_angstrom": 2.6358217497481222,
+          "within_5_angstrom": true
+        }
+      ],
+      "hotspots_with_variable_domain_contact_within_5_angstrom": 5,
+      "recovery_by_cutoff": {
+        "4.0": {
+          "pair_count": 39,
+          "recovered_count": 26
+        },
+        "4.5": {
+          "pair_count": 61,
+          "recovered_count": 51
+        },
+        "5.0": {
+          "pair_count": 73,
+          "recovered_count": 59
+        }
+      },
+      "target_global_ca_rmsd_angstrom": 19.88245036849531
+    },
+    "original_rejection": {
+      "path": "artifacts/stage3/fixed-target-live/cases/boltz_a5_fixed_target_control/live_record.json",
+      "sha256": "ed7d237267a802c5eb1c773920fb896ecbde22933e7c597461319a1ce7305ce3"
+    },
+    "policy": {
+      "path": "config/stage3_fixed_target_control_policy.json",
+      "sha256": "51553e6f6389dd75e6b061284653c719b8146f2003a45d9655c5ddf8291293f3"
+    },
+    "pre_upload_validation": {
+      "path": "artifacts/stage3/fixed-target-preflight/pre-upload/validation.json",
+      "sha256": "767a101e88429f92a669ed5276abbf78a9dc6039fd091e48f10d8763b8b1b534"
+    },
+    "preflight_package": {
+      "path": "artifacts/stage3/fixed-target-preflight/preflight_package.json",
+      "sha256": "32f8de4a9381e6d68da4d33b2b8a33e09e27e299bcd1564c80b54229c3c6d707"
+    },
+    "request_digest": "b949e7d638b817acb1957837a2286d0e0b501936b43cf29021d1e03bb12ee021",
+    "review": {
+      "path": "artifacts/stage3/fixed-target-review/fixed_target_control_review.json",
+      "sha256": "f223121542c9e60e13e5b479bb4f1ceea224ac5000604469c30c86f868d3363a"
+    },
+    "status": "contact_rule_passed_full_pose_uncertified",
+    "upload": {
+      "path": "artifacts/stage3/fixed-target-preflight/upload.json",
+      "sha256": "568e02c771ac5171ea047db1a44fc814ad58ebbe57e7c854a2581a5565af912f"
+    }
+  },
+  "generation_authorized": false,
+  "offline_reset": {
+    "a5_reference_reset": {
+      "path": "artifacts/stage3/a5-reference-reset/integration_summary.json",
+      "sha256": "d5fddae12df847acaed9b089b44b7b7d51d5e95e14ec45bff2b7a8b0dc802a6b"
+    },
+    "boltzgen_reset_review": {
+      "path": "artifacts/stage3/result-review-reset/summary.json",
+      "sha256": "6c34e24e970af7371d51b8933cef98a206be8717e2cf474bfa46480ab54fd51b"
+    },
+    "c237_disulfide_partner": 103,
+    "historical_3d8_hotspots_preserved": [
+      234,
+      235,
+      237
+    ],
+    "reset_3d8_hotspots": [
+      245,
+      246,
+      247,
+      248
+    ],
+    "target_pdb": {
+      "path": "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb",
+      "sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0"
+    },
+    "target_reset": {
+      "path": "artifacts/stage3/offline-reset/target_reset.json",
+      "sha256": "ddc851cc7ff262af7b2922423702824e784982b7c9a0962afe6637e0087c843b"
+    }
+  },
+  "previous_manifest": {
+    "path": "artifacts/stage3/manifests/session-2026-11-29T07-16-23Z.json",
+    "sha256": "382c5a1097443d9623230a677a4f8894769e1398feb9a4df6deec3d814d8d74d"
+  },
+  "schema_version": 1,
+  "source_digests": {
+    "artifacts/stage3/a5-reference-reset/integration_summary.json": "d5fddae12df847acaed9b089b44b7b7d51d5e95e14ec45bff2b7a8b0dc802a6b",
+    "artifacts/stage3/fixed-target-correction-1/correction_package.json": "f99da44a47181eaf040b103a0c840200404738f4adf7a8ecd0ffe283969c7992",
+    "artifacts/stage3/fixed-target-correction-1/revalidation.json": "7489906b7c783dac222f1f4e917c76910e321ab0c35df95d2c832ca19255674d",
+    "artifacts/stage3/fixed-target-correction-live/live_status.json": "eb0bc12f5093dadcd525361c304c27ffc4248902643c9b8b6a670a09a28e4c83",
+    "artifacts/stage3/fixed-target-live/cases/boltz_a5_fixed_target_control/live_record.json": "ed7d237267a802c5eb1c773920fb896ecbde22933e7c597461319a1ce7305ce3",
+    "artifacts/stage3/fixed-target-preflight/pre-upload/validation.json": "767a101e88429f92a669ed5276abbf78a9dc6039fd091e48f10d8763b8b1b534",
+    "artifacts/stage3/fixed-target-preflight/preflight_package.json": "32f8de4a9381e6d68da4d33b2b8a33e09e27e299bcd1564c80b54229c3c6d707",
+    "artifacts/stage3/fixed-target-preflight/upload.json": "568e02c771ac5171ea047db1a44fc814ad58ebbe57e7c854a2581a5565af912f",
+    "artifacts/stage3/fixed-target-review/fixed_target_control_review.json": "f223121542c9e60e13e5b479bb4f1ceea224ac5000604469c30c86f868d3363a",
+    "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+    "artifacts/stage3/offline-reset/target_reset.json": "ddc851cc7ff262af7b2922423702824e784982b7c9a0962afe6637e0087c843b",
+    "artifacts/stage3/result-review-reset/summary.json": "6c34e24e970af7371d51b8933cef98a206be8717e2cf474bfa46480ab54fd51b",
+    "config/stage3_fixed_target_control_policy.json": "51553e6f6389dd75e6b061284653c719b8146f2003a45d9655c5ddf8291293f3",
+    "config/stage3_pilot_policy.json": "3aea05609535dd0af694667ac51bb078a72582896c4c060815b0f796768c7361"
+  },
+  "status": "contact_rule_passed_full_pose_uncertified_no_generation",
+  "submission_ready_sequences": 0,
+  "successor_review_required": true,
+  "verification": {
+    "compileall": "passed",
+    "documentation_tests_added": true,
+    "full_repository_tests": "222/222 passed",
+    "pip_check": "passed",
+    "stage1_audit": "passed"
+  }
+}

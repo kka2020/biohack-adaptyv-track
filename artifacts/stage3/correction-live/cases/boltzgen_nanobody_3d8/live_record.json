@@ -1,0 +1,654 @@
+{
+  "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+  "cap": {
+    "scope": "One bounded BoltzGen pilot with five raw designs and two final designs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "case_id": "boltzgen_nanobody_3d8",
+  "ending_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 10,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 5,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 10
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.99,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 0.7,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 0.99
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-11-29T06:49:55Z",
+  "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+  "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+  "live_record_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/live_record.json",
+  "live_submitted": true,
+  "normalized_settings_redacted": {
+    "binderType": "de-novo-nanobody",
+    "bindingSite": {
+      "A": "234 235 237"
+    },
+    "budget": 2,
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "filterBindingSite": true,
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "<account>/target_5LJY_gc.pdb"
+  },
+  "output_inventory": {
+    "archive_bytes": 5387344,
+    "archive_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/results.zip",
+    "archive_sha256": "a4a24ee68677a9e85743b8de7bcede5a4af0f673d54e4c5cb9fa65155aa886ef",
+    "files": [
+      {
+        "bytes": 305,
+        "compressed_bytes": 150,
+        "name": "design_spec.yaml",
+        "sha256": "038170d219f6154e9ac3b8c2f02317545a2b453f2bf05e323d44a9669d32b83d"
+      },
+      {
+        "bytes": 324841,
+        "compressed_bytes": 86198,
+        "name": "design_spec.cif",
+        "sha256": "bea6ce4926b75f563673d4134f8c1ee02bc53155d795cf2e1371d8c8ee756c32"
+      },
+      {
+        "bytes": 282,
+        "compressed_bytes": 99,
+        "name": "steps.yaml",
+        "sha256": "fe5330a476261836dde8dd109ef362c608bfe1b8672b45bdda62bda88a0bd835"
+      },
+      {
+        "bytes": 20038,
+        "compressed_bytes": 3408,
+        "name": "output.log",
+        "sha256": "5c1a334b7ea4d4d1a651b05e8e3521886e5151dd06181236c290c55f6898b86c"
+      },
+      {
+        "bytes": 305946,
+        "compressed_bytes": 65776,
+        "name": "design_spec.pdb",
+        "sha256": "b9c97cc73e5bcff8ed774153a868d4cb8a89b3e7fdc1ddde74808a49c597f834"
+      },
+      {
+        "bytes": 616,
+        "compressed_bytes": 332,
+        "name": "settings.json",
+        "sha256": "b02dd99b76667cbbbdf4899fef695a5462ac72b274f84ecf76b2d60c6e131518"
+      },
+      {
+        "bytes": 2744,
+        "compressed_bytes": 1027,
+        "name": "config/design.yaml",
+        "sha256": "2fb7025eb4653776b0e4f2fd0731847a64f22880ef990ee403a0b8149fdf40fc"
+      },
+      {
+        "bytes": 2555,
+        "compressed_bytes": 1057,
+        "name": "config/inverse_folding.yaml",
+        "sha256": "0068514264522afae3ddf12ac4dfc245b48ee685c8c5afc06dc385642424bcbb"
+      },
+      {
+        "bytes": 1845,
+        "compressed_bytes": 779,
+        "name": "config/folding.yaml",
+        "sha256": "84764f6f9c97edbbe9198430321d8f9b6d53bf44ac62f4c20b768b901874aa90"
+      },
+      {
+        "bytes": 1822,
+        "compressed_bytes": 742,
+        "name": "config/analysis.yaml",
+        "sha256": "eb66b6b9a02db45f43c38bbfaf6aae4c4d1b2df074a9d214287cfbbf858fe1bb"
+      },
+      {
+        "bytes": 522,
+        "compressed_bytes": 282,
+        "name": "config/filtering.yaml",
+        "sha256": "e29d4afa5d32ed03110d91becf399f5508a218a57487afe3ac2e706066445c0f"
+      },
+      {
+        "bytes": 337417,
+        "compressed_bytes": 103658,
+        "name": "intermediate_designs/design_spec_0.cif",
+        "sha256": "0bf522a8f4ab415cc9036d2fa6d3b0a1dd39d2177d521397415ca969de946e64"
+      },
+      {
+        "bytes": 1129,
+        "compressed_bytes": 395,
+        "name": "intermediate_designs/design_spec_0.npz",
+        "sha256": "65ab36abe156bea93eecb4a53555274a13847ccccbc0a5e6be1bdcffdca185df"
+      },
+      {
+        "bytes": 334519,
+        "compressed_bytes": 103067,
+        "name": "intermediate_designs/design_spec_1.cif",
+        "sha256": "7ccaae21332fccd11c843efacb31c8c616f90070d5d581478e7e0aa2a30868a1"
+      },
+      {
+        "bytes": 1127,
+        "compressed_bytes": 484,
+        "name": "intermediate_designs/design_spec_1.npz",
+        "sha256": "4fd3c3d776e8f43467201c6cbff0d793dadf7ec8407d045df59ae72f704495ab"
+      },
+      {
+        "bytes": 335300,
+        "compressed_bytes": 103298,
+        "name": "intermediate_designs/design_spec_2.cif",
+        "sha256": "0d028ec338bceff99c005ace9068ecc9685633eadbaed51681e8d8f6e70432a3"
+      },
+      {
+        "bytes": 1128,
+        "compressed_bytes": 399,
+        "name": "intermediate_designs/design_spec_2.npz",
+        "sha256": "d0835cb0f9452c82dc8e116fbd48b5ab5a5564e1527beeed74ef0b600327e10d"
+      },
+      {
+        "bytes": 338635,
+        "compressed_bytes": 103717,
+        "name": "intermediate_designs/design_spec_3.cif",
+        "sha256": "a4c4751febd53bcc395adec2f7af1de1f939196f22a92e2409a65f67a8b77dcc"
+      },
+      {
+        "bytes": 1131,
+        "compressed_bytes": 402,
+        "name": "intermediate_designs/design_spec_3.npz",
+        "sha256": "08e44a87f72b0327e9edbe8e00331b5cf7b031c721a3e3c96fe02b5eec85d9d8"
+      },
+      {
+        "bytes": 329470,
+        "compressed_bytes": 101327,
+        "name": "intermediate_designs/design_spec_4.cif",
+        "sha256": "a9ae4b8827aafda64fe48ca7925f758291a50e7b4496d0e87b3fe79334dc036e"
+      },
+      {
+        "bytes": 1126,
+        "compressed_bytes": 394,
+        "name": "intermediate_designs/design_spec_4.npz",
+        "sha256": "4d431fa2c4cf9685c0abca81a0902fdc9057e5bdab9b9bf9f9ac53c67af12128"
+      },
+      {
+        "bytes": 312021,
+        "compressed_bytes": 66808,
+        "name": "intermediate_designs/design_spec_0.pdb",
+        "sha256": "8101aeb4241136b69cf2af91029c0655977b023a6bc35b8de8dcd31d7aad81c7"
+      },
+      {
+        "bytes": 308781,
+        "compressed_bytes": 66539,
+        "name": "intermediate_designs/design_spec_1.pdb",
+        "sha256": "5011c16c8beccc277a461f31b4c375bad3253fbcefd3072e8c3eb6d317886584"
+      },
+      {
+        "bytes": 312345,
+        "compressed_bytes": 66391,
+        "name": "intermediate_designs/design_spec_3.pdb",
+        "sha256": "f1eaccb0d3ae7e2b252606ec02d547f0810dea1f567f03167120527e09484ad2"
+      },
+      {
+        "bytes": 311292,
+        "compressed_bytes": 66609,
+        "name": "intermediate_designs/design_spec_2.pdb",
+        "sha256": "6b41d57e655cbe6b3884f54aea63724b5b41306f3828d3a74bd44e77551d4792"
+      },
+      {
+        "bytes": 305136,
+        "compressed_bytes": 65162,
+        "name": "intermediate_designs/design_spec_4.pdb",
+        "sha256": "50cd3154d2bcc0d13d8b6677d92065f0f623a2d1edcc04e2433ffdcbd6abda1a"
+      },
+      {
+        "bytes": 4615,
+        "compressed_bytes": 1547,
+        "name": "intermediate_designs/lightning_logs/version_0/hparams.yaml",
+        "sha256": "f5c22b6af6954a9c1b3e7abbca3886f26ad2e869079ca85914d14a16f68d6170"
+      },
+      {
+        "bytes": 334365,
+        "compressed_bytes": 101778,
+        "name": "intermediate_designs_inverse_folded/design_spec_0.cif",
+        "sha256": "412bc7f0c6b8bc50217c77a02f9ddd684c7977b7a40980f5b3dbace76f981967"
+      },
+      {
+        "bytes": 333736,
+        "compressed_bytes": 101938,
+        "name": "intermediate_designs_inverse_folded/design_spec_1.cif",
+        "sha256": "95c2130eb64fd5e36aed7d44ef0da4ee49852c2a6e4fdc4e0fe5bdabcc281d26"
+      },
+      {
+        "bytes": 332779,
+        "compressed_bytes": 101613,
+        "name": "intermediate_designs_inverse_folded/design_spec_2.cif",
+        "sha256": "3cea6eb71ee17060c3cef13f42a6aae887db6a9aedd3a9c56e50d45a0823f7ce"
+      },
+      {
+        "bytes": 336885,
+        "compressed_bytes": 102383,
+        "name": "intermediate_designs_inverse_folded/design_spec_3.cif",
+        "sha256": "61518df6cb403431a69055c0961c3f4604e329e02f45b5468bfd970615a8cb8f"
+      },
+      {
+        "bytes": 327515,
+        "compressed_bytes": 100199,
+        "name": "intermediate_designs_inverse_folded/design_spec_4.cif",
+        "sha256": "fcbe7d9fdcb68520873165906da057acfb330e7ce5cbef8193ca426b28726d66"
+      },
+      {
+        "bytes": 12560,
+        "compressed_bytes": 3133,
+        "name": "intermediate_designs_inverse_folded/aggregate_metrics_analyze.csv",
+        "sha256": "611420eb46e1e218e4f0d3d7072c40829e1946436b4f5de608f8aaa6af8d9ba1"
+      },
+      {
+        "bytes": 5759,
+        "compressed_bytes": 5764,
+        "name": "intermediate_designs_inverse_folded/ca_coords_sequences.pkl.gz",
+        "sha256": "dc222a9b6c5f3ec865734bfb27fe2031c1e4d5f97a97bf1d7d31f367ca12cc50"
+      },
+      {
+        "bytes": 5666,
+        "compressed_bytes": 1269,
+        "name": "intermediate_designs_inverse_folded/per_target_metrics_analyze.csv",
+        "sha256": "3ea602e745faa6a08eb2ec714627e020db5681228783a19af530c08a8ba54ab4"
+      },
+      {
+        "bytes": 312264,
+        "compressed_bytes": 65758,
+        "name": "intermediate_designs_inverse_folded/design_spec_0.pdb",
+        "sha256": "3b31206dff8de6e6f05b1110b11f0727bc118ac310d927466d60eabec9dd8234"
+      },
+      {
+        "bytes": 311049,
+        "compressed_bytes": 66043,
+        "name": "intermediate_designs_inverse_folded/design_spec_1.pdb",
+        "sha256": "88ab57f8dfb14775fbd0cb0c0daba71ba1d8d4197478c3f0b41adcb504bc7d19"
+      },
+      {
+        "bytes": 313317,
+        "compressed_bytes": 65601,
+        "name": "intermediate_designs_inverse_folded/design_spec_3.pdb",
+        "sha256": "aaae32a6130b043ca74d21111d2d902529a7563408bdc5239f0127cb8f51ed0b"
+      },
+      {
+        "bytes": 304488,
+        "compressed_bytes": 64457,
+        "name": "intermediate_designs_inverse_folded/design_spec_4.pdb",
+        "sha256": "f71f21550fed268d5e10c9f3b09a6a47d09d82291c68c9dff3efb443c189102a"
+      },
+      {
+        "bytes": 311454,
+        "compressed_bytes": 65627,
+        "name": "intermediate_designs_inverse_folded/design_spec_2.pdb",
+        "sha256": "2237d896e6489a86839689796ecd6e12bf357b7b378f8836fa681edecd53bd90"
+      },
+      {
+        "bytes": 168972,
+        "compressed_bytes": 23891,
+        "name": "intermediate_designs_inverse_folded/aggregate_metrics_analyze.parquet",
+        "sha256": "99d71dc0afcb0fd472b84fde751e0254a08c148d96b592e81e4d1fd3df125899"
+      },
+      {
+        "bytes": 126559,
+        "compressed_bytes": 14695,
+        "name": "intermediate_designs_inverse_folded/per_target_metrics_analyze.parquet",
+        "sha256": "5b6e16751314c7178d22266755ac4f0a47f86e7dc34f0660497b6418962e1511"
+      },
+      {
+        "bytes": 4364,
+        "compressed_bytes": 1502,
+        "name": "intermediate_designs_inverse_folded/lightning_logs/version_0/hparams.yaml",
+        "sha256": "125c37c76ca97b9ffde4c82384512e3f71cd884f8ade46553377cf740f864253"
+      },
+      {
+        "bytes": 363470,
+        "compressed_bytes": 107622,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.cif",
+        "sha256": "bf51e9f3be955aa008f017c855c2358f919b84dd8daf5e4b7fcfc688edef2995"
+      },
+      {
+        "bytes": 362566,
+        "compressed_bytes": 108604,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.cif",
+        "sha256": "b65d55787c3fe272c0fe4442bd815d81d57ca0c0cccac5544262b9183be7d659"
+      },
+      {
+        "bytes": 362862,
+        "compressed_bytes": 109169,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.cif",
+        "sha256": "d3625d0989c675633301e1b2b73587fecdef4294e044bffd8b4bcb85b3a654a1"
+      },
+      {
+        "bytes": 365792,
+        "compressed_bytes": 109206,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.cif",
+        "sha256": "4012734d5ba2bb0025853a5830d43b4637c8d8da45c19a0fea2c86d5e5ffaf80"
+      },
+      {
+        "bytes": 354696,
+        "compressed_bytes": 105994,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.cif",
+        "sha256": "9658b48740ae1119371bae12f924ce8c66dbb99b74e5e377b9fd9d6836eae696"
+      },
+      {
+        "bytes": 311049,
+        "compressed_bytes": 69425,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.pdb",
+        "sha256": "e1dbae42e7cebc11d30d2351ba395811b8f60af1acff6de73af1aca03435eb07"
+      },
+      {
+        "bytes": 311454,
+        "compressed_bytes": 69521,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.pdb",
+        "sha256": "75cf6f585f508265963e37b7452a6f72b3253afc8d78e58798f7e913bf8d0ae2"
+      },
+      {
+        "bytes": 312264,
+        "compressed_bytes": 69088,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.pdb",
+        "sha256": "3fc841232853d581dddcbbe0e7bb53686217d64632993a10144bdf2500679449"
+      },
+      {
+        "bytes": 304488,
+        "compressed_bytes": 67632,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.pdb",
+        "sha256": "af27b22829ae143e52dd95bd1188c7a44637022a4a78b1481c10cad3f79bf5e8"
+      },
+      {
+        "bytes": 313317,
+        "compressed_bytes": 69721,
+        "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.pdb",
+        "sha256": "e149b7f102d3ac4c25aafe81cd90ea005b62d6ebc8c29f95a563904b5fc0be23"
+      },
+      {
+        "bytes": 2010,
+        "compressed_bytes": 849,
+        "name": "final_ranked_designs/final_designs_metrics_2.csv",
+        "sha256": "2ba1c1af0b4b46385dc636e80f5c6c7f618192b1fd89f339493b48975d1a0511"
+      },
+      {
+        "bytes": 3996,
+        "compressed_bytes": 1451,
+        "name": "final_ranked_designs/all_designs_metrics.csv",
+        "sha256": "5cda6f03ba1f9d3066c198383b333efadd853cad8056809e62911ecb81a1c23d"
+      },
+      {
+        "bytes": 154280,
+        "compressed_bytes": 111116,
+        "name": "final_ranked_designs/results_overview.pdf",
+        "sha256": "84ba8a1d3b1714f4ed1f04f132ce5a2624506452e0190e19d8db3e02316a1708"
+      },
+      {
+        "bytes": 9381,
+        "compressed_bytes": 2300,
+        "name": "final_ranked_designs/final_designs_metrics_2_complete.csv",
+        "sha256": "ef1a0973971931d8ed3915bbe0c18646cbbb92d4f11a8496f3ae573d54ce9fc5"
+      },
+      {
+        "bytes": 14037,
+        "compressed_bytes": 3535,
+        "name": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "sha256": "7559df938f35962504d006f60699d82d145636d3bd98e4b121bd1c7cfbf74f1b"
+      },
+      {
+        "bytes": 29876,
+        "compressed_bytes": 5762,
+        "name": "final_ranked_designs/final_designs_metrics_2.parquet",
+        "sha256": "98f7b5d6e16e9707c99378c93da20293ad1b56a00662af10f172ca01a53e731b"
+      },
+      {
+        "bytes": 30698,
+        "compressed_bytes": 7053,
+        "name": "final_ranked_designs/all_designs_metrics.parquet",
+        "sha256": "8d769d568f5a463193e338d4ff2cceab01fa98d58b5e40132aa3bc28e3ee9f09"
+      },
+      {
+        "bytes": 185667,
+        "compressed_bytes": 23976,
+        "name": "final_ranked_designs/final_designs_metrics_2_complete.parquet",
+        "sha256": "9f9794f8934154c2cd23a5609f3dc6c2b8a52f1f76339030262f51d7a598a60d"
+      },
+      {
+        "bytes": 188050,
+        "compressed_bytes": 27037,
+        "name": "final_ranked_designs/all_designs_metrics_complete.parquet",
+        "sha256": "5391cb92e004bc73b9e081cefd047f184fcd0a68b12c2cb9b26cb03896119bf1"
+      },
+      {
+        "bytes": 354696,
+        "compressed_bytes": 105994,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank0_design_spec_4.cif",
+        "sha256": "9658b48740ae1119371bae12f924ce8c66dbb99b74e5e377b9fd9d6836eae696"
+      },
+      {
+        "bytes": 362862,
+        "compressed_bytes": 109169,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank1_design_spec_2.cif",
+        "sha256": "d3625d0989c675633301e1b2b73587fecdef4294e044bffd8b4bcb85b3a654a1"
+      },
+      {
+        "bytes": 362566,
+        "compressed_bytes": 108604,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank2_design_spec_1.cif",
+        "sha256": "b65d55787c3fe272c0fe4442bd815d81d57ca0c0cccac5544262b9183be7d659"
+      },
+      {
+        "bytes": 365792,
+        "compressed_bytes": 109206,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank3_design_spec_3.cif",
+        "sha256": "4012734d5ba2bb0025853a5830d43b4637c8d8da45c19a0fea2c86d5e5ffaf80"
+      },
+      {
+        "bytes": 363470,
+        "compressed_bytes": 107622,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank4_design_spec_0.cif",
+        "sha256": "bf51e9f3be955aa008f017c855c2358f919b84dd8daf5e4b7fcfc688edef2995"
+      },
+      {
+        "bytes": 311454,
+        "compressed_bytes": 69521,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank1_design_spec_2.pdb",
+        "sha256": "75cf6f585f508265963e37b7452a6f72b3253afc8d78e58798f7e913bf8d0ae2"
+      },
+      {
+        "bytes": 304488,
+        "compressed_bytes": 67632,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank0_design_spec_4.pdb",
+        "sha256": "af27b22829ae143e52dd95bd1188c7a44637022a4a78b1481c10cad3f79bf5e8"
+      },
+      {
+        "bytes": 312264,
+        "compressed_bytes": 69088,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank4_design_spec_0.pdb",
+        "sha256": "3fc841232853d581dddcbbe0e7bb53686217d64632993a10144bdf2500679449"
+      },
+      {
+        "bytes": 311049,
+        "compressed_bytes": 69425,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank2_design_spec_1.pdb",
+        "sha256": "e1dbae42e7cebc11d30d2351ba395811b8f60af1acff6de73af1aca03435eb07"
+      },
+      {
+        "bytes": 313317,
+        "compressed_bytes": 69721,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/rank3_design_spec_3.pdb",
+        "sha256": "e149b7f102d3ac4c25aafe81cd90ea005b62d6ebc8c29f95a563904b5fc0be23"
+      },
+      {
+        "bytes": 327515,
+        "compressed_bytes": 100199,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank0_design_spec_4.cif",
+        "sha256": "fcbe7d9fdcb68520873165906da057acfb330e7ce5cbef8193ca426b28726d66"
+      },
+      {
+        "bytes": 332779,
+        "compressed_bytes": 101613,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank1_design_spec_2.cif",
+        "sha256": "3cea6eb71ee17060c3cef13f42a6aae887db6a9aedd3a9c56e50d45a0823f7ce"
+      },
+      {
+        "bytes": 333736,
+        "compressed_bytes": 101938,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank2_design_spec_1.cif",
+        "sha256": "95c2130eb64fd5e36aed7d44ef0da4ee49852c2a6e4fdc4e0fe5bdabcc281d26"
+      },
+      {
+        "bytes": 336885,
+        "compressed_bytes": 102383,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank3_design_spec_3.cif",
+        "sha256": "61518df6cb403431a69055c0961c3f4604e329e02f45b5468bfd970615a8cb8f"
+      },
+      {
+        "bytes": 334365,
+        "compressed_bytes": 101778,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank4_design_spec_0.cif",
+        "sha256": "412bc7f0c6b8bc50217c77a02f9ddd684c7977b7a40980f5b3dbace76f981967"
+      },
+      {
+        "bytes": 304488,
+        "compressed_bytes": 64457,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank0_design_spec_4.pdb",
+        "sha256": "f71f21550fed268d5e10c9f3b09a6a47d09d82291c68c9dff3efb443c189102a"
+      },
+      {
+        "bytes": 311454,
+        "compressed_bytes": 65627,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank1_design_spec_2.pdb",
+        "sha256": "2237d896e6489a86839689796ecd6e12bf357b7b378f8836fa681edecd53bd90"
+      },
+      {
+        "bytes": 313317,
+        "compressed_bytes": 65601,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank3_design_spec_3.pdb",
+        "sha256": "aaae32a6130b043ca74d21111d2d902529a7563408bdc5239f0127cb8f51ed0b"
+      },
+      {
+        "bytes": 311049,
+        "compressed_bytes": 66043,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank2_design_spec_1.pdb",
+        "sha256": "88ab57f8dfb14775fbd0cb0c0daba71ba1d8d4197478c3f0b41adcb504bc7d19"
+      },
+      {
+        "bytes": 312264,
+        "compressed_bytes": 65758,
+        "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank4_design_spec_0.pdb",
+        "sha256": "3b31206dff8de6e6f05b1110b11f0727bc118ac310d927466d60eabec9dd8234"
+      },
+      {
+        "bytes": 354696,
+        "compressed_bytes": 105994,
+        "name": "final_ranked_designs/final_2_designs/rank1_design_spec_4.cif",
+        "sha256": "9658b48740ae1119371bae12f924ce8c66dbb99b74e5e377b9fd9d6836eae696"
+      },
+      {
+        "bytes": 362862,
+        "compressed_bytes": 109169,
+        "name": "final_ranked_designs/final_2_designs/rank2_design_spec_2.cif",
+        "sha256": "d3625d0989c675633301e1b2b73587fecdef4294e044bffd8b4bcb85b3a654a1"
+      },
+      {
+        "bytes": 304488,
+        "compressed_bytes": 67632,
+        "name": "final_ranked_designs/final_2_designs/rank1_design_spec_4.pdb",
+        "sha256": "af27b22829ae143e52dd95bd1188c7a44637022a4a78b1481c10cad3f79bf5e8"
+      },
+      {
+        "bytes": 311454,
+        "compressed_bytes": 69521,
+        "name": "final_ranked_designs/final_2_designs/rank2_design_spec_2.pdb",
+        "sha256": "75cf6f585f508265963e37b7452a6f72b3253afc8d78e58798f7e913bf8d0ae2"
+      },
+      {
+        "bytes": 327515,
+        "compressed_bytes": 100199,
+        "name": "final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_4.cif",
+        "sha256": "fcbe7d9fdcb68520873165906da057acfb330e7ce5cbef8193ca426b28726d66"
+      },
+      {
+        "bytes": 332779,
+        "compressed_bytes": 101613,
+        "name": "final_ranked_designs/final_2_designs/before_refolding/rank2_design_spec_2.cif",
+        "sha256": "3cea6eb71ee17060c3cef13f42a6aae887db6a9aedd3a9c56e50d45a0823f7ce"
+      },
+      {
+        "bytes": 304488,
+        "compressed_bytes": 64457,
+        "name": "final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_4.pdb",
+        "sha256": "f71f21550fed268d5e10c9f3b09a6a47d09d82291c68c9dff3efb443c189102a"
+      },
+      {
+        "bytes": 311454,
+        "compressed_bytes": 65627,
+        "name": "final_ranked_designs/final_2_designs/before_refolding/rank2_design_spec_2.pdb",
+        "sha256": "2237d896e6489a86839689796ecd6e12bf357b7b378f8836fa681edecd53bd90"
+      }
+    ],
+    "signed_url_persisted": false
+  },
+  "request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+  "schema_version": 1,
+  "site_id": "3D8",
+  "submission": {
+    "automatic_retries": 0,
+    "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+    "live_submitted": true,
+    "status": "submitted",
+    "stored_job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+    "submission_attempts": 1
+  },
+  "terminal_job": {
+    "Completed": "2026-11-29 06:48:39",
+    "Created": "2026-11-29 06:37:28",
+    "JobName": "stage3-gc-bg-nanobody-3d8-fa020360",
+    "JobStatus": "Complete",
+    "Started": "2026-11-29 06:41:29",
+    "Type": "boltzgen"
+  },
+  "timing": {
+    "completed": "2026-11-29 06:48:39",
+    "created": "2026-11-29 06:37:28",
+    "queue_seconds": 241,
+    "runtime_seconds": 430,
+    "started": "2026-11-29 06:41:29"
+  },
+  "type": "boltzgen",
+  "variants_submitted": 0
+}

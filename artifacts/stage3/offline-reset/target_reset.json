@@ -1,0 +1,344 @@
+{
+  "created_utc": "2026-11-29T07:29:10Z",
+  "disulfides": [
+    {
+      "distance_angstrom": 2.031,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 91,
+        "residue_name": "CYS"
+      },
+      "id": "disulf1",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 129,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.034,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 103,
+        "residue_name": "CYS"
+      },
+      "id": "disulf2",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 237,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.031,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 132,
+        "residue_name": "CYS"
+      },
+      "id": "disulf3",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 256,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.031,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 158,
+        "residue_name": "CYS"
+      },
+      "id": "disulf4",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 167,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.045,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 175,
+        "residue_name": "CYS"
+      },
+      "id": "disulf5",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 184,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.033,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 215,
+        "residue_name": "CYS"
+      },
+      "id": "disulf6",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 219,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.039,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 322,
+        "residue_name": "CYS"
+      },
+      "id": "disulf7",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 352,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.03,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 345,
+        "residue_name": "CYS"
+      },
+      "id": "disulf8",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 397,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.042,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 362,
+        "residue_name": "CYS"
+      },
+      "id": "disulf9",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 367,
+        "residue_name": "CYS"
+      }
+    },
+    {
+      "distance_angstrom": 2.03,
+      "first": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 398,
+        "residue_name": "CYS"
+      },
+      "id": "disulf10",
+      "second": {
+        "atom": "SG",
+        "chain": "A",
+        "residue": 403,
+        "residue_name": "CYS"
+      }
+    }
+  ],
+  "evidence_status": "computed_provisional",
+  "persistent_caveats": [
+    "The 3D8 evidence remains peptide mapping and alanine scanning, not an observed atomic antibody interface.",
+    "Alanine-scanning effects can reflect folding changes as well as contact loss.",
+    "The assay conformation, glycan occupancy and reach, and target His-tag placement remain unknown.",
+    "This offline reset authorizes no provider submission, generation, candidate promotion, or export."
+  ],
+  "provider_jobs_created": 0,
+  "schema_version": 1,
+  "selected_site": "3D8_alanine_connected_245_248",
+  "selection_rationale": "The reset patch contains four published alanine-scanning residues, passes the existing coordinate, exposure, connectivity, and deposited-glycan checks, and has no selected disulfide-annotated cysteine. This is a stronger exploratory hypothesis, not an observed atomic 3D8 contact map or proof of binding.",
+  "site_comparison": {
+    "historical_234_235_237": {
+      "alanine_scanning_key_count": 1,
+      "binding_site": {
+        "A": "234 235 237"
+      },
+      "connected_at_4_5_angstrom": true,
+      "disulfide_annotated_hotspots": [
+        237
+      ],
+      "hotspots": [
+        234,
+        235,
+        237
+      ],
+      "minimum_car": 0.208371,
+      "residues": [
+        {
+          "alanine_scanning_key": false,
+          "car_100_400_960": [
+            0.213991,
+            0.208371,
+            0.208565
+          ],
+          "disulfide_partners": [],
+          "fully_modeled": true,
+          "gc_position": 234,
+          "nearest_deposited_glycan_angstrom": 30.320629,
+          "observed_coordinates": true,
+          "residue_name": "G"
+        },
+        {
+          "alanine_scanning_key": false,
+          "car_100_400_960": [
+            0.215701,
+            0.209156,
+            0.21328
+          ],
+          "disulfide_partners": [],
+          "fully_modeled": true,
+          "gc_position": 235,
+          "nearest_deposited_glycan_angstrom": 28.26234,
+          "observed_coordinates": true,
+          "residue_name": "F"
+        },
+        {
+          "alanine_scanning_key": true,
+          "car_100_400_960": [
+            0.212234,
+            0.212153,
+            0.214941
+          ],
+          "disulfide_partners": [
+            103
+          ],
+          "fully_modeled": true,
+          "gc_position": 237,
+          "nearest_deposited_glycan_angstrom": 30.450104,
+          "observed_coordinates": true,
+          "residue_name": "C"
+        }
+      ]
+    },
+    "reset_245_246_247_248": {
+      "alanine_scanning_key_count": 4,
+      "binding_site": {
+        "A": "245 246 247 248"
+      },
+      "connected_at_4_5_angstrom": true,
+      "disulfide_annotated_hotspots": [],
+      "hotspots": [
+        245,
+        246,
+        247,
+        248
+      ],
+      "minimum_car": 0.316749,
+      "residues": [
+        {
+          "alanine_scanning_key": true,
+          "car_100_400_960": [
+            0.383835,
+            0.385465,
+            0.389917
+          ],
+          "disulfide_partners": [],
+          "fully_modeled": true,
+          "gc_position": 245,
+          "nearest_deposited_glycan_angstrom": 40.926176,
+          "observed_coordinates": true,
+          "residue_name": "R"
+        },
+        {
+          "alanine_scanning_key": true,
+          "car_100_400_960": [
+            0.375631,
+            0.367574,
+            0.362085
+          ],
+          "disulfide_partners": [],
+          "fully_modeled": true,
+          "gc_position": 246,
+          "nearest_deposited_glycan_angstrom": 45.404524,
+          "observed_coordinates": true,
+          "residue_name": "K"
+        },
+        {
+          "alanine_scanning_key": true,
+          "car_100_400_960": [
+            0.316749,
+            0.329317,
+            0.335191
+          ],
+          "disulfide_partners": [],
+          "fully_modeled": true,
+          "gc_position": 247,
+          "nearest_deposited_glycan_angstrom": 44.627927,
+          "observed_coordinates": true,
+          "residue_name": "K"
+        },
+        {
+          "alanine_scanning_key": true,
+          "car_100_400_960": [
+            0.356043,
+            0.334512,
+            0.331444
+          ],
+          "disulfide_partners": [],
+          "fully_modeled": true,
+          "gc_position": 248,
+          "nearest_deposited_glycan_angstrom": 50.094645,
+          "observed_coordinates": true,
+          "residue_name": "C"
+        }
+      ]
+    }
+  },
+  "source_digests": {
+    "artifacts/stage1/audit-e293c149206e3e48/site_evidence.json": "94ac30b69f19fd3f8a3f39a016f9f3b394728c9b7bd3b827f56906b7fda85c95",
+    "artifacts/stage1/audit-e293c149206e3e48/structure_release/patch_metrics.json": "bafa03c955315e1fb2e031fe850c36af3679ceeecd48a118f01de9a4ad2fff87",
+    "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_5LJY_gc.pdb": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+    "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_config.json": "039429419b9f49a3ebcc924bd46aae9bb0677396e90324218cd830b7282c111d",
+    "artifacts/stage2/a5-msa-control/request_draft.json": "f428075285f28df5fe2c3c850662daa1b45dd13f7e7cfc8ec5d5fd96f0efd0a7",
+    "artifacts/stage2/a5-pose-review/pose_review.json": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28",
+    "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9"
+  },
+  "source_unchanged": true,
+  "status": "offline_target_reset_ready_for_review_no_generation_authorized",
+  "supersedes_for_future_canaries": {
+    "historical_artifacts_preserved": true,
+    "reason": "The historical patch optimized graph connectivity but included two residues without alanine-scanning support and C237, which is disulfide-bonded to C103.",
+    "site": "3D8_connected_234_235_237"
+  },
+  "target": {
+    "atom_records_unchanged": true,
+    "chain": "A",
+    "disulfide_records_restored": 10,
+    "full_reference_sequence_length": 457,
+    "full_reference_sequence_sha256": "827536b585ac97134e1b894704f3677839e92a9cec542fd3ac2f8d62c0239456",
+    "missing_coordinates_rebuilt": false,
+    "observed_residue_count": 374,
+    "path": "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb",
+    "sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+    "source_target": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_5LJY_gc.pdb",
+      "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6"
+    }
+  }
+}

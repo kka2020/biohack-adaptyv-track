@@ -1,0 +1,16 @@
+{
+  "a5_msa_control": "complete_failed_known_pose_not_recovered",
+  "active_jobs": [],
+  "bindcraft_cap_status": "cancelled_by_user",
+  "boltzgen_result": "20_evaluated_9_rejected_11_hold_none_submission_ready",
+  "candidate_submission_recommended": false,
+  "fixed_target_control": "contact_rule_passed_full_pose_uncertified",
+  "new_strategy_awaited": false,
+  "path": "artifacts/stage3/manifests/session-2026-11-29T08-00-20Z.json",
+  "schema_version": 1,
+  "sha256": "5bedc730759f3e73acdbcf4bb9c4ede860db15cc4044defd10fac35af315794e",
+  "status": "contact_rule_passed_full_pose_uncertified_no_generation",
+  "submission_ready_sequences": 0,
+  "successor_review_required": true,
+  "updated_at": "2026-11-29T08:00:20Z"
+}

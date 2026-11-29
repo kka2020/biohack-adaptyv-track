@@ -1,0 +1,2512 @@
+{
+  "archive_and_member_digests_verified": true,
+  "archive_path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip",
+  "archive_sha256": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060",
+  "candidate_submission_recommended": false,
+  "caveat_ledger": {
+    "actually_done": "Verified the MSA archive and every member digest, confirmed two nonempty A3M files, matched FASTA/PDB/normalized sequences and PAE dimensions, reproduced ipTM orientation, recomputed 5LJY target-aligned and separate-domain RMSD, contact recovery, and full-construct/tag/variable-only footprints, and compared them with the no-MSA artifacts.",
+    "evidence_type": "Real downloaded model output with computed provisional analysis; not an experimental binding measurement.",
+    "interpretation_effect": "The failed control does not automatically reject BoltzGen candidates, but it blocks Chai from serving as their sole independent validator and does not authorize more jobs.",
+    "missing_checks": [
+      "No alternative A5 predictor, additional MSA seed, or additional MSA sample has been run.",
+      "No BoltzGen candidate result has been analyzed yet."
+    ],
+    "unknowns": [
+      "Why the MSA-enabled model still fails to recover the A5 complex remains unknown.",
+      "Whether any BoltzGen candidate will pass the frozen shortlist and independent validation remains unknown.",
+      "Expression, affinity, specificity, and viral neutralisation remain unobserved."
+    ]
+  },
+  "chai_pipeline_usable_as_sole_candidate_validator": false,
+  "comparison_to_no_msa": {
+    "a5_interface_ca_rmsd_after_target_fit_angstrom": {
+      "delta_msa_minus_no_msa": 47.75970399999999,
+      "msa": 71.836807,
+      "no_msa": 24.077103
+    },
+    "a5_variable_domain_ca_rmsd_after_target_fit_angstrom": {
+      "delta_msa_minus_no_msa": 31.264908,
+      "msa": 63.728764,
+      "no_msa": 32.463856
+    },
+    "aggregate_score": {
+      "delta_msa_minus_no_msa": 0.07784135639667511,
+      "msa": 0.2427222579717636,
+      "no_msa": 0.1648809015750885
+    },
+    "avg_pae": {
+      "delta_msa_minus_no_msa": -5.646501612572894,
+      "msa": 17.706167584584904,
+      "no_msa": 23.352669197157798
+    },
+    "avg_plddt": {
+      "delta_msa_minus_no_msa": 0.12332340436899236,
+      "msa": 0.7916550438820831,
+      "no_msa": 0.6683316395130907
+    },
+    "deposited_pairs_within_10_angstrom": {
+      "delta_msa_minus_no_msa": -17,
+      "msa": 0,
+      "no_msa": 17
+    },
+    "deposited_pairs_within_5_angstrom": {
+      "delta_msa_minus_no_msa": -5,
+      "msa": 0,
+      "no_msa": 5
+    },
+    "full_construct_footprint_within_10_angstrom": {
+      "delta_msa_minus_no_msa": 4,
+      "msa": 23,
+      "no_msa": 19
+    },
+    "heavy_chain_separate_fit_rmsd_angstrom": {
+      "delta_msa_minus_no_msa": -0.019120000000000026,
+      "msa": 1.259107,
+      "no_msa": 1.278227
+    },
+    "ipSAE_interface": {
+      "delta_msa_minus_no_msa": 0.0,
+      "msa": 0.0,
+      "no_msa": 0.0
+    },
+    "iptm": {
+      "delta_msa_minus_no_msa": 0.04474904388189316,
+      "msa": 0.1526559740304947,
+      "no_msa": 0.10790693014860153
+    },
+    "light_chain_separate_fit_rmsd_angstrom": {
+      "delta_msa_minus_no_msa": -0.052517000000000036,
+      "msa": 0.802074,
+      "no_msa": 0.854591
+    },
+    "minimum_interchain_pae_A_to_B": {
+      "delta_msa_minus_no_msa": -4.648853000000003,
+      "msa": 20.265831,
+      "no_msa": 24.914684
+    },
+    "minimum_interchain_pae_B_to_A": {
+      "delta_msa_minus_no_msa": -6.245080999999999,
+      "msa": 18.896376,
+      "no_msa": 25.141457
+    },
+    "ptm": {
+      "delta_msa_minus_no_msa": 0.21021056175231934,
+      "msa": 0.6029873490333557,
+      "no_msa": 0.3927767872810364
+    },
+    "tag_footprint_within_10_angstrom": {
+      "delta_msa_minus_no_msa": 4,
+      "msa": 23,
+      "no_msa": 19
+    },
+    "target_ca_rmsd_angstrom": {
+      "delta_msa_minus_no_msa": -3.575717000000001,
+      "msa": 19.559305,
+      "no_msa": 23.135022
+    },
+    "variable_domain_footprint_within_10_angstrom": {
+      "delta_msa_minus_no_msa": -16,
+      "msa": 0,
+      "no_msa": 16
+    }
+  },
+  "control_passed": false,
+  "created_utc": "2026-11-29T06:41:00Z",
+  "evidence_status": "computed_provisional",
+  "extends": {
+    "no_msa_confidence_review": {
+      "path": "artifacts/stage2/a5-confidence-review/confidence_review.json",
+      "sha256": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741"
+    },
+    "no_msa_pose_review": {
+      "path": "artifacts/stage2/a5-pose-review/pose_review.json",
+      "sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28"
+    }
+  },
+  "fasta_pdb_normalized_sequences_exact": true,
+  "independent_iptm_orientation_check": {
+    "absolute_errors": {
+      "A_B": 0.0,
+      "B_A": 0.0
+    },
+    "calculated": {
+      "A_B": 0.121348,
+      "B_A": 0.123296
+    },
+    "d0_chain_angstrom": 9.329298,
+    "matches_to_1e-6": true,
+    "reported": {
+      "A_B": 0.121348,
+      "B_A": 0.123296
+    }
+  },
+  "interpretation": "MSA improves global fold-confidence metrics and lowers average PAE, but the A5 known interface still has zero ipSAE and no recovered deposited contact pair within 10 angstrom. The apparent full-construct footprint is produced by purification tags, not mapped A5 variable domains. MSA does not rescue the known pose and does not make Chai suitable as the sole independent candidate validator.",
+  "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+  "msa_case": {
+    "archive_and_member_digests_verified": true,
+    "archive_path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip",
+    "archive_sha256": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060",
+    "case_id": "a5_control",
+    "chain_residue_counts": {
+      "A": 457,
+      "B": 281
+    },
+    "evidence_status": "computed_provisional",
+    "fasta_pdb_normalized_sequences_exact": true,
+    "independent_iptm_orientation_check": {
+      "absolute_errors": {
+        "A_B": 0.0,
+        "B_A": 0.0
+      },
+      "calculated": {
+        "A_B": 0.121348,
+        "B_A": 0.123296
+      },
+      "d0_chain_angstrom": 9.329298,
+      "matches_to_1e-6": true,
+      "reported": {
+        "A_B": 0.121348,
+        "B_A": 0.123296
+      }
+    },
+    "interchain_pae": {
+      "A_to_B": {
+        "mean_angstrom": 26.616585,
+        "minimum_angstrom": 20.265831,
+        "pairs_at_or_below_cutoff": 0,
+        "pairs_below_cutoff": 0
+      },
+      "B_to_A": {
+        "mean_angstrom": 27.072422,
+        "minimum_angstrom": 18.896376,
+        "pairs_at_or_below_cutoff": 0,
+        "pairs_below_cutoff": 0
+      }
+    },
+    "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+    "model_protocol": {
+      "inputFormat": "sequence",
+      "numRecycles": 3,
+      "numSamples": 1,
+      "numSeeds": 1,
+      "seed": 1,
+      "useMSA": true
+    },
+    "normalized_request_digest": "46f82097bacc125219f4dfdcad4edee91bdee46adf80cc18bc8964d12306cb58",
+    "pae_cutoff_angstrom": 10.0,
+    "pae_matrix_and_plddt_chain_boundaries_exact": true,
+    "physical_contacts": {
+      "c_alpha": {
+        "distance_cutoff_angstrom": 10.0,
+        "maximum_symmetric_pae_angstrom": 29.112678,
+        "mean_plddt_chain_a": 0.745581,
+        "mean_plddt_chain_b": 0.536646,
+        "mean_symmetric_pae_angstrom": 27.10788,
+        "median_symmetric_pae_angstrom": 27.671786,
+        "minimum_symmetric_pae_angstrom": 22.670466,
+        "residue_pair_count": 481,
+        "symmetric_pairs_at_or_below_pae_cutoff": 0
+      },
+      "heavy_atom": {
+        "distance_cutoff_angstrom": 10.0,
+        "maximum_symmetric_pae_angstrom": 29.19547,
+        "mean_plddt_chain_a": 0.738073,
+        "mean_plddt_chain_b": 0.569048,
+        "mean_symmetric_pae_angstrom": 26.859886,
+        "median_symmetric_pae_angstrom": 27.097826,
+        "minimum_symmetric_pae_angstrom": 21.576435,
+        "residue_pair_count": 1338,
+        "symmetric_pairs_at_or_below_pae_cutoff": 0
+      },
+      "minimum_heavy_atom_pair": {
+        "chain_a_author_residue_id": "85",
+        "chain_a_sequential_position": 85,
+        "chain_b_author_residue_id": "273",
+        "chain_b_sequential_position": 273,
+        "distance_angstrom": 1.320409
+      }
+    },
+    "raw_ipsae_consistency": {
+      "all_reported_ipsae_variants_zero": true,
+      "all_reported_qualifying_residue_counts_zero": true,
+      "no_matrix_pairs_below_pae_cutoff": true,
+      "raw_cutoffs_match_request": true,
+      "zero_explained_by_pae_threshold": true
+    },
+    "schema_version": 1,
+    "status": "zero_ipsae_explained_by_high_interchain_pae"
+  },
+  "msa_observed": {
+    "a3m_file_count": 2,
+    "all_a3m_nonempty": true,
+    "files": [
+      {
+        "bytes": 164124,
+        "name": "stage3-gc-chai-a5-msa-control-fa020360_1.a3m",
+        "sha256": "444289d59c6b2a6b377de52616cbbcf8815d582cd5e37be7f46570c888b8f8f6"
+      },
+      {
+        "bytes": 5722362,
+        "name": "stage3-gc-chai-a5-msa-control-fa020360_2.a3m",
+        "sha256": "7e0e4c35d74f9ec764e08daa177a4b0f0aba780890cee47815654702497361e5"
+      }
+    ],
+    "useMSA": true
+  },
+  "msa_pose_metrics": {
+    "a5_mapping": {
+      "chains": {
+        "H": {
+          "deposited_residue_count": 113,
+          "exact_sequence_match": true,
+          "predicted_b_end": 119,
+          "predicted_b_start": 7
+        },
+        "L": {
+          "deposited_residue_count": 107,
+          "exact_sequence_match": true,
+          "predicted_b_end": 242,
+          "predicted_b_start": 136
+        }
+      },
+      "mapped_variable_residue_count": 220,
+      "other_nonvariable_residue_count": 22,
+      "tag_residue_count": 39
+    },
+    "contact_pairs": {
+      "4.0": [
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "deposited_distance_angstrom": 3.897046,
+          "gc_insertion_code": "",
+          "gc_position": 78,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 55.490949,
+          "predicted_symmetric_pae_angstrom": 27.64863
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.741142,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 63.515713,
+          "predicted_symmetric_pae_angstrom": 27.631284
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "A",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.482337,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 229,
+          "predicted_distance_angstrom": 60.266015,
+          "predicted_symmetric_pae_angstrom": 27.757341
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.327097,
+          "gc_insertion_code": "",
+          "gc_position": 83,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 63.196097,
+          "predicted_symmetric_pae_angstrom": 26.637723
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.362496,
+          "gc_insertion_code": "",
+          "gc_position": 84,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 66.554774,
+          "predicted_symmetric_pae_angstrom": 26.542226
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.251664,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 69.807792,
+          "predicted_symmetric_pae_angstrom": 26.123464
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "deposited_distance_angstrom": 2.548619,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 71.777931,
+          "predicted_symmetric_pae_angstrom": 27.309074
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 3.456531,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 70.529213,
+          "predicted_symmetric_pae_angstrom": 26.721017
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.567882,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 72.183491,
+          "predicted_symmetric_pae_angstrom": 26.460838
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 3.509122,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 68.137192,
+          "predicted_symmetric_pae_angstrom": 27.375542
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 2.522934,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 66.233815,
+          "predicted_symmetric_pae_angstrom": 27.572065
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 3.386831,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 64.021544,
+          "predicted_symmetric_pae_angstrom": 27.085681
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 2.745959,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 63.058499,
+          "predicted_symmetric_pae_angstrom": 27.369965
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "101",
+          "deposited_distance_angstrom": 2.593856,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 107,
+          "predicted_distance_angstrom": 58.686551,
+          "predicted_symmetric_pae_angstrom": 27.416542
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "deposited_distance_angstrom": 3.489409,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 57,
+          "predicted_distance_angstrom": 57.535333,
+          "predicted_symmetric_pae_angstrom": 26.456634
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.740368,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 61.268897,
+          "predicted_symmetric_pae_angstrom": 27.062043
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "deposited_distance_angstrom": 3.21137,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 61.103568,
+          "predicted_symmetric_pae_angstrom": 27.618487
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.734134,
+          "gc_insertion_code": "",
+          "gc_position": 98,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 61.138717,
+          "predicted_symmetric_pae_angstrom": 26.594515
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.385261,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 62.354112,
+          "predicted_symmetric_pae_angstrom": 27.3311
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 2.532864,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 59.656602,
+          "predicted_symmetric_pae_angstrom": 27.144012
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "deposited_distance_angstrom": 3.979249,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 59.391073,
+          "predicted_symmetric_pae_angstrom": 27.621124
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.64312,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 65.413731,
+          "predicted_symmetric_pae_angstrom": 27.836957
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.727449,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 61.762137,
+          "predicted_symmetric_pae_angstrom": 27.309158
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "28",
+          "deposited_distance_angstrom": 3.22879,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 161,
+          "predicted_distance_angstrom": 57.8739,
+          "predicted_symmetric_pae_angstrom": 27.571902
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 3.922644,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 63.329382,
+          "predicted_symmetric_pae_angstrom": 28.039179
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.318798,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 63.527992,
+          "predicted_symmetric_pae_angstrom": 27.929229
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.691542,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 59.865263,
+          "predicted_symmetric_pae_angstrom": 27.522044
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 3.537638,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 57.015495,
+          "predicted_symmetric_pae_angstrom": 27.22287
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.454485,
+          "gc_insertion_code": "",
+          "gc_position": 135,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 60.068269,
+          "predicted_symmetric_pae_angstrom": 27.313
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.941374,
+          "gc_insertion_code": "",
+          "gc_position": 135,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 60.654289,
+          "predicted_symmetric_pae_angstrom": 27.683961
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.924837,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 57.738082,
+          "predicted_symmetric_pae_angstrom": 27.751536
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 2.438045,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 54.170464,
+          "predicted_symmetric_pae_angstrom": 27.311347
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "deposited_distance_angstrom": 3.382093,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 55.867161,
+          "predicted_symmetric_pae_angstrom": 28.227833
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.927218,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 55.262643,
+          "predicted_symmetric_pae_angstrom": 27.632681
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.551298,
+          "gc_insertion_code": "",
+          "gc_position": 138,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 54.64886,
+          "predicted_symmetric_pae_angstrom": 27.740002
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 3.189413,
+          "gc_insertion_code": "",
+          "gc_position": 139,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 53.828337,
+          "predicted_symmetric_pae_angstrom": 27.665642
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.053453,
+          "gc_insertion_code": "",
+          "gc_position": 139,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 54.205096,
+          "predicted_symmetric_pae_angstrom": 27.544984
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "67",
+          "deposited_distance_angstrom": 3.955907,
+          "gc_insertion_code": "",
+          "gc_position": 232,
+          "predicted_b_position": 200,
+          "predicted_distance_angstrom": 55.670775,
+          "predicted_symmetric_pae_angstrom": 28.692559
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "deposited_distance_angstrom": 3.868495,
+          "gc_insertion_code": "",
+          "gc_position": 234,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 52.34295,
+          "predicted_symmetric_pae_angstrom": 28.478554
+        }
+      ],
+      "4.5": [
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "deposited_distance_angstrom": 4.025489,
+          "gc_insertion_code": "",
+          "gc_position": 78,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 55.317848,
+          "predicted_symmetric_pae_angstrom": 27.822132
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "deposited_distance_angstrom": 3.897046,
+          "gc_insertion_code": "",
+          "gc_position": 78,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 55.490949,
+          "predicted_symmetric_pae_angstrom": 27.64863
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 4.225771,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 58.571101,
+          "predicted_symmetric_pae_angstrom": 26.601074
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.741142,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 63.515713,
+          "predicted_symmetric_pae_angstrom": 27.631284
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "A",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.482337,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 229,
+          "predicted_distance_angstrom": 60.266015,
+          "predicted_symmetric_pae_angstrom": 27.757341
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.327097,
+          "gc_insertion_code": "",
+          "gc_position": 83,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 63.196097,
+          "predicted_symmetric_pae_angstrom": 26.637723
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 4.309842,
+          "gc_insertion_code": "",
+          "gc_position": 84,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 66.532192,
+          "predicted_symmetric_pae_angstrom": 26.793764
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.362496,
+          "gc_insertion_code": "",
+          "gc_position": 84,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 66.554774,
+          "predicted_symmetric_pae_angstrom": 26.542226
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.251664,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 69.807792,
+          "predicted_symmetric_pae_angstrom": 26.123464
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "deposited_distance_angstrom": 2.548619,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 71.777931,
+          "predicted_symmetric_pae_angstrom": 27.309074
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "55",
+          "deposited_distance_angstrom": 4.190321,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 62,
+          "predicted_distance_angstrom": 70.823983,
+          "predicted_symmetric_pae_angstrom": 27.533471
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 3.456531,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 70.529213,
+          "predicted_symmetric_pae_angstrom": 26.721017
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.567882,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 72.183491,
+          "predicted_symmetric_pae_angstrom": 26.460838
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "deposited_distance_angstrom": 4.015477,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 74.218598,
+          "predicted_symmetric_pae_angstrom": 27.401322
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 4.418778,
+          "gc_insertion_code": "",
+          "gc_position": 93,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 68.501307,
+          "predicted_symmetric_pae_angstrom": 27.321088
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 4.24952,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 36,
+          "predicted_distance_angstrom": 68.206473,
+          "predicted_symmetric_pae_angstrom": 27.846252
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 4.404698,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 37,
+          "predicted_distance_angstrom": 68.199254,
+          "predicted_symmetric_pae_angstrom": 27.735412
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 3.509122,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 68.137192,
+          "predicted_symmetric_pae_angstrom": 27.375542
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 2.522934,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 66.233815,
+          "predicted_symmetric_pae_angstrom": 27.572065
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 3.386831,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 64.021544,
+          "predicted_symmetric_pae_angstrom": 27.085681
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 2.745959,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 63.058499,
+          "predicted_symmetric_pae_angstrom": 27.369965
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "101",
+          "deposited_distance_angstrom": 2.593856,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 107,
+          "predicted_distance_angstrom": 58.686551,
+          "predicted_symmetric_pae_angstrom": 27.416542
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 4.120934,
+          "gc_insertion_code": "",
+          "gc_position": 96,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 62.639019,
+          "predicted_symmetric_pae_angstrom": 26.545561
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 4.327818,
+          "gc_insertion_code": "",
+          "gc_position": 96,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 60.42438,
+          "predicted_symmetric_pae_angstrom": 25.777941
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 4.320893,
+          "gc_insertion_code": "",
+          "gc_position": 96,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 64.78821,
+          "predicted_symmetric_pae_angstrom": 26.622008
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 4.137641,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 56.920844,
+          "predicted_symmetric_pae_angstrom": 26.547487
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "deposited_distance_angstrom": 3.489409,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 57,
+          "predicted_distance_angstrom": 57.535333,
+          "predicted_symmetric_pae_angstrom": 26.456634
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.740368,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 61.268897,
+          "predicted_symmetric_pae_angstrom": 27.062043
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "deposited_distance_angstrom": 3.21137,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 61.103568,
+          "predicted_symmetric_pae_angstrom": 27.618487
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.734134,
+          "gc_insertion_code": "",
+          "gc_position": 98,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 61.138717,
+          "predicted_symmetric_pae_angstrom": 26.594515
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.385261,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 62.354112,
+          "predicted_symmetric_pae_angstrom": 27.3311
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 2.532864,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 59.656602,
+          "predicted_symmetric_pae_angstrom": 27.144012
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 4.292543,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 167,
+          "predicted_distance_angstrom": 53.126671,
+          "predicted_symmetric_pae_angstrom": 27.350186
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "deposited_distance_angstrom": 3.979249,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 59.391073,
+          "predicted_symmetric_pae_angstrom": 27.621124
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.64312,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 65.413731,
+          "predicted_symmetric_pae_angstrom": 27.836957
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.727449,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 61.762137,
+          "predicted_symmetric_pae_angstrom": 27.309158
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 4.354468,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 59.00445,
+          "predicted_symmetric_pae_angstrom": 27.00966
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "28",
+          "deposited_distance_angstrom": 3.22879,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 161,
+          "predicted_distance_angstrom": 57.8739,
+          "predicted_symmetric_pae_angstrom": 27.571902
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 3.922644,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 63.329382,
+          "predicted_symmetric_pae_angstrom": 28.039179
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.318798,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 63.527992,
+          "predicted_symmetric_pae_angstrom": 27.929229
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.691542,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 59.865263,
+          "predicted_symmetric_pae_angstrom": 27.522044
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 3.537638,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 57.015495,
+          "predicted_symmetric_pae_angstrom": 27.22287
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "66",
+          "deposited_distance_angstrom": 4.191875,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 199,
+          "predicted_distance_angstrom": 59.033268,
+          "predicted_symmetric_pae_angstrom": 27.81066
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.454485,
+          "gc_insertion_code": "",
+          "gc_position": 135,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 60.068269,
+          "predicted_symmetric_pae_angstrom": 27.313
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.941374,
+          "gc_insertion_code": "",
+          "gc_position": 135,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 60.654289,
+          "predicted_symmetric_pae_angstrom": 27.683961
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 4.088191,
+          "gc_insertion_code": "",
+          "gc_position": 136,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 61.0958,
+          "predicted_symmetric_pae_angstrom": 27.20199
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.924837,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 57.738082,
+          "predicted_symmetric_pae_angstrom": 27.751536
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 2.438045,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 54.170464,
+          "predicted_symmetric_pae_angstrom": 27.311347
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "92",
+          "deposited_distance_angstrom": 4.361918,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 225,
+          "predicted_distance_angstrom": 52.770686,
+          "predicted_symmetric_pae_angstrom": 27.522507
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "deposited_distance_angstrom": 3.382093,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 55.867161,
+          "predicted_symmetric_pae_angstrom": 28.227833
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "deposited_distance_angstrom": 4.371904,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 56.251291,
+          "predicted_symmetric_pae_angstrom": 28.229523
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.927218,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 55.262643,
+          "predicted_symmetric_pae_angstrom": 27.632681
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.551298,
+          "gc_insertion_code": "",
+          "gc_position": 138,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 54.64886,
+          "predicted_symmetric_pae_angstrom": 27.740002
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "deposited_distance_angstrom": 4.35635,
+          "gc_insertion_code": "",
+          "gc_position": 138,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 52.786593,
+          "predicted_symmetric_pae_angstrom": 28.170984
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 3.189413,
+          "gc_insertion_code": "",
+          "gc_position": 139,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 53.828337,
+          "predicted_symmetric_pae_angstrom": 27.665642
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.053453,
+          "gc_insertion_code": "",
+          "gc_position": 139,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 54.205096,
+          "predicted_symmetric_pae_angstrom": 27.544984
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 4.18835,
+          "gc_insertion_code": "",
+          "gc_position": 141,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 48.490459,
+          "predicted_symmetric_pae_angstrom": 27.680668
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "67",
+          "deposited_distance_angstrom": 3.955907,
+          "gc_insertion_code": "",
+          "gc_position": 232,
+          "predicted_b_position": 200,
+          "predicted_distance_angstrom": 55.670775,
+          "predicted_symmetric_pae_angstrom": 28.692559
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "deposited_distance_angstrom": 3.868495,
+          "gc_insertion_code": "",
+          "gc_position": 234,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 52.34295,
+          "predicted_symmetric_pae_angstrom": 28.478554
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 4.290583,
+          "gc_insertion_code": "",
+          "gc_position": 235,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 57.795218,
+          "predicted_symmetric_pae_angstrom": 27.842977
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "deposited_distance_angstrom": 4.267361,
+          "gc_insertion_code": "",
+          "gc_position": 235,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 49.917319,
+          "predicted_symmetric_pae_angstrom": 27.830277
+        }
+      ],
+      "5.0": [
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "deposited_distance_angstrom": 4.025489,
+          "gc_insertion_code": "",
+          "gc_position": 78,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 55.317848,
+          "predicted_symmetric_pae_angstrom": 27.822132
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "deposited_distance_angstrom": 3.897046,
+          "gc_insertion_code": "",
+          "gc_position": 78,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 55.490949,
+          "predicted_symmetric_pae_angstrom": 27.64863
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 4.225771,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 58.571101,
+          "predicted_symmetric_pae_angstrom": 26.601074
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.741142,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 63.515713,
+          "predicted_symmetric_pae_angstrom": 27.631284
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "A",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.482337,
+          "gc_insertion_code": "",
+          "gc_position": 82,
+          "predicted_b_position": 229,
+          "predicted_distance_angstrom": 60.266015,
+          "predicted_symmetric_pae_angstrom": 27.757341
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.327097,
+          "gc_insertion_code": "",
+          "gc_position": 83,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 63.196097,
+          "predicted_symmetric_pae_angstrom": 26.637723
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 4.309842,
+          "gc_insertion_code": "",
+          "gc_position": 84,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 66.532192,
+          "predicted_symmetric_pae_angstrom": 26.793764
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.362496,
+          "gc_insertion_code": "",
+          "gc_position": 84,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 66.554774,
+          "predicted_symmetric_pae_angstrom": 26.542226
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 3.251664,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 69.807792,
+          "predicted_symmetric_pae_angstrom": 26.123464
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "deposited_distance_angstrom": 2.548619,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 71.777931,
+          "predicted_symmetric_pae_angstrom": 27.309074
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "55",
+          "deposited_distance_angstrom": 4.190321,
+          "gc_insertion_code": "",
+          "gc_position": 85,
+          "predicted_b_position": 62,
+          "predicted_distance_angstrom": 70.823983,
+          "predicted_symmetric_pae_angstrom": 27.533471
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 3.456531,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 70.529213,
+          "predicted_symmetric_pae_angstrom": 26.721017
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.567882,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 72.183491,
+          "predicted_symmetric_pae_angstrom": 26.460838
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "53",
+          "deposited_distance_angstrom": 4.641142,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 60,
+          "predicted_distance_angstrom": 72.17113,
+          "predicted_symmetric_pae_angstrom": 26.078222
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "54",
+          "deposited_distance_angstrom": 4.015477,
+          "gc_insertion_code": "",
+          "gc_position": 86,
+          "predicted_b_position": 61,
+          "predicted_distance_angstrom": 74.218598,
+          "predicted_symmetric_pae_angstrom": 27.401322
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 4.418778,
+          "gc_insertion_code": "",
+          "gc_position": 93,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 68.501307,
+          "predicted_symmetric_pae_angstrom": 27.321088
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 4.24952,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 36,
+          "predicted_distance_angstrom": 68.206473,
+          "predicted_symmetric_pae_angstrom": 27.846252
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 4.404698,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 37,
+          "predicted_distance_angstrom": 68.199254,
+          "predicted_symmetric_pae_angstrom": 27.735412
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 4.951236,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 38,
+          "predicted_distance_angstrom": 71.348111,
+          "predicted_symmetric_pae_angstrom": 27.694954
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 3.509122,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 68.137192,
+          "predicted_symmetric_pae_angstrom": 27.375542
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 4.859611,
+          "gc_insertion_code": "",
+          "gc_position": 94,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 65.139974,
+          "predicted_symmetric_pae_angstrom": 27.314192
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 2.522934,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 66.233815,
+          "predicted_symmetric_pae_angstrom": 27.572065
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 3.386831,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 64.021544,
+          "predicted_symmetric_pae_angstrom": 27.085681
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 2.745959,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 105,
+          "predicted_distance_angstrom": 63.058499,
+          "predicted_symmetric_pae_angstrom": 27.369965
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "101",
+          "deposited_distance_angstrom": 2.593856,
+          "gc_insertion_code": "",
+          "gc_position": 95,
+          "predicted_b_position": 107,
+          "predicted_distance_angstrom": 58.686551,
+          "predicted_symmetric_pae_angstrom": 27.416542
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "33",
+          "deposited_distance_angstrom": 4.120934,
+          "gc_insertion_code": "",
+          "gc_position": 96,
+          "predicted_b_position": 39,
+          "predicted_distance_angstrom": 62.639019,
+          "predicted_symmetric_pae_angstrom": 26.545561
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 4.327818,
+          "gc_insertion_code": "",
+          "gc_position": 96,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 60.42438,
+          "predicted_symmetric_pae_angstrom": 25.777941
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 4.320893,
+          "gc_insertion_code": "",
+          "gc_position": 96,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 64.78821,
+          "predicted_symmetric_pae_angstrom": 26.622008
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 4.137641,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 40,
+          "predicted_distance_angstrom": 56.920844,
+          "predicted_symmetric_pae_angstrom": 26.547487
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "deposited_distance_angstrom": 3.489409,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 57,
+          "predicted_distance_angstrom": 57.535333,
+          "predicted_symmetric_pae_angstrom": 26.456634
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.740368,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 61.268897,
+          "predicted_symmetric_pae_angstrom": 27.062043
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "deposited_distance_angstrom": 3.21137,
+          "gc_insertion_code": "",
+          "gc_position": 97,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 61.103568,
+          "predicted_symmetric_pae_angstrom": 27.618487
+        },
+        {
+          "a5_chain": "H",
+          "a5_insertion_code": "",
+          "a5_residue": "52",
+          "deposited_distance_angstrom": 3.734134,
+          "gc_insertion_code": "",
+          "gc_position": 98,
+          "predicted_b_position": 59,
+          "predicted_distance_angstrom": 61.138717,
+          "predicted_symmetric_pae_angstrom": 26.594515
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 4.969715,
+          "gc_insertion_code": "",
+          "gc_position": 98,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 65.392161,
+          "predicted_symmetric_pae_angstrom": 27.070642
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 4.591687,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 66.105512,
+          "predicted_symmetric_pae_angstrom": 27.6821
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.385261,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 62.354112,
+          "predicted_symmetric_pae_angstrom": 27.3311
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 2.532864,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 59.656602,
+          "predicted_symmetric_pae_angstrom": 27.144012
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "34",
+          "deposited_distance_angstrom": 4.292543,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 167,
+          "predicted_distance_angstrom": 53.126671,
+          "predicted_symmetric_pae_angstrom": 27.350186
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "50",
+          "deposited_distance_angstrom": 4.792231,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 183,
+          "predicted_distance_angstrom": 57.886138,
+          "predicted_symmetric_pae_angstrom": 27.265228
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "91",
+          "deposited_distance_angstrom": 3.979249,
+          "gc_insertion_code": "",
+          "gc_position": 100,
+          "predicted_b_position": 224,
+          "predicted_distance_angstrom": 59.391073,
+          "predicted_symmetric_pae_angstrom": 27.621124
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.64312,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 65.413731,
+          "predicted_symmetric_pae_angstrom": 27.836957
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.727449,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 61.762137,
+          "predicted_symmetric_pae_angstrom": 27.309158
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 4.354468,
+          "gc_insertion_code": "",
+          "gc_position": 101,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 59.00445,
+          "predicted_symmetric_pae_angstrom": 27.00966
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "28",
+          "deposited_distance_angstrom": 3.22879,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 161,
+          "predicted_distance_angstrom": 57.8739,
+          "predicted_symmetric_pae_angstrom": 27.571902
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 3.922644,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 63.329382,
+          "predicted_symmetric_pae_angstrom": 28.039179
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.318798,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 63.527992,
+          "predicted_symmetric_pae_angstrom": 27.929229
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.691542,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 59.865263,
+          "predicted_symmetric_pae_angstrom": 27.522044
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 3.537638,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 57.015495,
+          "predicted_symmetric_pae_angstrom": 27.22287
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "66",
+          "deposited_distance_angstrom": 4.191875,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 199,
+          "predicted_distance_angstrom": 59.033268,
+          "predicted_symmetric_pae_angstrom": 27.81066
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "68",
+          "deposited_distance_angstrom": 4.577904,
+          "gc_insertion_code": "",
+          "gc_position": 102,
+          "predicted_b_position": 201,
+          "predicted_distance_angstrom": 63.334487,
+          "predicted_symmetric_pae_angstrom": 28.302638
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 3.454485,
+          "gc_insertion_code": "",
+          "gc_position": 135,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 60.068269,
+          "predicted_symmetric_pae_angstrom": 27.313
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "deposited_distance_angstrom": 4.89212,
+          "gc_insertion_code": "",
+          "gc_position": 135,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 61.606071,
+          "predicted_symmetric_pae_angstrom": 28.057369
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.941374,
+          "gc_insertion_code": "",
+          "gc_position": 135,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 60.654289,
+          "predicted_symmetric_pae_angstrom": 27.683961
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 4.088191,
+          "gc_insertion_code": "",
+          "gc_position": 136,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 61.0958,
+          "predicted_symmetric_pae_angstrom": 27.20199
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.924837,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 57.738082,
+          "predicted_symmetric_pae_angstrom": 27.751536
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "31",
+          "deposited_distance_angstrom": 2.438045,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 164,
+          "predicted_distance_angstrom": 54.170464,
+          "predicted_symmetric_pae_angstrom": 27.311347
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "92",
+          "deposited_distance_angstrom": 4.361918,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 225,
+          "predicted_distance_angstrom": 52.770686,
+          "predicted_symmetric_pae_angstrom": 27.522507
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "deposited_distance_angstrom": 3.382093,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 55.867161,
+          "predicted_symmetric_pae_angstrom": 28.227833
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "94",
+          "deposited_distance_angstrom": 4.371904,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 227,
+          "predicted_distance_angstrom": 56.251291,
+          "predicted_symmetric_pae_angstrom": 28.229523
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "95",
+          "deposited_distance_angstrom": 3.927218,
+          "gc_insertion_code": "",
+          "gc_position": 137,
+          "predicted_b_position": 228,
+          "predicted_distance_angstrom": 55.262643,
+          "predicted_symmetric_pae_angstrom": 27.632681
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.551298,
+          "gc_insertion_code": "",
+          "gc_position": 138,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 54.64886,
+          "predicted_symmetric_pae_angstrom": 27.740002
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "93",
+          "deposited_distance_angstrom": 4.35635,
+          "gc_insertion_code": "",
+          "gc_position": 138,
+          "predicted_b_position": 226,
+          "predicted_distance_angstrom": 52.786593,
+          "predicted_symmetric_pae_angstrom": 28.170984
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 3.189413,
+          "gc_insertion_code": "",
+          "gc_position": 139,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 53.828337,
+          "predicted_symmetric_pae_angstrom": 27.665642
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "30",
+          "deposited_distance_angstrom": 3.053453,
+          "gc_insertion_code": "",
+          "gc_position": 139,
+          "predicted_b_position": 163,
+          "predicted_distance_angstrom": 54.205096,
+          "predicted_symmetric_pae_angstrom": 27.544984
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 4.18835,
+          "gc_insertion_code": "",
+          "gc_position": 141,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 48.490459,
+          "predicted_symmetric_pae_angstrom": 27.680668
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "66",
+          "deposited_distance_angstrom": 4.936355,
+          "gc_insertion_code": "",
+          "gc_position": 232,
+          "predicted_b_position": 199,
+          "predicted_distance_angstrom": 52.675079,
+          "predicted_symmetric_pae_angstrom": 28.443421
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "67",
+          "deposited_distance_angstrom": 3.955907,
+          "gc_insertion_code": "",
+          "gc_position": 232,
+          "predicted_b_position": 200,
+          "predicted_distance_angstrom": 55.670775,
+          "predicted_symmetric_pae_angstrom": 28.692559
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "68",
+          "deposited_distance_angstrom": 4.549922,
+          "gc_insertion_code": "",
+          "gc_position": 232,
+          "predicted_b_position": 201,
+          "predicted_distance_angstrom": 58.484912,
+          "predicted_symmetric_pae_angstrom": 28.777104
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "deposited_distance_angstrom": 4.68451,
+          "gc_insertion_code": "",
+          "gc_position": 233,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 50.975157,
+          "predicted_symmetric_pae_angstrom": 28.370017
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "deposited_distance_angstrom": 3.868495,
+          "gc_insertion_code": "",
+          "gc_position": 234,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 52.34295,
+          "predicted_symmetric_pae_angstrom": 28.478554
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "29",
+          "deposited_distance_angstrom": 4.290583,
+          "gc_insertion_code": "",
+          "gc_position": 235,
+          "predicted_b_position": 162,
+          "predicted_distance_angstrom": 57.795218,
+          "predicted_symmetric_pae_angstrom": 27.842977
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "32",
+          "deposited_distance_angstrom": 4.703107,
+          "gc_insertion_code": "",
+          "gc_position": 235,
+          "predicted_b_position": 165,
+          "predicted_distance_angstrom": 51.245105,
+          "predicted_symmetric_pae_angstrom": 27.108394
+        },
+        {
+          "a5_chain": "L",
+          "a5_insertion_code": "",
+          "a5_residue": "51",
+          "deposited_distance_angstrom": 4.267361,
+          "gc_insertion_code": "",
+          "gc_position": 235,
+          "predicted_b_position": 184,
+          "predicted_distance_angstrom": 49.917319,
+          "predicted_symmetric_pae_angstrom": 27.830277
+        }
+      ]
+    },
+    "contact_recovery": {
+      "4.0": {
+        "all_pairs_mapped": true,
+        "deposited_contact_cutoff_angstrom": 4.0,
+        "deposited_pair_count": 39,
+        "fraction_within_deposited_cutoff": 0.0,
+        "maximum_predicted_distance_angstrom": 72.183491,
+        "median_predicted_distance_angstrom": 60.654289,
+        "minimum_predicted_distance_angstrom": 52.34295,
+        "predicted_pairs_within_10_angstrom": 0,
+        "predicted_pairs_within_5_angstrom": 0,
+        "predicted_pairs_within_deposited_cutoff": 0
+      },
+      "4.5": {
+        "all_pairs_mapped": true,
+        "deposited_contact_cutoff_angstrom": 4.5,
+        "deposited_pair_count": 61,
+        "fraction_within_deposited_cutoff": 0.0,
+        "maximum_predicted_distance_angstrom": 74.218598,
+        "median_predicted_distance_angstrom": 60.266015,
+        "minimum_predicted_distance_angstrom": 48.490459,
+        "predicted_pairs_within_10_angstrom": 0,
+        "predicted_pairs_within_5_angstrom": 0,
+        "predicted_pairs_within_deposited_cutoff": 0
+      },
+      "5.0": {
+        "all_pairs_mapped": true,
+        "deposited_contact_cutoff_angstrom": 5.0,
+        "deposited_pair_count": 73,
+        "fraction_within_deposited_cutoff": 0.0,
+        "maximum_predicted_distance_angstrom": 74.218598,
+        "median_predicted_distance_angstrom": 60.42438,
+        "minimum_predicted_distance_angstrom": 48.490459,
+        "predicted_pairs_within_10_angstrom": 0,
+        "predicted_pairs_within_5_angstrom": 0,
+        "predicted_pairs_within_deposited_cutoff": 0
+      }
+    },
+    "footprint": {
+      "a5_variable_domains": {
+        "within_10_angstrom": 0,
+        "within_5_angstrom": 0
+      },
+      "coverage_within_10_angstrom": 0.9583,
+      "full_construct": {
+        "within_10_angstrom": 23,
+        "within_5_angstrom": 19
+      },
+      "gc_residue_count": 24,
+      "other_nonvariable_residues": {
+        "within_10_angstrom": 0,
+        "within_5_angstrom": 0
+      },
+      "purification_tags_after_light_domain": {
+        "within_10_angstrom": 23,
+        "within_5_angstrom": 19
+      },
+      "reference_deposited_cutoff_angstrom": 4.5,
+      "residues": [
+        {
+          "gc_position": 78,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 24.174756,
+            "full_construct": 4.200193,
+            "other_nonvariable_residues": 26.910386,
+            "purification_tags_after_light_domain": 4.200193
+          }
+        },
+        {
+          "gc_position": 82,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 31.993695,
+            "full_construct": 3.060222,
+            "other_nonvariable_residues": 32.684334,
+            "purification_tags_after_light_domain": 3.060222
+          }
+        },
+        {
+          "gc_position": 83,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 36.410163,
+            "full_construct": 2.22389,
+            "other_nonvariable_residues": 36.15488,
+            "purification_tags_after_light_domain": 2.22389
+          }
+        },
+        {
+          "gc_position": 84,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 39.899289,
+            "full_construct": 3.313611,
+            "other_nonvariable_residues": 39.920366,
+            "purification_tags_after_light_domain": 3.313611
+          }
+        },
+        {
+          "gc_position": 85,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 42.622911,
+            "full_construct": 1.320409,
+            "other_nonvariable_residues": 42.268734,
+            "purification_tags_after_light_domain": 1.320409
+          }
+        },
+        {
+          "gc_position": 86,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 46.054026,
+            "full_construct": 1.731826,
+            "other_nonvariable_residues": 45.524681,
+            "purification_tags_after_light_domain": 1.731826
+          }
+        },
+        {
+          "gc_position": 93,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 49.095877,
+            "full_construct": 2.994467,
+            "other_nonvariable_residues": 50.298266,
+            "purification_tags_after_light_domain": 2.994467
+          }
+        },
+        {
+          "gc_position": 94,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 45.597757,
+            "full_construct": 3.179412,
+            "other_nonvariable_residues": 47.463898,
+            "purification_tags_after_light_domain": 3.179412
+          }
+        },
+        {
+          "gc_position": 95,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 43.047673,
+            "full_construct": 5.766956,
+            "other_nonvariable_residues": 44.79239,
+            "purification_tags_after_light_domain": 5.766956
+          }
+        },
+        {
+          "gc_position": 96,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 39.591187,
+            "full_construct": 4.556264,
+            "other_nonvariable_residues": 41.827475,
+            "purification_tags_after_light_domain": 4.556264
+          }
+        },
+        {
+          "gc_position": 97,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 36.020125,
+            "full_construct": 3.175559,
+            "other_nonvariable_residues": 38.323525,
+            "purification_tags_after_light_domain": 3.175559
+          }
+        },
+        {
+          "gc_position": 98,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 36.682616,
+            "full_construct": 5.695533,
+            "other_nonvariable_residues": 39.24985,
+            "purification_tags_after_light_domain": 5.695533
+          }
+        },
+        {
+          "gc_position": 100,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 34.146787,
+            "full_construct": 2.711859,
+            "other_nonvariable_residues": 40.997426,
+            "purification_tags_after_light_domain": 2.711859
+          }
+        },
+        {
+          "gc_position": 101,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 33.514754,
+            "full_construct": 4.703648,
+            "other_nonvariable_residues": 38.716438,
+            "purification_tags_after_light_domain": 4.703648
+          }
+        },
+        {
+          "gc_position": 102,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 31.528613,
+            "full_construct": 3.656433,
+            "other_nonvariable_residues": 40.210659,
+            "purification_tags_after_light_domain": 3.656433
+          }
+        },
+        {
+          "gc_position": 135,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 30.614394,
+            "full_construct": 3.570837,
+            "other_nonvariable_residues": 33.779667,
+            "purification_tags_after_light_domain": 3.570837
+          }
+        },
+        {
+          "gc_position": 136,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 28.855276,
+            "full_construct": 5.0594,
+            "other_nonvariable_residues": 33.176485,
+            "purification_tags_after_light_domain": 5.0594
+          }
+        },
+        {
+          "gc_position": 137,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 25.70642,
+            "full_construct": 2.542354,
+            "other_nonvariable_residues": 31.181566,
+            "purification_tags_after_light_domain": 2.542354
+          }
+        },
+        {
+          "gc_position": 138,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 22.265811,
+            "full_construct": 4.70621,
+            "other_nonvariable_residues": 27.19757,
+            "purification_tags_after_light_domain": 4.70621
+          }
+        },
+        {
+          "gc_position": 139,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 22.306022,
+            "full_construct": 2.339656,
+            "other_nonvariable_residues": 32.477849,
+            "purification_tags_after_light_domain": 2.339656
+          }
+        },
+        {
+          "gc_position": 141,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 16.629531,
+            "full_construct": 3.667289,
+            "other_nonvariable_residues": 30.251488,
+            "purification_tags_after_light_domain": 3.667289
+          }
+        },
+        {
+          "gc_position": 232,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 27.444254,
+            "full_construct": 12.086697,
+            "other_nonvariable_residues": 35.705641,
+            "purification_tags_after_light_domain": 12.086697
+          }
+        },
+        {
+          "gc_position": 234,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 28.941984,
+            "full_construct": 6.696253,
+            "other_nonvariable_residues": 39.156729,
+            "purification_tags_after_light_domain": 6.696253
+          }
+        },
+        {
+          "gc_position": 235,
+          "nearest_distance_angstrom": {
+            "a5_variable_domains": 25.73368,
+            "full_construct": 2.656306,
+            "other_nonvariable_residues": 38.112332,
+            "purification_tags_after_light_domain": 2.656306
+          }
+        }
+      ],
+      "tag_and_full_construct_within_10_sets_identical": true,
+      "tags_alone_meet_50_percent_rule_at_10_angstrom": true
+    },
+    "rmsd": {
+      "a5_after_target_global_fit": {
+        "interface_ca_count": 29,
+        "interface_ca_rmsd_angstrom": 71.836807,
+        "variable_domain_ca_count": 220,
+        "variable_domain_ca_rmsd_angstrom": 63.728764
+      },
+      "a5_separate_domain_fits": {
+        "heavy_chain_ca_rmsd_angstrom": 1.259107,
+        "interface_ca_rmsd_angstrom": 2.062406,
+        "light_chain_ca_rmsd_angstrom": 0.802074
+      },
+      "target_global_fit": {
+        "shared_ca_count": 374,
+        "target_ca_rmsd_angstrom": 19.559305,
+        "target_interface_ca_count": 25,
+        "target_interface_ca_rmsd_after_global_fit_angstrom": 12.116925
+      }
+    },
+    "target_mapping": {
+      "all_residue_identities_match": true,
+      "author_to_sequential_position_map_verified_against_residue_map": true,
+      "shared_observed_residue_count": 374
+    }
+  },
+  "new_provider_jobs_requested": false,
+  "normalized_request_digest": "46f82097bacc125219f4dfdcad4edee91bdee46adf80cc18bc8964d12306cb58",
+  "review_id": "stage3-a5-msa-2026-11-29T06:41:00Z",
+  "schema_version": 1,
+  "single_seed_single_sample": true,
+  "source_digests": {
+    "artifacts/stage1/audit-e293c149206e3e48/residue_map.tsv": "37290647de5585ec9f513f115be03380eb06875c29113a5c1b7ea764eaaf0d6b",
+    "artifacts/stage1/audit-e293c149206e3e48/structure_final/a5_contacts.json": "9b6df3ce80babc472f254e57ca8176490da7ed9a4820a4d0acaefe24787f1d89",
+    "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_config.json": "039429419b9f49a3ebcc924bd46aae9bb0677396e90324218cd830b7282c111d",
+    "artifacts/stage2/a5-confidence-review/confidence_review.json": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741",
+    "artifacts/stage2/a5-pose-review/pose_review.json": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json": "7e4a4406a6e84b9577cf09975566d7039e3e43b6912d037c31d0c63c248453fb",
+    "artifacts/stage3/a5-msa-review/a5_msa_case.json": "a4326dcbb4164a71c311544ee7f1774e66292efe5791705ab2aaf6b49f29e4d7",
+    "artifacts/stage3/a5-msa-review/a5_msa_metrics_csv.json": "810b3c89a751a58322277abb9a84a2091216e9cbd127e4ba0bb551cd6c69b3fb",
+    "artifacts/stage3/a5-msa-review/a5_msa_pose_metrics.json": "45f0f6e2793a1b7309acf1bbd1a12a01de886dbe9ec2d74bb667b8f6de582bdc",
+    "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/live_record.json": "b949d4bf9ef64e11a968a5b1541bc9f011c65c86913bf2b5fb956fb269773787",
+    "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060"
+  },
+  "source_unchanged": true,
+  "status": "msa_improves_global_confidence_but_known_pose_not_recovered",
+  "strategy_effect": "Continue evaluating the independent BoltzGen design outputs. Do not submit candidates on Chai confidence alone and do not run further repeated Chai controls. Any finalist validation must use a separately reviewed alternative predictor or additional BoltzGen seed/model evidence with explicit approval."
+}

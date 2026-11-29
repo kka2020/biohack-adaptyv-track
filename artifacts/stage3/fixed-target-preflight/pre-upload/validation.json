@@ -1,0 +1,25 @@
+{
+  "case_id": "boltz_a5_fixed_target_control",
+  "created_utc": "2026-11-29T07:36:27Z",
+  "job_name_absent_before_and_after_validation": true,
+  "normalized_request_digest": null,
+  "normalized_settings_redacted": null,
+  "provider_compute_jobs_created": 0,
+  "requested_provider_jobs": 1,
+  "schema_version": 1,
+  "submission_called": false,
+  "target_file_registered": false,
+  "upload_called": false,
+  "validation": {
+    "error": "File \"target_5LJY_gc_disulfide_aware.pdb\" has not been uploaded. Please upload your file using the /upload endpoint.",
+    "errors": [
+      {
+        "field": "templateFiles",
+        "message": "File \"target_5LJY_gc_disulfide_aware.pdb\" has not been uploaded. Please upload your file using the /upload endpoint.",
+        "rule": "file_not_uploaded"
+      }
+    ],
+    "missing_fields": [],
+    "valid": false
+  }
+}

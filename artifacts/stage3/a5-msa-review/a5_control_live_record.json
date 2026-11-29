@@ -1,0 +1,210 @@
+{
+  "approval_id": "STAGE3-BOLTZGEN-PILOT-001",
+  "cap": {
+    "scope": "One MSA-enabled A5 control; one seed and one sample",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "case_id": "chai_a5_msa_control",
+  "ending_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 10,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 5,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 10
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.99,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 0.7,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 0.99
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-11-29T06:40:06Z",
+  "input_sha256": "12f0ad41b6845fc522897c6fdafd437e983e59703f391e410dd659915a948fed",
+  "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+  "live_record_path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/live_record.json",
+  "live_submitted": true,
+  "normalized_settings_redacted": {
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "pae_cutoff": 10,
+    "pdb100Templates": false,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVLGAAADDDDKAGWSHPQFEKGGGSGGGSGGGSWSHPQFEK",
+    "targetChains": "A",
+    "useMSA": true
+  },
+  "output_inventory": {
+    "archive_bytes": 12025132,
+    "archive_path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip",
+    "archive_sha256": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060",
+    "files": [
+      {
+        "bytes": 482072,
+        "compressed_bytes": 132960,
+        "name": "pred.model_idx_1.cif",
+        "sha256": "4ec5c3fecd3410b2680f7d1a688683c2d82e92dd51aca6b908cd52ec0dd9f80e"
+      },
+      {
+        "bytes": 1891,
+        "compressed_bytes": 442,
+        "name": "scores.model_idx_1.npz",
+        "sha256": "2ef993e6054c15b33f3d420655f1d3c7da2b9253609a2f9bb5420dceca784f75"
+      },
+      {
+        "bytes": 80,
+        "compressed_bytes": 57,
+        "name": "sampling.json",
+        "sha256": "aa83490925a336e262d77c8505e03eba7ab9bfc9daef93d5dbb0e4c4fc51abe6"
+      },
+      {
+        "bytes": 34487842,
+        "compressed_bytes": 9642727,
+        "name": "scores.model_idx_1.json",
+        "sha256": "42098b890b0a691b9e0f46f484848e543cc0f0aefdec5f794851ec14b4cc63bb"
+      },
+      {
+        "bytes": 772,
+        "compressed_bytes": 466,
+        "name": "input.fasta",
+        "sha256": "7529d20d5bd7617cd732f5de71f923c4d69bae4cd171ffa504d19534b0d1e6ff"
+      },
+      {
+        "bytes": 18831,
+        "compressed_bytes": 2982,
+        "name": "output.log",
+        "sha256": "6b9891eef5885e6b4711480c0ec6d31a6604e04e1f40839af7ec83485603e542"
+      },
+      {
+        "bytes": 739180,
+        "compressed_bytes": 728177,
+        "name": "pae_heatmap_1.png",
+        "sha256": "87641c35541cd9d28615fdf0b5adbf64b9dee8e63c5f61899394bcf6a6be3ebc"
+      },
+      {
+        "bytes": 452565,
+        "compressed_bytes": 113484,
+        "name": "pred.model_idx_1.pdb",
+        "sha256": "a3dd2c68dfedad9bcb492d0cf46b41b991d74781073b549c6ae39db8e165a09f"
+      },
+      {
+        "bytes": 835,
+        "compressed_bytes": 223,
+        "name": "pred.model_idx_1_ipsae.txt",
+        "sha256": "1714b14e066e002184b4686d85b6ea8b4538e5c7dfcd8fc9792ea04bf8202fb7"
+      },
+      {
+        "bytes": 124151,
+        "compressed_bytes": 10800,
+        "name": "pred.model_idx_1_ipsae_byres.txt",
+        "sha256": "32a8b6d0a0f25fe273aa0dc68b01b8dc44a0b39dd7dfd8ba9639bf1a95c99bc5"
+      },
+      {
+        "bytes": 525,
+        "compressed_bytes": 261,
+        "name": "metrics.csv",
+        "sha256": "f9375a6b6f37f0575319f11826004d79c1744d1eaefdf7ecb5e8fc3c1434d090"
+      },
+      {
+        "bytes": 452565,
+        "compressed_bytes": 113484,
+        "name": "best.pdb",
+        "sha256": "a3dd2c68dfedad9bcb492d0cf46b41b991d74781073b549c6ae39db8e165a09f"
+      },
+      {
+        "bytes": 1293,
+        "compressed_bytes": 766,
+        "name": "settings.json",
+        "sha256": "06e48c889aa619a5c24838d113963cf3c84cff2504e3a6facb9fc0ec5033b663"
+      },
+      {
+        "bytes": 164124,
+        "compressed_bytes": 28740,
+        "name": "stage3-gc-chai-a5-msa-control-fa020360_1.a3m",
+        "sha256": "444289d59c6b2a6b377de52616cbbcf8815d582cd5e37be7f46570c888b8f8f6"
+      },
+      {
+        "bytes": 5722362,
+        "compressed_bytes": 1244588,
+        "name": "stage3-gc-chai-a5-msa-control-fa020360_2.a3m",
+        "sha256": "7e0e4c35d74f9ec764e08daa177a4b0f0aba780890cee47815654702497361e5"
+      },
+      {
+        "bytes": 15689,
+        "compressed_bytes": 3079,
+        "name": "metrics.parquet",
+        "sha256": "f876c9b1e5a9057fbd5f6d082288a37a9bd60007a43c39e408f19ac0cd1b29e9"
+      }
+    ],
+    "signed_url_persisted": false
+  },
+  "request_digest": "46f82097bacc125219f4dfdcad4edee91bdee46adf80cc18bc8964d12306cb58",
+  "schema_version": 1,
+  "site_id": "A5_positive_control",
+  "submission": {
+    "automatic_retries": 0,
+    "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+    "live_submitted": true,
+    "status": "submitted",
+    "stored_job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+    "submission_attempts": 1
+  },
+  "terminal_job": {
+    "Completed": "2026-11-29 06:40:01",
+    "Created": "2026-11-29 06:33:49",
+    "JobName": "stage3-gc-chai-a5-msa-control-fa020360",
+    "JobStatus": "Complete",
+    "Started": "2026-11-29 06:37:22",
+    "Type": "chai"
+  },
+  "timing": {
+    "completed": "2026-11-29 06:40:01",
+    "created": "2026-11-29 06:33:49",
+    "queue_seconds": 213,
+    "runtime_seconds": 159,
+    "started": "2026-11-29 06:37:22"
+  },
+  "type": "chai",
+  "variants_submitted": 0
+}

@@ -1,0 +1,39 @@
+{
+  "active_jobs": [],
+  "all_jobs_terminal": true,
+  "approval": {
+    "path": "artifacts/stage3/bindcraft-default-live/approval.json",
+    "sha256": "cde73e3f99a06c30f3a46f1b73b164968b8e64594af8e8f2c8f62665e9c2be62"
+  },
+  "cancellation": {
+    "batch_status": "Stopped",
+    "child_status_counts": {
+      "Stopped": 10
+    },
+    "local_resume_process_stopped": true,
+    "method": "POST /stop-job",
+    "parent_status": "Stopped",
+    "provider_message": "Stopped 11 job(s) in batch \"stage3-gc-bindcraft-3d8-fa020360\"",
+    "recorded_at": "2026-11-29T07:16:02Z",
+    "requested_by_user": true,
+    "stopped_count": 11
+  },
+  "candidate_submission_recommended": false,
+  "cap_status": "cancelled_by_user",
+  "counts": {
+    "batch_children": 10,
+    "provider_compute_jobs": 10,
+    "requests": 1
+  },
+  "created_utc": "2026-11-29T07:16:02Z",
+  "current_action": "Provider work is stopped. Preserve all prior evidence and do not submit another job until the user provides and approves a different strategy.",
+  "next_step": "Await the new strategy; do not resume or resubmit the cancelled batch.",
+  "package": {
+    "package_normalized_digest": "f878503d62cad3541070938612753fbba69e73476e1bdafc6548e79184a88a2a",
+    "path": "artifacts/stage3/bindcraft-correction-2/correction_package.json",
+    "sha256": "d317327208b99d896e2bc00fa8dd40925e28fdce5df9ec1770a2074532f9338a"
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "bindcraft_cancelled_by_user"
+}

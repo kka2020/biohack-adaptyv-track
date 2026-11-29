@@ -1,0 +1,34 @@
+{
+  "active_jobs": [],
+  "all_jobs_terminal": true,
+  "automatic_retries": 0,
+  "candidate_submission_recommended": false,
+  "cases": {
+    "bindcraft_3d8_fallback": {
+      "cap_status": "cancelled_by_user",
+      "counts": {
+        "batch_children": 10,
+        "provider_compute_jobs": 10,
+        "requests": 1
+      },
+      "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+      "live_record": "artifacts/stage3/bindcraft-default-live/cases/bindcraft_3d8_fallback/live_record.json",
+      "submission": {
+        "automatic_retries": 0,
+        "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+        "live_submitted": true,
+        "status": "submitted",
+        "stored_job_name": "stage3-gc-bindcraft-3d8-fa020360 batch",
+        "submission_attempts": 1
+      },
+      "terminal_status": "Stopped"
+    }
+  },
+  "live_submitted": true,
+  "package_id": "STAGE3-BINDCRAFT-CORRECTION-002",
+  "package_normalized_digest": "f878503d62cad3541070938612753fbba69e73476e1bdafc6548e79184a88a2a",
+  "provider_compute_jobs_created": 10,
+  "schema_version": 1,
+  "submission_attempts": 1,
+  "updated_at": "2026-11-29T07:16:02Z"
+}

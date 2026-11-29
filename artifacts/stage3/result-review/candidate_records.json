@@ -1,0 +1,1845 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_4",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_3d8_design_spec_4",
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.83872,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 16.0,
+          "liability_score": 120.0,
+          "liability_violations_summary": "DeAmdHx2(pos16-83,sev10); DeAmdM(pos73,sev5); Isomx2(pos61-89,sev10); Isomer(pos61,sev5); TrpOxx2(pos35-46,sev10); MetOxx2(pos33-82,sev5); Polyreactivex4(pos8-107,sev5); UnpairedCysx2(pos22-95,sev10)"
+        },
+        "filter_rmsd_angstrom": 12.12888,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 21.538912242580473,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 20.364128259176123,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 18.055091186758858,
+            "position": 237
+          }
+        ],
+        "liability_score": 120.0,
+        "provider_design_iptm": 0.1865,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 19.43323,
+        "provider_rank": 1,
+        "target_core_ca_rmsd_angstrom": 2.9776350855102183
+      },
+      "provenance": {
+        "designed_region_sequence": "GTFSSYSSSGGSGYGEGLAGAGGQG",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "511e9af399b1f3443b5415c3b174b356fee81eb25472127b5cda0fb8e22b2b62",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+        "normalized_request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGVVQPGNSLRLSCAASGTFSSYGMSWVRQAPGKGLEWVSSISSSGGSTLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTALYYCTIGYGEGLAGAGGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_2",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_3d8_design_spec_2",
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.8349,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 136.0,
+          "liability_violations_summary": "DeAmdH(pos84,sev10); DeAmdM(pos74,sev5); DeAmdL(pos30,sev1); Isomx3(pos54-90,sev10); Isomerx2(pos54-62,sev5); FragM(pos107,sev5); TrpOxx2(pos36-113,sev10); MetOxx3(pos34-83,sev5); Polyreactivex4(pos8-94,sev5); UnpairedCysx2(pos22-96,sev10)"
+        },
+        "filter_rmsd_angstrom": 15.51754,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.628485976178455,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.5060961126411745,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 6.9971046046596115,
+            "position": 237
+          }
+        ],
+        "liability_score": 136.0,
+        "provider_design_iptm": 0.12341,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 23.46925,
+        "provider_rank": 2,
+        "target_core_ca_rmsd_angstrom": 3.8028363953425806
+      },
+      "provenance": {
+        "designed_region_sequence": "SGFTFSNYAISSDGSSTARSTYGYTGSTSDFDY",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "bb715746d7667a89b75f95077a86373020f091bad4571e3d90d92fa1f00a98a0",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+        "normalized_request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSNYAMGWFRQAPGKGRELVAAISSDGSSTYYPDSVEGRFTISRDNAKRMVYLQMNSLRAEDTAVYYCARSTYGYTGSTSDFDYWGQGTQVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_1",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_3d8_design_spec_1",
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.8454,
+        "developability": {
+          "liability_high_severity_violations": 11.0,
+          "liability_num_violations": 25.0,
+          "liability_score": 168.0,
+          "liability_violations_summary": "DeAmdHx4(pos68-97,sev10); DeAmdM(pos75,sev5); DeAmdLx3(pos67-99,sev1); Nglyx2(pos27-97,sev5); Isomx3(pos60-105,sev10); Isomer(pos60,sev5); FragM(pos106,sev5); TrpOxx2(pos35-112,sev10); MetOxx2(pos33-81,sev5); Polyreactivex4(pos8-92,sev5); UnpairedCysx2(pos22-94,sev10)"
+        },
+        "filter_rmsd_angstrom": 13.73955,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 4.742313689253466,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 4.49521604220585,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 6.281073493977974,
+            "position": 237
+          }
+        ],
+        "liability_score": 168.0,
+        "provider_design_iptm": 0.11778,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 23.94445,
+        "provider_rank": 3,
+        "target_core_ca_rmsd_angstrom": 2.4468941699124547
+      },
+      "provenance": {
+        "designed_region_sequence": "GNISYYGISSSGSTAVNSSNYISRDTSDYDY",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "85799a4bed35ba7571bd501f52508a44391edfe9775f40e5466fd44e3fa67654",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+        "normalized_request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGNISYYGMAWFRQAPGQEREFVAGISSSGSTLYADSVRGRFTNSRDNSKNTLYLQMNSLRAEDTAVYYCAVNSSNYISRDTSDYDYWGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_3",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_3d8_design_spec_3",
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.81189,
+        "developability": {
+          "liability_high_severity_violations": 12.0,
+          "liability_num_violations": 27.0,
+          "liability_score": 183.0,
+          "liability_violations_summary": "DeAmdHx4(pos72-106,sev10); DeAmdM(pos79,sev5); DeAmdLx3(pos71-105,sev1); Ngly(pos106,sev5); Isomx4(pos54-114,sev10); Isomerx2(pos54-64,sev5); FragM(pos115,sev5); TrpOxx2(pos36-121,sev10); MetOxx2(pos34-85,sev5); Polyreactivex5(pos8-100,sev5); UnpairedCysx2(pos22-98,sev10)"
+        },
+        "filter_rmsd_angstrom": 22.28274,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 39.73432539708485,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 39.25304599688238,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 36.875348465909255,
+            "position": 237
+          }
+        ],
+        "liability_score": 183.0,
+        "provider_design_iptm": 0.54287,
+        "provider_design_to_target_ipsae": 0.14331,
+        "provider_ipSAE_AB": 0.018095,
+        "provider_min_design_to_target_pae": 8.4382,
+        "provider_rank": 4,
+        "target_core_ca_rmsd_angstrom": 2.879768842339022
+      },
+      "provenance": {
+        "designed_region_sequence": "GSAGSDYPVLGDGGGAASAVGKSKSNGSTAALRDTSSYAY",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "4e244ae49a42828dec9c9a4309238d4bb048c76a7e51783c752ea2bea1e3d27d",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+        "normalized_request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGSAGSDYPMAWFRQAPGQEREFVAGVLGDGGGAASLYADSVRGRFTNSRDNSKNTLYLQMNSLRAEDTAVYYCAVGKSKSNGSTAALRDTSSYAYWGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_0",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_3d8_design_spec_0",
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.82106,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 132.0,
+          "liability_violations_summary": "DeAmdHx2(pos56-87,sev10); DeAmdMx2(pos77-80,sev5); DeAmdLx2(pos55-79,sev1); Isomx2(pos30-92,sev10); Isomerx2(pos30-92,sev5); TrpOxx2(pos37-119,sev10); MetOx(pos86,sev5); Polyreactivex5(pos8-97,sev5); UnpairedCysx2(pos22-99,sev10)"
+        },
+        "filter_rmsd_angstrom": 12.4011,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 24.70031465309071,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 20.774698108156926,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.643446349630082,
+            "position": 237
+          }
+        ],
+        "liability_score": 132.0,
+        "provider_design_iptm": 0.11735,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 24.93259,
+        "provider_rank": 5,
+        "target_core_ca_rmsd_angstrom": 2.056839741757522
+      },
+      "provenance": {
+        "designed_region_sequence": "GGSLDSSYKGSNGGSKRSGDVKDVKDESDYDYW",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "081fa86559997f07992e118faeecacdb047e7d353a57a86ea57967244f5b2c4d",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+        "normalized_request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQAGGSLSISCAASGGSLDSSYVLGWFRQAPGKEREFVAAIKGSNGGSKTIGPPNVEGRFTISRDNAKNTGYLQMNSLAPDDTAVYYCGAGRSGDVKDVKDESDYDYWGRGTQVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_2",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_a5_design_spec_2",
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.85501,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 19.0,
+          "liability_score": 131.0,
+          "liability_violations_summary": "DeAmdH(pos86,sev10); DeAmdMx2(pos76-79,sev5); DeAmdL(pos78,sev1); Isomx2(pos64-92,sev10); Isomer(pos64,sev5); FragM(pos60,sev5); TrpOxx3(pos37-111,sev10); MetOxx2(pos35-85,sev5); Polyreactivex3(pos8-96,sev5); UnpairedCysx2(pos22-98,sev10); HighNetCharge(sev5)"
+        },
+        "filter_rmsd_angstrom": 26.28106,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 35.25938363084633,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 33.908206916319216,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 28.657516785522297,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 24.805658253179693,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 22.233634006969776,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 16.60966925929281,
+            "position": 100
+          }
+        ],
+        "liability_score": 131.0,
+        "provider_design_iptm": 0.2134,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 18.81212,
+        "provider_rank": 1,
+        "target_core_ca_rmsd_angstrom": 3.05221011637499
+      },
+      "provenance": {
+        "designed_region_sequence": "GSGAFSSYAIWGSSSTRTRAYSLYGSFDY",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "7412bd42b064a6ade4db65d5998e418e62f7f5a21674420bacb3cb3c10880766",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+        "normalized_request_digest": "8f98dfb9f165d645c64543eaf6e758934e8d4ac205beed0c5f53d4a25068752f",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGGSLRLSCAASGSGAFSSYAMAWYRQAPGKGRELVAGIWGSSSTRTSYADSVKGRFTISRDNAKNTLYLQMNSLRPEDTAVYYCARAYSLYGSFDYWGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_3",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_a5_design_spec_3",
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.8473,
+        "developability": {
+          "liability_high_severity_violations": 9.0,
+          "liability_num_violations": 19.0,
+          "liability_score": 140.0,
+          "liability_violations_summary": "DeAmdHx2(pos16-84,sev10); DeAmdM(pos74,sev5); Isomx2(pos62-90,sev10); Isomer(pos62,sev5); TrpOxx3(pos36-105,sev10); MetOxx2(pos34-83,sev5); Polyreactivex5(pos8-98,sev5); UnpairedCysx2(pos22-96,sev10); HighNetCharge(sev5)"
+        },
+        "filter_rmsd_angstrom": 12.82557,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 32.26332134846518,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 31.296979152118844,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 24.830615458377178,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 23.935162348706132,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 18.97306543028829,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 12.419969955903213,
+            "position": 100
+          }
+        ],
+        "liability_score": 140.0,
+        "provider_design_iptm": 0.17906,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 19.48132,
+        "provider_rank": 2,
+        "target_core_ca_rmsd_angstrom": 2.2633149054466917
+      },
+      "provenance": {
+        "designed_region_sequence": "GFTFSSGGISSSGGSKVGGSTAVWGQG",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "94f8e7af702668ad074a56f986a83cc9476f5985863b0c993aaaddb019e6357c",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+        "normalized_request_digest": "8f98dfb9f165d645c64543eaf6e758934e8d4ac205beed0c5f53d4a25068752f",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGNSLRLSCAASGFTFSSGGMSWVRQAPGKGLEWVSSISSSGGSKLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTAVYYCTVGGSTAVWGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_1",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_a5_design_spec_1",
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.8335,
+        "developability": {
+          "liability_high_severity_violations": 11.0,
+          "liability_num_violations": 19.0,
+          "liability_score": 150.0,
+          "liability_violations_summary": "DeAmdHx4(pos16-105,sev10); DeAmdMx2(pos72-99,sev5); Ngly(pos99,sev5); Isomx2(pos60-88,sev10); Isomer(pos60,sev5); TrpOxx3(pos35-112,sev10); MetOxx2(pos33-81,sev5); Polyreactivex2(pos8-92,sev5); UnpairedCysx2(pos22-94,sev10)"
+        },
+        "filter_rmsd_angstrom": 18.21183,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.634304396328025,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 13.252939858996948,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 7.364472255732382,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 4.01191168065969,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.0659279991830304,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.152391827386356,
+            "position": 100
+          }
+        ],
+        "liability_score": 150.0,
+        "provider_design_iptm": 0.14031,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 22.80412,
+        "provider_rank": 3,
+        "target_core_ca_rmsd_angstrom": 2.793829744401772
+      },
+      "provenance": {
+        "designed_region_sequence": "GTFSSYSSSGSSYNNSSTYNSGYFDYWGQG",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "06f85fb20afe3bdd02154ed4f9c1da63eff0a469fe5b25e2a7b01b8618ea885f",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+        "normalized_request_digest": "8f98dfb9f165d645c64543eaf6e758934e8d4ac205beed0c5f53d4a25068752f",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGVVQPGNSLRLSCAASGTFSSYGMSWVRQAPGKGLEWVSSISSSGSTLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTALYYCTISYNNSSTYNSGYFDYWGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_4",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_a5_design_spec_4",
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.82634,
+        "developability": {
+          "liability_high_severity_violations": 9.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 141.0,
+          "liability_violations_summary": "DeAmdHx2(pos51-83,sev10); DeAmdMx2(pos73-76,sev5); DeAmdL(pos75,sev1); Isomx2(pos53-88,sev10); Isomerx2(pos53-88,sev5); FragH(pos107,sev10); TrpOxx2(pos35-117,sev10); MetOx(pos82,sev5); Polyreactivex5(pos8-98,sev5); UnpairedCysx2(pos22-95,sev10)"
+        },
+        "filter_rmsd_angstrom": 8.90153,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 20.558531784267007,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 22.97774981065707,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 23.078252252479302,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 19.93141179461475,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 13.336146085329618,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.224853682897887,
+            "position": 100
+          }
+        ],
+        "liability_score": 141.0,
+        "provider_design_iptm": 0.17007,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 19.82441,
+        "provider_rank": 4,
+        "target_core_ca_rmsd_angstrom": 2.26456994157413
+      },
+      "provenance": {
+        "designed_region_sequence": "ILGVGGNSDGTIGGLSYPPADPKDESGFDYW",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "5b8bef4b44509cd7bcde15762d5b5d74c847a0e3ff8fc1aab3f0f077c1e30c23",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+        "normalized_request_digest": "8f98dfb9f165d645c64543eaf6e758934e8d4ac205beed0c5f53d4a25068752f",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQAGGSLSISCAASILGVGGVLGWFRQAPGKEREFVAAINSDGTITIGPPNVEGRFTISRDNAKNTGYLQMNSLAPDDTAVYYCGAGGGLSYPPADPKDESGFDYWGRGTQVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_0",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_a5_design_spec_0",
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.85637,
+        "developability": {
+          "liability_high_severity_violations": 9.0,
+          "liability_num_violations": 18.0,
+          "liability_score": 131.0,
+          "liability_violations_summary": "DeAmdHx2(pos16-86,sev10); DeAmdM(pos76,sev5); DeAmdL(pos32,sev1); Isomx2(pos64-92,sev10); Isomer(pos64,sev5); TrpOxx3(pos38-110,sev10); MetOxx2(pos36-85,sev5); Polyreactivex4(pos8-101,sev5); UnpairedCysx2(pos22-98,sev10)"
+        },
+        "filter_rmsd_angstrom": 21.99644,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 26.611033317220627,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 26.587905158999227,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 21.833891091910647,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 16.514754870957777,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 12.818670338281866,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 8.257405699551265,
+            "position": 100
+          }
+        ],
+        "liability_score": 131.0,
+        "provider_design_iptm": 0.14252,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 24.12698,
+        "provider_rank": 5,
+        "target_core_ca_rmsd_angstrom": 2.447399396737955
+      },
+      "provenance": {
+        "designed_region_sequence": "GSGFTFSNYYISGTGSSTRGGGGSYFDYWGQG",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "6cd72e17eebdaec173c950ac3fea3ac01fcf612ef1c3f9bce5ff05fc6e884106",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+        "normalized_request_digest": "8f98dfb9f165d645c64543eaf6e758934e8d4ac205beed0c5f53d4a25068752f",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGNSLRLSCAASGSGFTFSNYYMSWVRQAPGKGLEWVSSISGTGSSTLYADSVKGRFTISRDNAKTTLYLQMNSLRPEDTAVYYCTRGGGGSYFDYWGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_1",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_1",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.7014,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_1.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.87649,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 10.0,
+          "liability_score": 90.0,
+          "liability_violations_summary": "AspCleave(pos91,sev10); NTCycl(pos1,sev5); ProtTrypx6(pos17-100,sev10); TrpOx(pos34,sev10); HydroPatch(pos45,sev5)"
+        },
+        "filter_rmsd_angstrom": 15.57765,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 7.5220224683043835,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 4.936165691019238,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 12.227097561681177,
+            "position": 237
+          }
+        ],
+        "liability_score": 90.0,
+        "provider_design_iptm": 0.4459,
+        "provider_design_to_target_ipsae": 0.0751,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 11.67821,
+        "provider_rank": 1,
+        "target_core_ca_rmsd_angstrom": 1.9944543141932514
+      },
+      "provenance": {
+        "designed_region_sequence": "QVQLTQPPSLSASVGDRVTISARASQSISTNLSWYQQKPGQAPKLLIYYASNLASGVPSRFSGSGSGTDFTLTISSLQPEDEATYYAQQDDSLTFGQGTKVTIK",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "1aad67a2eae4aca94671c2ff89e7bf6956afbf49d98d0080c9795aca0a12f6eb",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+        "normalized_request_digest": "50c56b3603bc10a4f1efda819c138be45e745aaeadd8441a41c9153d95f75d3d",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "QVQLTQPPSLSASVGDRVTISARASQSISTNLSWYQQKPGQAPKLLIYYASNLASGVPSRFSGSGSGTDFTLTISSLQPEDEATYYAQQDDSLTFGQGTKVTIK",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_0",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_0",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 1.02423,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.86239,
+        "developability": {
+          "liability_high_severity_violations": 14.0,
+          "liability_num_violations": 17.0,
+          "liability_score": 155.0,
+          "liability_violations_summary": "AspCleavex2(pos39-86,sev10); ProtTrypx9(pos6-74,sev10); MetOx(pos68,sev5); TrpOxx3(pos9-34,sev10); HydroPatchx2(pos20-80,sev5)"
+        },
+        "filter_rmsd_angstrom": 19.51424,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 19.847886997052274,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.834663131964536,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 16.973430405231184,
+            "position": 237
+          }
+        ],
+        "liability_score": 155.0,
+        "provider_design_iptm": 0.1524,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 21.23036,
+        "provider_rank": 2,
+        "target_core_ca_rmsd_angstrom": 2.2788741548553446
+      },
+      "provenance": {
+        "designed_region_sequence": "SGGSVKLSWKASGYTFTSSYIYWFRQAPGKEREWVGSIDPSSGGTSYAQSVKGRVTITADKSSSTAYMELSSLRSEDTAVYYAQADSPTGDYFGQGTLVTVSS",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "7eab42d934be28ad2682048888ba8908b9721c92f8a8044fd89c24708290182d",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+        "normalized_request_digest": "50c56b3603bc10a4f1efda819c138be45e745aaeadd8441a41c9153d95f75d3d",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "SGGSVKLSWKASGYTFTSSYIYWFRQAPGKEREWVGSIDPSSGGTSYAQSVKGRVTITADKSSSTAYMELSSLRSEDTAVYYAQADSPTGDYFGQGTLVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_3",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_3",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 1.26378,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.8158,
+        "developability": {
+          "liability_high_severity_violations": 6.0,
+          "liability_num_violations": 8.0,
+          "liability_score": 70.0,
+          "liability_violations_summary": "AspCleavex3(pos21-71,sev10); NTCycl(pos1,sev5); ProtTrypx3(pos31-57,sev10); HydroPatch(pos54,sev5)"
+        },
+        "filter_rmsd_angstrom": 16.80747,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 43.466024813213096,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 42.07264030183285,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 44.144028008208934,
+            "position": 237
+          }
+        ],
+        "liability_score": 70.0,
+        "provider_design_iptm": 0.28905,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 17.16091,
+        "provider_rank": 3,
+        "target_core_ca_rmsd_angstrom": 3.798043776907691
+      },
+      "provenance": {
+        "designed_region_sequence": "NVTAVAEFSTGTVTLTYDANDPSTITATVTKADGSTITKTVTAPGATGPVASDVLLKADDNVAVLELTTADGAVVTVTVDAATGEVTVTTTA",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "3135b01fe5256af75e6a88f26a30ab864d8bcebdd0577aa673cf4532aff972b8",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+        "normalized_request_digest": "50c56b3603bc10a4f1efda819c138be45e745aaeadd8441a41c9153d95f75d3d",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "NVTAVAEFSTGTVTLTYDANDPSTITATVTKADGSTITKTVTAPGATGPVASDVLLKADDNVAVLELTTADGAVVTVTVDAATGEVTVTTTA",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_4",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_4",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 1.25342,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_4.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.81431,
+        "developability": {
+          "liability_high_severity_violations": 14.0,
+          "liability_num_violations": 18.0,
+          "liability_score": 160.0,
+          "liability_violations_summary": "AspBridgex2(pos73-83,sev10); AspCleave(pos100,sev10); ProtTrypx9(pos19-86,sev10); MetOxx2(pos34-82,sev5); TrpOxx2(pos36-105,sev10); HydroPatchx2(pos78-92,sev5)"
+        },
+        "filter_rmsd_angstrom": 20.9516,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 8.734151473517418,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 4.531396670387524,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 10.221663091415099,
+            "position": 237
+          }
+        ],
+        "liability_score": 160.0,
+        "provider_design_iptm": 0.10779,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 25.37483,
+        "provider_rank": 4,
+        "target_core_ca_rmsd_angstrom": 4.543210328041527
+      },
+      "provenance": {
+        "designed_region_sequence": "EVQLVESGGGLVQAGGSLRLSEAASGFSISDYGMGWGRQAPGKEREGVAGIGSSGGTGYAGSVKGRFTISKDNSKNTVYLQMNSLKPEDTAVYYEIAGSDSGGYWGQGTQVTVSS",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "4e4e4da0935dbe762ec8dfbb546ea3bfd28b8f7a00695d6327dc90826554a511",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+        "normalized_request_digest": "50c56b3603bc10a4f1efda819c138be45e745aaeadd8441a41c9153d95f75d3d",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQAGGSLRLSEAASGFSISDYGMGWGRQAPGKEREGVAGIGSSGGTGYAGSVKGRFTISKDNSKNTVYLQMNSLKPEDTAVYYEIAGSDSGGYWGQGTQVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_2",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_2",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.77564,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.8526,
+        "developability": {
+          "liability_high_severity_violations": 15.0,
+          "liability_num_violations": 19.0,
+          "liability_score": 170.0,
+          "liability_violations_summary": "AspBridgex2(pos74-84,sev10); AspCleavex2(pos62-99,sev10); ProtTrypx9(pos19-87,sev10); MetOxx2(pos34-83,sev5); TrpOxx2(pos36-104,sev10); HydroPatchx2(pos79-93,sev5)"
+        },
+        "filter_rmsd_angstrom": 14.33733,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 7.13166935693579,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 6.5704026697075015,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 9.647711274036968,
+            "position": 237
+          }
+        ],
+        "liability_score": 170.0,
+        "provider_design_iptm": 0.10774,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 25.35914,
+        "provider_rank": 5,
+        "target_core_ca_rmsd_angstrom": 2.181187928953373
+      },
+      "provenance": {
+        "designed_region_sequence": "EVQLVESGGGLVQPGGSLRLSEAASGFTFSSYDMSWYRQAPGKERELVASISSSGGSTYYADSVKGRFTISRDNAKNTLYLQMNSLKAEDTAVYYEAVDGGAYWGQGTQVTVSS",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "ab02400c3ad2828cb9aef30e823b4cc69852c800d2c0983cdbc2dfdee628dc09",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+        "normalized_request_digest": "50c56b3603bc10a4f1efda819c138be45e745aaeadd8441a41c9153d95f75d3d",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGGSLRLSEAASGFTFSSYDMSWYRQAPGKERELVASISSSGGSTYYADSVKGRFTISRDNAKNTLYLQMNSLKAEDTAVYYEAVDGGAYWGQGTQVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          234,
+          235,
+          237
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "3D8"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_1",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_1",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.64953,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_1.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.86131,
+        "developability": {
+          "liability_high_severity_violations": 15.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 175.0,
+          "liability_violations_summary": "AspBridgex2(pos74-84,sev10); AspCleave(pos62,sev10); ProtTrypx10(pos19-87,sev10); MetOxx2(pos34-83,sev5); TrpOxx2(pos36-110,sev10); HydroPatchx3(pos79-105,sev5)"
+        },
+        "filter_rmsd_angstrom": 17.13923,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 32.34294863624008,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 32.92691325438619,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 27.772861926617846,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 25.021198569246238,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 20.404020544789365,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 14.528502648226018,
+            "position": 100
+          }
+        ],
+        "liability_score": 175.0,
+        "provider_design_iptm": 0.45786,
+        "provider_design_to_target_ipsae": 0.10822,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 10.11871,
+        "provider_rank": 1,
+        "target_core_ca_rmsd_angstrom": 1.658828318704372
+      },
+      "provenance": {
+        "designed_region_sequence": "EVQLVESGGGLVQPGGSLRLSEAASGFTFSSYNMGWFRQAPGKERELVASISSSGSSKYYADSVKGRFTISRDNAKNTLYLQMNSLKAEDTAVYYEAVSSSSGTYLFDYWGQGTQVTVSS",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "ca1fa04cb657003413ed4a4c26b24835ea566beb272a239ae6811155eb8382a0",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-a5-fa020360",
+        "normalized_request_digest": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "EVQLVESGGGLVQPGGSLRLSEAASGFTFSSYNMGWFRQAPGKERELVASISSSGSSKYYADSVKGRFTISRDNAKNTLYLQMNSLKAEDTAVYYEAVSSSSGTYLFDYWGQGTQVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_3",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_3",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 3.60618,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.75931,
+        "developability": {
+          "liability_high_severity_violations": 10.0,
+          "liability_num_violations": 11.0,
+          "liability_score": 105.0,
+          "liability_violations_summary": "AspCleave(pos82,sev10); ProtTrypx7(pos24-110,sev10); TrpOxx2(pos35-88,sev10); HydroPatch(pos85,sev5)"
+        },
+        "filter_rmsd_angstrom": 23.17784,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 63.26267190590609,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 63.131437326820844,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 62.48090852141988,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 61.12206726613268,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 55.12143049027511,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 52.672185140640686,
+            "position": 100
+          }
+        ],
+        "liability_score": 105.0,
+        "provider_design_iptm": 0.1471,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 21.97719,
+        "provider_rank": 2,
+        "target_core_ca_rmsd_angstrom": 3.0011338864415853
+      },
+      "provenance": {
+        "designed_region_sequence": "DTVLTQSPASLTVSVGETATITGRASQGVSSALNWYQQRPGQERETLIGGASGAGGLGSGRFSGSGSGTDFTLTISSAQLEDSAVYYWAGGTSSSRGSDDASYARGQGTRLTVSS",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "8969aa2544fa13871a205abbdd2215b50c9436036e45649fb834e55060e250c8",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-a5-fa020360",
+        "normalized_request_digest": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "DTVLTQSPASLTVSVGETATITGRASQGVSSALNWYQQRPGQERETLIGGASGAGGLGSGRFSGSGSGTDFTLTISSAQLEDSAVYYWAGGTSSSRGSDDASYARGQGTRLTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_0",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_0",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.95861,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.81945,
+        "developability": {
+          "liability_high_severity_violations": 15.0,
+          "liability_num_violations": 21.0,
+          "liability_score": 180.0,
+          "liability_violations_summary": "AspBridge(pos67,sev10); AspCleavex2(pos45-85,sev10); ProtTrypx9(pos4-70,sev10); MetOxx3(pos1-66,sev5); TrpOxx3(pos7-89,sev10); HydroPatchx3(pos62-87,sev5)"
+        },
+        "filter_rmsd_angstrom": 22.3603,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 38.57643817832467,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 38.26173924425227,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 35.65893010661741,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 34.37282869895787,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 33.06052825341516,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 25.740995418416983,
+            "position": 100
+          }
+        ],
+        "liability_score": 180.0,
+        "provider_design_iptm": 0.13079,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 23.74037,
+        "provider_rank": 3,
+        "target_core_ca_rmsd_angstrom": 2.32394587780279
+      },
+      "provenance": {
+        "designed_region_sequence": "MSVRLSWTASTSSAYYMGWFRQAPGKEREFVASINLSTGDTYYADSVKGRFTISRDTSKNTVYLQMNSLKPEDTAVYYAQEQTSDGVYWGQGTLLTVSS",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "c62dafb6a54053a842bbcfa9ecac264334d49c55b6ed2fe6827feccda46b1043",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-a5-fa020360",
+        "normalized_request_digest": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "MSVRLSWTASTSSAYYMGWFRQAPGKEREFVASINLSTGDTYYADSVKGRFTISRDTSKNTVYLQMNSLKPEDTAVYYAQEQTSDGVYWGQGTLLTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_4",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_4",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 3.59016,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_4.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 1,
+        "design_filters_pass": false,
+        "design_ptm": 0.7189,
+        "developability": {
+          "liability_high_severity_violations": 9.0,
+          "liability_num_violations": 10.0,
+          "liability_score": 95.0,
+          "liability_violations_summary": "AspBridge(pos76,sev10); ProtTrypx5(pos18-102,sev10); TrpOxx3(pos34-88,sev10); HydroPatch(pos2,sev5)"
+        },
+        "filter_rmsd_angstrom": 6.22544,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 31.328570778457433,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 31.317803142448415,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 27.274483466357474,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 24.83690252090795,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 20.40580406327218,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.238424599631333,
+            "position": 100
+          }
+        ],
+        "liability_score": 95.0,
+        "provider_design_iptm": 0.22685,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 17.84342,
+        "provider_rank": 4,
+        "target_core_ca_rmsd_angstrom": 3.8869564829538232
+      },
+      "provenance": {
+        "designed_region_sequence": "DVVVTQSPSSLSASPGERVTITGRASQSVGGVAWWGTLSSSGTAAAAAAATAAAAAAASTARGSGSGTTFTLEIENARPSDAGTYYAWAASAGGAGTGGGTKLEV",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "c0092ad239ef8e4d661d669280ab0028fb0f8954f406f720894004caf02acf6e",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-a5-fa020360",
+        "normalized_request_digest": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "DVVVTQSPSSLSASPGERVTITGRASQSVGGVAWWGTLSSSGTAAAAAAATAAAAAAASTARGSGSGTTFTLEIENARPSDAGTYYAWAASAGGAGTGGGTKLEV",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_2",
+      "caveats": [
+        "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+        "The selected epitope remains provisional and the assay conformation is unknown.",
+        "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline."
+      ],
+      "evidence_status": "real_observed",
+      "failed_checks": [],
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_2",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.88771,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.81702,
+        "developability": {
+          "liability_high_severity_violations": 16.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 180.0,
+          "liability_violations_summary": "AspBridgex2(pos19-71,sev10); AspCleave(pos49,sev10); ProtTrypx10(pos6-84,sev10); DPP4(pos1,sev5); MetOxx2(pos21-70,sev5); TrpOxx3(pos9-83,sev10); HydroPatch(pos80,sev5)"
+        },
+        "filter_rmsd_angstrom": 31.71242,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 55.7509230150696,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 57.918002075169426,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 55.90577659710731,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 53.41713842257748,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 48.26918532142871,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 44.8254345181887,
+            "position": 100
+          }
+        ],
+        "liability_score": 180.0,
+        "provider_design_iptm": 0.11852,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 24.58673,
+        "provider_rank": 5,
+        "target_core_ca_rmsd_angstrom": 2.505851487713996
+      },
+      "provenance": {
+        "designed_region_sequence": "PGASLRLSWKAPSSYGTVNAMSWFRQAPGKERELVAAISSSGSSTYYADSVKGRFTISRDTSTSTAYLQMNSLKSEDTAVYYWKAETSYGDYFGQGTQVTVSS",
+        "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "output_sha256": "7908507122736b638143743a4f90e2a959389382bad8d54358db8d745c52b0c5",
+        "run_id": "stage3-correction-live",
+        "score_table": "final_ranked_designs/all_designs_metrics_complete.csv",
+        "source_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/results.zip",
+        "structure_member": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.cif"
+      },
+      "provider": {
+        "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+        "job_authorized": true,
+        "job_name": "stage3-gc-bg-protein-a5-fa020360",
+        "normalized_request_digest": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40",
+        "used": true,
+        "within_spend_cap": true
+      },
+      "sequence": "PGASLRLSWKAPSSYGTVNAMSWFRQAPGKERELVAAISSSGSSTYYADSVKGRFTISRDTSTSTAYLQMNSLKSEDTAVYYWKAETSYGDYFGQGTQVTVSS",
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+        "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+      ],
+      "work_completed": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+    }
+  ],
+  "schema_version": 1
+}

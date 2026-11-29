@@ -1,0 +1,100 @@
+{
+  "approval_status": "pending_explicit_user_approval",
+  "approved": false,
+  "cap": {
+    "scope": "One bounded BoltzGen pilot with five raw designs and two final designs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "case_id": "boltzgen_protein_a5",
+  "correction": {
+    "previous_normalized_request_digest": "6e092457df99fabb976c837fea9d99a2a85be2edb59c87f0b125e7a3d4f872e8",
+    "previous_submission_outcome": "rejected_http_400_before_job_creation",
+    "reason": "The original normalized default was rejected by submit-job because this field is allowed only when scaffold=custom. Validation still returns it; it is removed here and the corrected request must be revalidated before submission.",
+    "rejected_live_record": {
+      "path": "artifacts/stage3/pilot-live/cases/boltzgen_protein_a5/live_record.json",
+      "sha256": "d809bb6488bf5c0753f54a46fce03073746b7630bb070ec515a587ae12bb75d3"
+    },
+    "removed_field": "frameworkInputType"
+  },
+  "created_utc": "2026-11-29T06:36:02Z",
+  "existing_job": null,
+  "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+  "job_name": "stage3-gc-bg-protein-a5-fa020360",
+  "job_name_absent_before_validation": true,
+  "live_submitted": false,
+  "modality": "protein",
+  "normalized_request_digest": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40",
+  "normalized_settings_redacted": {
+    "binderType": "protein",
+    "bindingSite": {
+      "A": "85 86 94 95 97 100"
+    },
+    "budget": 2,
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "filterBindingSite": true,
+    "lengthRange": "90,120",
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "<account>/target_5LJY_gc.pdb"
+  },
+  "provider_compute_jobs_created": 0,
+  "request_path": "artifacts/stage3/pilot-preflight/requests/boltzgen_protein_a5.json",
+  "request_sha256": "f693f7e628298734df74f566459258662b2a95d0ca5fc41b436a2c709c7c529f",
+  "requested_provider_jobs": 1,
+  "schema_version": 1,
+  "settings": {
+    "binderType": "protein",
+    "bindingSite": {
+      "A": "85 86 94 95 97 100"
+    },
+    "budget": 2,
+    "filterBindingSite": true,
+    "lengthRange": "90,120",
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "target_5LJY_gc.pdb"
+  },
+  "site_id": "A5_contacts_4.5_connected_exposed_6",
+  "submission_attempts": 0,
+  "type": "boltzgen",
+  "validation": {
+    "job_name": "stage3-gc-bg-protein-a5-fa020360",
+    "normalized": {
+      "binderType": "protein",
+      "bindingSite": {
+        "A": "85 86 94 95 97 100"
+      },
+      "budget": 2,
+      "claude_inference_optimization": "off",
+      "dist_cutoff": 10,
+      "filterBindingSite": true,
+      "frameworkInputType": "structure",
+      "lengthRange": "90,120",
+      "numDesigns": 5,
+      "omitAAs": "C",
+      "pae_cutoff": 10,
+      "runIpsae": true,
+      "saveIntermediates": true,
+      "scaffold": "default",
+      "skipRefolding": false,
+      "targetChains": "A",
+      "targetFile": "<account>/target_5LJY_gc.pdb"
+    },
+    "valid": true
+  },
+  "validation_path": "artifacts/stage3/pilot-preflight/validations/boltzgen_protein_a5.json",
+  "validation_sha256": "07b2db03855de168cbc4e9a178a03c975155858b767ef458939e64165620df88"
+}

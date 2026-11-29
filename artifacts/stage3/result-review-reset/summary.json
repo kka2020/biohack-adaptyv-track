@@ -1,0 +1,43 @@
+{
+  "candidate_count": 20,
+  "caveats": [
+    "All four jobs completed and all 20 structures/score tables were analyzed; completion is not evidence of binding.",
+    "Every returned sequence is unique, bare, single-chain, standard-alphabet, and at most 250 residues, but format eligibility is not scientific readiness.",
+    "The four original BoltzGen submissions were corrected before execution; no A5 Chai duplicate or additional candidate job was created."
+  ],
+  "created_utc": "2026-11-29T07:30:03Z",
+  "evaluation": {
+    "path": "artifacts/stage3/result-review-reset/evaluation.json",
+    "sha256": "59f5768864907b5f9b2352826e0d6c67cd66df9a3659a729feab70258365b773"
+  },
+  "export_authorized": false,
+  "export_candidate_count": 0,
+  "independent_validation_ready_candidate_ids": [],
+  "interpretation": "All 20 real designs were evaluated, not only the provider's final two per run. No independent candidate validation was inferred or upgraded. No candidate is recommended for submission and no independent prediction is justified by a passing shortlist.",
+  "new_provider_jobs_requested": false,
+  "next_action": "Review a separately approved fallback design strategy rather than repeating the same BoltzGen settings or spending on independent predictions for failed candidates.",
+  "provider_pass_filter_count": 0,
+  "records": {
+    "path": "artifacts/stage3/result-review-reset/candidate_records.json",
+    "sha256": "5e816e62fca86e648d53c3cff2ad9b6c13f3bfb4f79fa8397981a5eab30dfe2b"
+  },
+  "schema_version": 1,
+  "selection": {
+    "path": "artifacts/stage3/result-review-reset/selection.json",
+    "sha256": "e02fbcbaeff954f40600ad5fe63c4f0f22fee21fb288ba64f361c38aeb3b624f"
+  },
+  "source_digests": {
+    "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_config.json": "039429419b9f49a3ebcc924bd46aae9bb0677396e90324218cd830b7282c111d",
+    "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/live_record.json": "1b3fb3f41cc3b9c77a1fb20f44948f3e2162d72152f06bbe61f9d89827dcce1a",
+    "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/live_record.json": "55a941cfb6022428a99bc0faf07d7c4ad65928a0ff796eefbc21d13f33b0b835",
+    "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/live_record.json": "420a0dd8b9e7a7ebed324a8ec1db8031fe65a17b52b662a8f25a26761d803015",
+    "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/live_record.json": "e49b88ea8819cd61cc0ecfa6c6e7e2ac7a10235fec8eedbb2230375a0069c588",
+    "config/stage3_pilot_policy.json": "3aea05609535dd0af694667ac51bb078a72582896c4c060815b0f796768c7361"
+  },
+  "status": "all_20_evaluated_no_submission_recommendation",
+  "submission_recommended_candidate_ids": [],
+  "tier_counts": {
+    "hold_for_evidence": 11,
+    "rejected": 9
+  }
+}

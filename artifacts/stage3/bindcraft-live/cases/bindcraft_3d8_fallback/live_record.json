@@ -1,0 +1,67 @@
+{
+  "approval_id": "STAGE3-BINDCRAFT-FALLBACK-001",
+  "cap": {
+    "scope": "One bounded BindCraft 3D8 fallback; ten designs, default filters, at most four runtime hours",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "case_id": "bindcraft_3d8_fallback",
+  "generated_at": "2026-11-29T06:53:07Z",
+  "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+  "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+  "live_record_path": "artifacts/stage3/bindcraft-live/cases/bindcraft_3d8_fallback/live_record.json",
+  "live_submitted": false,
+  "normalized_settings_redacted": {
+    "Binder_RMSD": 3.5,
+    "Binder_pLDDT": 0.8,
+    "Hotspot_RMSD": 6,
+    "Surface_Hydrophobicity": 0.35,
+    "betasheetAdvancedSettings": false,
+    "binderLength": 90,
+    "binderLengthRange": "70,150",
+    "bindomeOptimizations": true,
+    "chains": [
+      "A"
+    ],
+    "claude_inference_optimization": "off",
+    "filterType": "default",
+    "flexibleAdvancedSettings": false,
+    "hardtargetAdvancedSettings": false,
+    "hotspotResidues": {
+      "A": "234 235 237"
+    },
+    "i_pAE": 0.35,
+    "ipTM": 0.5,
+    "maxRunTime": 4,
+    "mode": "default",
+    "mpnnAdvancedSettings": false,
+    "n_InterfaceHbonds": 3,
+    "n_InterfaceResidues": 7,
+    "numDesigns": 10,
+    "omitAAs": "C",
+    "pLDDT": 0.8,
+    "pTM": 0.55,
+    "pdbFile": "<account>/target_5LJY_gc.pdb",
+    "rosetta": false,
+    "trajectoryOnly": false
+  },
+  "request_digest": "982609a49741b48eaf721f13c205721d2ea3d316e0cce7f805f1ec70df6b2430",
+  "schema_version": 1,
+  "site_id": "3D8",
+  "submission": {
+    "automatic_retries": 0,
+    "http_status": 403,
+    "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+    "live_submitted": false,
+    "provider_error": {
+      "error": "Bindome optimizations need a PyRosetta license. Get in touch at info@tamarind.bio, or untick Enable Bindome Optimizations to run standard BindCraft.",
+      "message": "Bindome optimizations need a PyRosetta license. Get in touch at info@tamarind.bio, or untick Enable Bindome Optimizations to run standard BindCraft.",
+      "toolDenied": true
+    },
+    "status": "rejected",
+    "submission_attempts": 1
+  },
+  "type": "bindcraft",
+  "variants_submitted": 0
+}

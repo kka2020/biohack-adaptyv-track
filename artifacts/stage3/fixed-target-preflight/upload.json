@@ -1,0 +1,19 @@
+{
+  "approval_scope": "User approved upload only; no provider job submission",
+  "bytes": 261769,
+  "corrected_attempt_outcome": "HTTP 200; registration appeared on a subsequent /files lookup without another upload",
+  "created_utc": "2026-11-29T07:39:33Z",
+  "filename": "target_5LJY_gc_disulfide_aware.pdb",
+  "initial_attempt_outcome": "CloudFront returned 401 without the documented forwarded API key; no file registered",
+  "provider_compute_jobs_created": 0,
+  "registered": true,
+  "remote_bytes_verified": null,
+  "remote_verification_note": "Local bytes were digest-verified before upload. Registration was verified by /files; no download URL is retained for an independent remote-byte comparison.",
+  "schema_version": 1,
+  "sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+  "signed_urls_persisted": false,
+  "source_path": "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb",
+  "submission_called": false,
+  "upload_attempts": 2,
+  "upload_called": true
+}

@@ -1,0 +1,171 @@
+{
+  "approval_evidence": "User explicitly approved exactly four corrected BoltzGen requests in package STAGE3-BOLTZGEN-CORRECTION-001 through the interactive approval question.",
+  "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+  "approved": true,
+  "approved_at": "2026-11-29T06:37:19Z",
+  "automatic_retries": 0,
+  "case_digests": {
+    "boltzgen_nanobody_3d8": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+    "boltzgen_nanobody_a5": "8f98dfb9f165d645c64543eaf6e758934e8d4ac205beed0c5f53d4a25068752f",
+    "boltzgen_protein_3d8": "50c56b3603bc10a4f1efda819c138be45e745aaeadd8441a41c9153d95f75d3d",
+    "boltzgen_protein_a5": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40"
+  },
+  "live_submitted": true,
+  "package_normalized_digest": "957cf5c63daa88c6f75fdf471941448fac9e705fafbf1c61d0486759a51ec288",
+  "package_path": "artifacts/stage3/pilot-correction-1/correction_package.json",
+  "package_sha256": "418a857dfd02f45b8c29a5e3850ba4637d9d2731416cfd4686a6bb08fd78f3f0",
+  "revalidations": {
+    "boltzgen_nanobody_3d8": {
+      "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+      "normalized": {
+        "binderType": "de-novo-nanobody",
+        "bindingSite": {
+          "A": "234 235 237"
+        },
+        "budget": 2,
+        "claude_inference_optimization": "off",
+        "dist_cutoff": 10,
+        "filterBindingSite": true,
+        "frameworkInputType": "structure",
+        "numDesigns": 5,
+        "omitAAs": "C",
+        "pae_cutoff": 10,
+        "runIpsae": true,
+        "saveIntermediates": true,
+        "scaffold": "default",
+        "skipRefolding": false,
+        "targetChains": "A",
+        "targetFile": "<account>/target_5LJY_gc.pdb"
+      },
+      "valid": true
+    },
+    "boltzgen_nanobody_a5": {
+      "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+      "normalized": {
+        "binderType": "de-novo-nanobody",
+        "bindingSite": {
+          "A": "85 86 94 95 97 100"
+        },
+        "budget": 2,
+        "claude_inference_optimization": "off",
+        "dist_cutoff": 10,
+        "filterBindingSite": true,
+        "frameworkInputType": "structure",
+        "numDesigns": 5,
+        "omitAAs": "C",
+        "pae_cutoff": 10,
+        "runIpsae": true,
+        "saveIntermediates": true,
+        "scaffold": "default",
+        "skipRefolding": false,
+        "targetChains": "A",
+        "targetFile": "<account>/target_5LJY_gc.pdb"
+      },
+      "valid": true
+    },
+    "boltzgen_protein_3d8": {
+      "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+      "normalized": {
+        "binderType": "protein",
+        "bindingSite": {
+          "A": "234 235 237"
+        },
+        "budget": 2,
+        "claude_inference_optimization": "off",
+        "dist_cutoff": 10,
+        "filterBindingSite": true,
+        "frameworkInputType": "structure",
+        "lengthRange": "90,120",
+        "numDesigns": 5,
+        "omitAAs": "C",
+        "pae_cutoff": 10,
+        "runIpsae": true,
+        "saveIntermediates": true,
+        "scaffold": "default",
+        "skipRefolding": false,
+        "targetChains": "A",
+        "targetFile": "<account>/target_5LJY_gc.pdb"
+      },
+      "valid": true
+    },
+    "boltzgen_protein_a5": {
+      "job_name": "stage3-gc-bg-protein-a5-fa020360",
+      "normalized": {
+        "binderType": "protein",
+        "bindingSite": {
+          "A": "85 86 94 95 97 100"
+        },
+        "budget": 2,
+        "claude_inference_optimization": "off",
+        "dist_cutoff": 10,
+        "filterBindingSite": true,
+        "frameworkInputType": "structure",
+        "lengthRange": "90,120",
+        "numDesigns": 5,
+        "omitAAs": "C",
+        "pae_cutoff": 10,
+        "runIpsae": true,
+        "saveIntermediates": true,
+        "scaffold": "default",
+        "skipRefolding": false,
+        "targetChains": "A",
+        "targetFile": "<account>/target_5LJY_gc.pdb"
+      },
+      "valid": true
+    }
+  },
+  "schema_version": 1,
+  "starting_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 10,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 5,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 10
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.99,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 0.7,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 0.99
+        }
+      ]
+    }
+  },
+  "submission_attempts": 4,
+  "total_cap": {
+    "final_boltzgen_designs": 8,
+    "raw_designs": 20,
+    "requested_provider_jobs": 4,
+    "scope": "Four corrected BoltzGen submissions only; no A5 duplicate, retries, variants, expansion, candidate prediction, or submission CSV",
+    "units": "provider_jobs",
+    "value": 4
+  }
+}

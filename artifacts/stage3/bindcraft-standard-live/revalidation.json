@@ -1,0 +1,44 @@
+{
+  "all_digests_match_approval": true,
+  "created_utc": "2026-11-29T06:55:18Z",
+  "validations": {
+    "bindcraft_3d8_fallback": {
+      "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+      "normalized": {
+        "Binder_RMSD": 3.5,
+        "Binder_pLDDT": 0.8,
+        "Hotspot_RMSD": 6,
+        "Surface_Hydrophobicity": 0.35,
+        "betasheetAdvancedSettings": false,
+        "binderLength": 100,
+        "binderLengthRange": "90,90",
+        "bindomeOptimizations": false,
+        "chains": [
+          "A"
+        ],
+        "claude_inference_optimization": "off",
+        "filterType": "default",
+        "flexibleAdvancedSettings": false,
+        "hardtargetAdvancedSettings": false,
+        "hotspotResidues": {
+          "A": "234 235 237"
+        },
+        "i_pAE": 0.35,
+        "ipTM": 0.5,
+        "maxRunTime": 4,
+        "mode": "default",
+        "mpnnAdvancedSettings": false,
+        "n_InterfaceHbonds": 3,
+        "n_InterfaceResidues": 7,
+        "numDesigns": 10,
+        "omitAAs": "C",
+        "pLDDT": 0.8,
+        "pTM": 0.55,
+        "pdbFile": "<account>/target_5LJY_gc.pdb",
+        "rosetta": false,
+        "trajectoryOnly": false
+      },
+      "valid": true
+    }
+  }
+}

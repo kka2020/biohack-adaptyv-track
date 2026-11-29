@@ -1,0 +1,27 @@
+{
+  "approval_ready": true,
+  "created_utc": "2026-11-29T07:40:11Z",
+  "current_action": "Review the exact normalized request, target and A5 digests, upload requirement, and total cap. No upload or provider submission is authorized by this preflight.",
+  "live_submitted": false,
+  "package": {
+    "package_normalized_digest": "f40e8776f940918a70f7ff58b2ffdf968ee5f4a72f7bb31f0c67c34663156076",
+    "path": "artifacts/stage3/fixed-target-preflight/preflight_package.json",
+    "sha256": "32f8de4a9381e6d68da4d33b2b8a33e09e27e299bcd1564c80b54229c3c6d707"
+  },
+  "provider_compute_jobs_created": 0,
+  "provider_submission": "Not authorized. If validation requires registration first, request explicit upload-only approval; do not substitute another target or predictor.",
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "validated_pending_explicit_user_approval",
+  "total_cap": {
+    "raw_designs": 0,
+    "requested_provider_jobs": 1,
+    "retries": 0,
+    "samples": 1,
+    "scope": "One fixed-target Boltz A5 control; no designs, candidate predictions, retries, or submission CSV",
+    "seeds": 1,
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "upload_required": false
+}

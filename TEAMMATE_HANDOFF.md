@@ -1,5 +1,43 @@
 # Hantaan Gc Hackathon: Teammate Handoff
 
+## Current outcome — fixed-target control complete, no design expansion
+
+**Current state:** No provider jobs are active and no sequence is submission-ready. The four BoltzGen jobs produced 20 designs: 9 rejected and 11 hold, with none recommended. The 10-child BindCraft batch was cancelled by the user and confirmed stopped. Do not resume or resubmit any completed, rejected, or cancelled job.
+
+**Target and evaluator reset:** The provisional 3D8 hypothesis is now Gc 245/246/247/248 because all four residues have alanine-scanning support and pass the existing exposure, coordinate, connectivity, and deposited-glycan checks. The older 234/235/237 choice included C237, which is disulfide-bonded to C103. The disulfide-aware target preserves identical atom coordinates plus ten `SSBOND` records and has SHA-256 `2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0`. This is a stronger hypothesis, not an observed atomic 3D8 interface. See `artifacts/stage3/offline-reset/target_reset.json`.
+
+**Fixed-target Boltz control:** One corrected Boltz 2.2.1 job, `stage3-gc-boltz-a5-fixed-2201c133`, completed in 217 seconds queued plus 76 seconds running. Its request digest is `b949e7d638b817acb1957837a2286d0e0b501936b43cf29021d1e03bb12ee021`. The input used the observed 374-residue Gc sequence and 242-residue tag-trimmed A5 sequence; the template contained only Gc chain A and no A5 pose. The archive and every member digest are verified.
+
+**Interpretation:** The outcome is `contact_rule_passed_full_pose_uncertified`. Five of six A5 hotspots contact variable domains within 5 angstrom and 136 deposited contact pairs are recovered within their original cutoffs. However, target RMSD is 19.88 angstrom, target-aligned A5 variable-domain RMSD is 27.75 angstrom, and A5 interface RMSD is 16.61 angstrom. There are zero interchain heavy-atom pairs below 2 angstrom. ipSAE_interface is 0.253356 and ipTM is 0.686389, but confidence does not override the poor geometry or prove binding. See `artifacts/stage3/fixed-target-review/fixed_target_control_review.json`.
+
+**Next step:** Review conformational divergence and define full-pose criteria before any design preflight. Contact recovery alone is too permissive. No generation, additional provider job, or submission CSV is authorized by the control result. All 222 tests, compilation, dependency checks, the Stage 1 audit, and digest checks pass. `AGENTS.md` contains the reproduction commands; `artifacts/stage3/latest.json` is the authoritative inventory.
+
+The remaining Stage 3 and Stage 1 sections are retained as historical records. Where their execution status conflicts with this section, this section supersedes it; their scientific caveats still apply.
+
+---
+
+## Earlier Stage 3 update — bounded design funnel
+
+**Current state:** Stage 1 target preparation and a reduced Stage 2 real pilot are complete. The two existing ProteinMPNN sequences are not recommended for submission. The no-MSA Chai A5 control failed to recover deposited target/complex geometry, so its zero-confidence results cannot be used as clean scientific rejection of candidates. These are negative computational results, not experimental binding measurements.
+
+**New direction:** Stop repeating the single-backbone/no-MSA loop. The successor Stage 3 strategy uses four small BoltzGen design cells—protein binder and nanobody against each of two provisional epitope hypotheses—plus one parallel MSA-enabled A5 calibration control. BindCraft is fallback only. Large generation and expansion are not authorized.
+
+**Targets:** The 3D8 234/235/237 set remains a provisional peptide-mapping hypothesis. The A5 set is the observed-contact path 85/86/94/95/97/100, selected using exact residue identities, fully modeled coordinates, CAR >= 0.2, connectivity, and deposited glycan non-occlusion. A5-stabilisation and unknown assay conformation remain explicit caveats. See `artifacts/stage3/pilot-preflight/target_sites.json`.
+
+**Recommendation policy:** `config/stage3_pilot_policy.json` now separates format eligibility from scientific submission readiness. Final recommendation requires design-quality and epitope geometry checks, no severe clashes, limited target drift, plausible binder fold, independent interface evidence, and a second model or seed. Missing metrics cannot pass. The goal is up to five diverse supported sequences, not filling the 50-row submission cap.
+
+**Preflight approval state:** All five normalized requests validate with one provider job each and no name collision. The total cap is five provider jobs, 20 raw designs, and eight final BoltzGen designs. Package normalized digest: `22fe549eda23ca378f3e47b20eb482d41e465137885c38afa5efc352344b5687`. Validation created zero compute jobs and did not itself authorize execution.
+
+**Execution update:** The original A5 Chai job was accepted; all four original BoltzGen requests were rejected before job creation because normalized `frameworkInputType` is valid only with `scaffold: custom`. A separately approved correction removed only that field and received new digests. All four corrected BoltzGen jobs are now active. There are five actual provider jobs, nine submission attempts across original and corrected packages, and zero automatic retries. The MSA A5 control later completed with improved global confidence but failed known-pose recovery: ipSAE stayed zero, no deposited A5 contact pair was recovered within 10 angstrom, and all 23/24 apparent footprint hits came from purification tags rather than A5 variable domains. See `artifacts/stage3/a5-msa-review/a5_msa_review.json`. Chai is not a sufficient sole finalist validator. Follow `artifacts/stage3/pilot-live/live_status.json` and `artifacts/stage3/correction-live/live_status.json`. No additional candidate prediction, retry, expansion, or submission CSV is authorized.
+
+**BoltzGen outcome and fallback:** All 20 returned designs were evaluated with verified archives. Nine were rejected for severe clashes and 11 hold for evidence; none is submission-ready or eligible for independent validation. See `artifacts/stage3/result-review/summary.json`. BindCraft required three separately approved normalized requests: a Bindome request rejected for licensing and a standard request rejected for custom-only normalized fields, both before job creation. The complete default-filter correction was accepted as `stage3-gc-bindcraft-3d8-fa020360` (receipt label `stage3-gc-bindcraft-3d8-fa020360 batch`). The batch exposed 10 child jobs, preserving its cap discrepancy. The user then cancelled the batch: `POST /stop-job` reported 11 stopped jobs, and the parent plus all 10 children are confirmed `Stopped`. The local resume process is also stopped. `cap_status` is now `cancelled_by_user`. Follow `artifacts/stage3/bindcraft-default-live/handoff.json`. Do not resume or resubmit the cancelled batch or start the new strategy without explicit approval.
+
+**Strategy provenance:** Read `artifacts/stage3/strategy_provenance.json` for the evidence that caused the pivot, alternatives considered, policy/target/request digests, and approval boundary. `ROADMAP_STAGE3.md` records the successor execution plan, and `AGENTS.md` records reproduction commands. `artifacts/stage3/latest.json` is the authoritative immutable session inventory and resume pointer.
+
+The remainder of this handoff is retained as the historical Stage 1 record. Where its execution status conflicts with this update, this update supersedes it; its scientific caveats still apply.
+
+---
+
 *Sunday, 29 November 2026 | Five-minute read | All times GMT*
 
 ## Abstract

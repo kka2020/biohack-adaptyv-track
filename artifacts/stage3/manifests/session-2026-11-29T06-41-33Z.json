@@ -1,0 +1,639 @@
+{
+  "active_job_records": [
+    {
+      "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+      "automatic_retries": 0,
+      "case_id": "boltzgen_nanobody_3d8",
+      "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+      "live_record": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/live_record.json",
+      "live_record_sha256": "ab55488ddf9aeb405b18da1d9113b2eb701b168d917245c9592a1758952ba932",
+      "request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+      "status": "submitted_active",
+      "type": "boltzgen"
+    },
+    {
+      "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+      "automatic_retries": 0,
+      "case_id": "boltzgen_nanobody_a5",
+      "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+      "live_record": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/live_record.json",
+      "live_record_sha256": "635b769329b3edc5bbe502dcfa7851943943afa8e9f3c51b5c37f8cbab818a88",
+      "request_digest": "8f98dfb9f165d645c64543eaf6e758934e8d4ac205beed0c5f53d4a25068752f",
+      "status": "submitted_active",
+      "type": "boltzgen"
+    },
+    {
+      "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+      "automatic_retries": 0,
+      "case_id": "boltzgen_protein_3d8",
+      "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+      "live_record": "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/live_record.json",
+      "live_record_sha256": "c0c3ddf0748a5730890034bb72aa16531935da46baf96e3e47b33db2758c14ce",
+      "request_digest": "50c56b3603bc10a4f1efda819c138be45e745aaeadd8441a41c9153d95f75d3d",
+      "status": "submitted_active",
+      "type": "boltzgen"
+    },
+    {
+      "approval_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+      "automatic_retries": 0,
+      "case_id": "boltzgen_protein_a5",
+      "job_name": "stage3-gc-bg-protein-a5-fa020360",
+      "live_record": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/live_record.json",
+      "live_record_sha256": "5df1a0deccd63b0ff4c4c385bb35e896cced6047da0318ba33672ee0829771a4",
+      "request_digest": "35a188b2313cb2333372cc44a29915606266f952f92fbdb4dfc52713063f4d40",
+      "status": "submitted_active",
+      "type": "boltzgen"
+    }
+  ],
+  "approval_history": [
+    {
+      "accepted_jobs": 1,
+      "approval_path": "artifacts/stage3/pilot-live/approval.json",
+      "approval_sha256": "4f63326689b49681c377026e7d154b6c1a815232a8d40da551b6f74d344d70b9",
+      "automatic_retries": 0,
+      "package_id": "STAGE3-BOLTZGEN-PILOT-001",
+      "package_normalized_digest": "22fe549eda23ca378f3e47b20eb482d41e465137885c38afa5efc352344b5687",
+      "package_path": "artifacts/stage3/pilot-preflight/pilot_package.json",
+      "package_sha256": "643c31639cef0da28201c9426ab219fb4e6ea759274ce63a9fe00f1fed89f620",
+      "pre_creation_rejections": 4,
+      "submission_attempts": 5,
+      "user_approval": "Approved exactly five normalized jobs through the interactive question."
+    },
+    {
+      "accepted_jobs": 4,
+      "approval_path": "artifacts/stage3/correction-live/approval.json",
+      "approval_sha256": "0f73230651dea962b2860e9251b6a6ab5d322982449e8d311789acb39364339a",
+      "automatic_retries": 0,
+      "correction": "Removed frameworkInputType only after four pre-creation rejections.",
+      "package_id": "STAGE3-BOLTZGEN-CORRECTION-001",
+      "package_normalized_digest": "957cf5c63daa88c6f75fdf471941448fac9e705fafbf1c61d0486759a51ec288",
+      "package_path": "artifacts/stage3/pilot-correction-1/correction_package.json",
+      "package_sha256": "418a857dfd02f45b8c29a5e3850ba4637d9d2731416cfd4686a6bb08fd78f3f0",
+      "pre_creation_rejections": 0,
+      "submission_attempts": 4,
+      "user_approval": "Approved exactly four corrected BoltzGen requests through the interactive question."
+    }
+  ],
+  "background_resume_processes": [
+    {
+      "command": "PYTHONPATH=src .venv/bin/python -m stage3.live_pilot resume --root . --package artifacts/stage3/pilot-correction-1/correction_package.json --output-dir artifacts/stage3/correction-live --max-seconds 7200 --interval 30",
+      "local_shell_id": "1ff4a5"
+    }
+  ],
+  "code_and_test_inventory": [
+    {
+      "bytes": 19839,
+      "path": "src/stage2/confidence_review.py",
+      "sha256": "b1caccfb447de4157aa613f3b6b97748a26a67295253a9a9ad898e5f3f09a695"
+    },
+    {
+      "bytes": 22350,
+      "path": "src/stage2/pose_review.py",
+      "sha256": "9b88fcb68fc5de7e55ec0330e9372b325b4f3d37fcbc174afc445c40bff1aef0"
+    },
+    {
+      "bytes": 6756,
+      "path": "tests/test_stage2_confidence_review.py",
+      "sha256": "961f8af55756d4c9ec484aec3d89817b90745622f6a5713b26400f0040cd9ffa"
+    },
+    {
+      "bytes": 6415,
+      "path": "tests/test_stage2_pose_review.py",
+      "sha256": "ebee53ef969a8b36325cf4cdc652842d9acaa2eb6c41838b75628cab18edeeb4"
+    },
+    {
+      "bytes": 8825,
+      "path": "config/stage3_pilot_policy.json",
+      "sha256": "3aea05609535dd0af694667ac51bb078a72582896c4c060815b0f796768c7361"
+    },
+    {
+      "bytes": 53,
+      "path": "src/stage3/__init__.py",
+      "sha256": "878a07ae80aeb655af0f3dc40b3f9d6cc0d0728e6e12e586cb04645ed33d1dd9"
+    },
+    {
+      "bytes": 21808,
+      "path": "src/stage3/pilot.py",
+      "sha256": "c15cd6bbd6534667d862b2efbb6809ecdacdc0a76dd747767505fe010397202f"
+    },
+    {
+      "bytes": 13552,
+      "path": "src/stage3/live_pilot.py",
+      "sha256": "a781a2caf514539331bdf197edf0aaa32da7d01e64515c950eff3ee576cb16f7"
+    },
+    {
+      "bytes": 7953,
+      "path": "tests/test_stage3_pilot.py",
+      "sha256": "9d861b8b790c418c15468af2113b953d75120dba8f40a6dfc1b9f1b9ff1c1388"
+    },
+    {
+      "bytes": 6073,
+      "path": "tests/test_stage3_live_pilot.py",
+      "sha256": "76f2309efb6f3b50dcb62b4a37e1cc9ce07fc4c115d03eb5d255437f3dc2b8be"
+    }
+  ],
+  "completed_job_records": [
+    {
+      "analysis_path": "artifacts/stage3/a5-msa-review/a5_msa_review.json",
+      "analysis_sha256": "a946a777b3ee2771ee860b7c5752718d33ddb87aa93811578ff2895b05ba617e",
+      "archive_path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip",
+      "archive_sha256": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060",
+      "case_id": "chai_a5_msa_control",
+      "control_passed": false,
+      "interpretation": "MSA improved global confidence but did not recover known A5 pose or any deposited contact pair within 10 angstrom; tags explain the apparent footprint.",
+      "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/live_record.json",
+      "live_record_sha256": "b949d4bf9ef64e11a968a5b1541bc9f011c65c86913bf2b5fb956fb269773787",
+      "request_digest": "46f82097bacc125219f4dfdcad4edee91bdee46adf80cc18bc8964d12306cb58",
+      "terminal_status": "Complete",
+      "timing": {
+        "completed": "2026-11-29 06:40:01",
+        "created": "2026-11-29 06:33:49",
+        "queue_seconds": 213,
+        "runtime_seconds": 159,
+        "started": "2026-11-29 06:37:22"
+      },
+      "type": "chai"
+    }
+  ],
+  "created_utc": "2026-11-29T06:41:33Z",
+  "current_state": {
+    "a5_msa_control": "complete_failed_known_pose_not_recovered",
+    "active_jobs": [
+      "stage3-gc-bg-protein-3d8-fa020360",
+      "stage3-gc-bg-protein-a5-fa020360",
+      "stage3-gc-bg-nanobody-3d8-fa020360",
+      "stage3-gc-bg-nanobody-a5-fa020360"
+    ],
+    "all_jobs_terminal": false,
+    "candidate_submission_recommended": false,
+    "independent_candidate_predictions_started": false,
+    "next_analysis": "Download and verify terminal BoltzGen outputs, then apply frozen Stage 3 shortlist gates; Chai is not a sufficient sole finalist validator.",
+    "submission_csv_created": false,
+    "submission_ready_sequences": 0
+  },
+  "documentation_inventory": [
+    {
+      "bytes": 9079,
+      "path": "AGENTS.md",
+      "sha256": "a887c35a33567df0f551bc0a70de3f9b147beeb333ebfdd2df07e37c7ff6e444"
+    },
+    {
+      "bytes": 12049,
+      "path": "ROADMAP.md",
+      "sha256": "fcfc3311efe24ad23fa0531512f17c4d303649518508651ae97dc67f54bd2cc1"
+    },
+    {
+      "bytes": 6141,
+      "path": "ROADMAP_STAGE3.md",
+      "sha256": "f9fc0fac2f71801a2275042c2f524999bdba9732086887ca988b75a7b88e5a74"
+    },
+    {
+      "bytes": 8037,
+      "path": "TEAMMATE_HANDOFF.md",
+      "sha256": "2a60df5fc71473edb7b4a482e192546144b0d04a9b58d6ce4abf474214a61587"
+    },
+    {
+      "bytes": 12715,
+      "path": "artifacts/stage3/strategy_provenance.json",
+      "sha256": "79eac94a62499353bfc1095d5fcbda9ec1a986fd64ba7b7dfc43e81869eafa6c"
+    }
+  ],
+  "git": {
+    "head": "e7b6b8fd34050ce3e25a07619b9f4836a5181e8e",
+    "head_matches_origin_main": true,
+    "note": "Stage 3 work in this manifest is uncommitted. Earlier commits are recorded for context; this manifest does not claim authorship of other workstreams.",
+    "origin_main": "e7b6b8fd34050ce3e25a07619b9f4836a5181e8e",
+    "working_tree_status": [
+      " M AGENTS.md",
+      " M TEAMMATE_HANDOFF.md",
+      "?? .devin/orchestration/stage3/",
+      "?? ROADMAP_STAGE3.md",
+      "?? artifacts/stage3/",
+      "?? config/stage3_pilot_policy.json",
+      "?? src/stage3/",
+      "?? tests/test_stage3_archive_inspector.py",
+      "?? tests/test_stage3_live_pilot.py",
+      "?? tests/test_stage3_pilot.py"
+    ]
+  },
+  "manifest_id": "stage3-session-2026-11-29T06-41-33Z",
+  "provenance_rules": [
+    "Preflight validation and live observations remain distinct. Rejected submissions created no provider jobs and no model outputs.",
+    "The original and corrected normalized packages are separate approvals with different digests; the correction is not a silent retry.",
+    "Both epitope hypotheses and all future designs remain provisional. No candidate is currently submission-ready.",
+    "ROADMAP.md is preserved at its frozen historical digest; Stage 3 direction lives in ROADMAP_STAGE3.md.",
+    "Credentials and signed result URLs are not persisted in this manifest."
+  ],
+  "provider_totals": {
+    "actual_provider_jobs_created": 5,
+    "automatic_retries": 0,
+    "settled_billing": "unknown",
+    "submission_attempts": 9
+  },
+  "rejected_before_job_creation": [
+    {
+      "case_id": "boltzgen_nanobody_3d8",
+      "http_status": 400,
+      "job_created": false,
+      "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_3d8/live_record.json",
+      "live_record_sha256": "eba1994e270c1437fbf99e764fb106d75ba384d14a18a102fac0233852f4c86c",
+      "live_submitted": false,
+      "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting."
+    },
+    {
+      "case_id": "boltzgen_nanobody_a5",
+      "http_status": 400,
+      "job_created": false,
+      "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_a5/live_record.json",
+      "live_record_sha256": "8470e0ebe373582fe3aebc038ea866c2725ca8d0e3435fde322250f6b1cc2554",
+      "live_submitted": false,
+      "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting."
+    },
+    {
+      "case_id": "boltzgen_protein_3d8",
+      "http_status": 400,
+      "job_created": false,
+      "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_protein_3d8/live_record.json",
+      "live_record_sha256": "233a2798fdb332e4754bac095bb633d03ab65a82d4a9f16eb81c4abe4480f677",
+      "live_submitted": false,
+      "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting."
+    },
+    {
+      "case_id": "boltzgen_protein_a5",
+      "http_status": 400,
+      "job_created": false,
+      "job_name": "stage3-gc-bg-protein-a5-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_protein_a5/live_record.json",
+      "live_record_sha256": "d809bb6488bf5c0753f54a46fce03073746b7630bb070ec515a587ae12bb75d3",
+      "live_submitted": false,
+      "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting."
+    }
+  ],
+  "schema_version": 1,
+  "stage2_evidence": [
+    {
+      "bytes": 1888,
+      "path": "artifacts/stage2/a5-confidence-review/handoff.json",
+      "sha256": "6fd41e1d067b35862f9063df62187c4138a534b36df783fcd61ddf3da0d188f9"
+    },
+    {
+      "bytes": 17882,
+      "path": "artifacts/stage2/a5-confidence-review/confidence_review.json",
+      "sha256": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741"
+    },
+    {
+      "bytes": 669,
+      "path": "artifacts/stage2/a5-confidence-review/summary.json",
+      "sha256": "7808d04835fabb2dcdc539a84377c2dda19b50924c86a9a669c9c01d962e8ffb"
+    },
+    {
+      "bytes": 1342,
+      "path": "artifacts/stage2/a5-pose-review/handoff.json",
+      "sha256": "ee59da1775574cd28781db9d9b8b890b2accefee4bdd3def500d77fc52337bdf"
+    },
+    {
+      "bytes": 82904,
+      "path": "artifacts/stage2/a5-pose-review/pose_review.json",
+      "sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28"
+    },
+    {
+      "bytes": 567,
+      "path": "artifacts/stage2/a5-pose-review/summary.json",
+      "sha256": "3004babab4e91afb206e95b1ddbe8096a4efbd1d11ce0d90df53e1e96ce8f8bf"
+    },
+    {
+      "bytes": 2113,
+      "path": "artifacts/stage2/a5-msa-control/handoff.json",
+      "sha256": "410894d5359359e4dbbf3945ab7c00ab45a6fe9408d99a6193b46bfe7c9d575f"
+    },
+    {
+      "bytes": 3771,
+      "path": "artifacts/stage2/a5-msa-control/request_draft.json",
+      "sha256": "f428075285f28df5fe2c3c850662daa1b45dd13f7e7cfc8ec5d5fd96f0efd0a7"
+    },
+    {
+      "bytes": 3043,
+      "path": "artifacts/stage2/a5-msa-control/validation.json",
+      "sha256": "4de75b6d7491532d4d4e6841f783a93d20eaf3d0cefe5af02e7decb2a8d20db3"
+    },
+    {
+      "bytes": 3861,
+      "path": "artifacts/stage2/gc-canary-fa020360/candidates.json",
+      "sha256": "d89ca542ac5d12a46a7f684947b8ada64c5c50ff380eff1c3cd16f6dba65537a"
+    },
+    {
+      "bytes": 3833,
+      "path": "artifacts/stage2/gc-canary-fa020360/backbone_analysis.json",
+      "sha256": "b491c350a2f1476f1c9971e733d613a800582db8b9fe6407f5f9a9d1b8c72fc3"
+    },
+    {
+      "bytes": 4176,
+      "path": "artifacts/stage2/gc-canary-fa020360/chai_analysis_summary.json",
+      "sha256": "3ecabd363f163dbb48fa7f63723aa893b69629df6d5be9c04899753934708bf2"
+    },
+    {
+      "bytes": 3797,
+      "path": "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json",
+      "sha256": "7e4a4406a6e84b9577cf09975566d7039e3e43b6912d037c31d0c63c248453fb"
+    },
+    {
+      "bytes": 844,
+      "path": "artifacts/stage2/gc-canary-fa020360/monomer_001_analysis.json",
+      "sha256": "74351642f4dc3d2c89f4736072a726f00260095b233b59a793d7919f25547c12"
+    },
+    {
+      "bytes": 1101,
+      "path": "artifacts/stage2/gc-canary-fa020360/decoy_001_analysis.json",
+      "sha256": "3706e506fe3dba684cd78517cd72897513a428c17d502ac90f4fda1c090e81eb"
+    },
+    {
+      "bytes": 13402,
+      "path": "artifacts/stage2/gc-canary-fa020360/handoff.json",
+      "sha256": "e51eeb4fd98179d31ef6f086462d8abc92042516939426d117732bc39262c79e"
+    },
+    {
+      "bytes": 8267,
+      "path": "artifacts/stage2/control-review/control_results.json",
+      "sha256": "efe5fc3b1ef97452e62726f984d3e602c97f7e380488dcd2ca84edc093238cce"
+    },
+    {
+      "bytes": 9280,
+      "path": "artifacts/stage2/offline-evaluation/evaluation.json",
+      "sha256": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a"
+    }
+  ],
+  "stage3_artifact_inventory": [
+    {
+      "bytes": 7129,
+      "path": "artifacts/stage3/a5-msa-review/a5_control_live_record.json",
+      "sha256": "b949d4bf9ef64e11a968a5b1541bc9f011c65c86913bf2b5fb956fb269773787"
+    },
+    {
+      "bytes": 2934,
+      "path": "artifacts/stage3/a5-msa-review/a5_msa_case.json",
+      "sha256": "a4326dcbb4164a71c311544ee7f1774e66292efe5791705ab2aaf6b49f29e4d7"
+    },
+    {
+      "bytes": 726,
+      "path": "artifacts/stage3/a5-msa-review/a5_msa_metrics_csv.json",
+      "sha256": "810b3c89a751a58322277abb9a84a2091216e9cbd127e4ba0bb551cd6c69b3fb"
+    },
+    {
+      "bytes": 71457,
+      "path": "artifacts/stage3/a5-msa-review/a5_msa_pose_metrics.json",
+      "sha256": "45f0f6e2793a1b7309acf1bbd1a12a01de886dbe9ec2d74bb667b8f6de582bdc"
+    },
+    {
+      "bytes": 87281,
+      "path": "artifacts/stage3/a5-msa-review/a5_msa_review.json",
+      "sha256": "a946a777b3ee2771ee860b7c5752718d33ddb87aa93811578ff2895b05ba617e"
+    },
+    {
+      "bytes": 982,
+      "path": "artifacts/stage3/a5-msa-review/handoff.json",
+      "sha256": "d515116b0bf5b4f7e603f57bfe393f9af1f3c8e1a815e180b20befc2a4a0b012"
+    },
+    {
+      "bytes": 5268,
+      "path": "artifacts/stage3/correction-live/approval.json",
+      "sha256": "0f73230651dea962b2860e9251b6a6ab5d322982449e8d311789acb39364339a"
+    },
+    {
+      "bytes": 1501,
+      "path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_3d8/live_record.json",
+      "sha256": "ab55488ddf9aeb405b18da1d9113b2eb701b168d917245c9592a1758952ba932"
+    },
+    {
+      "bytes": 1535,
+      "path": "artifacts/stage3/correction-live/cases/boltzgen_nanobody_a5/live_record.json",
+      "sha256": "635b769329b3edc5bbe502dcfa7851943943afa8e9f3c51b5c37f8cbab818a88"
+    },
+    {
+      "bytes": 1516,
+      "path": "artifacts/stage3/correction-live/cases/boltzgen_protein_3d8/live_record.json",
+      "sha256": "c0c3ddf0748a5730890034bb72aa16531935da46baf96e3e47b33db2758c14ce"
+    },
+    {
+      "bytes": 1550,
+      "path": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/live_record.json",
+      "sha256": "5df1a0deccd63b0ff4c4c385bb35e896cced6047da0318ba33672ee0829771a4"
+    },
+    {
+      "bytes": 2624,
+      "path": "artifacts/stage3/correction-live/live_status.json",
+      "sha256": "d3bad63fd6ec52cc42b7ee3bfa66a4cb81470d365070e7ca993a12d1fa7d6b13"
+    },
+    {
+      "bytes": 2987,
+      "path": "artifacts/stage3/correction-live/revalidation.json",
+      "sha256": "521d1398972b3021448d075e44aed9cab0326dad0bfd49d919253c1a0c502369"
+    },
+    {
+      "bytes": 18050,
+      "path": "artifacts/stage3/pilot-correction-1/correction_package.json",
+      "sha256": "418a857dfd02f45b8c29a5e3850ba4637d9d2731416cfd4686a6bb08fd78f3f0"
+    },
+    {
+      "bytes": 1276,
+      "path": "artifacts/stage3/pilot-correction-1/handoff.json",
+      "sha256": "9ab6e045db68ac4f4d4d901eaae1c351d742c425db4ab3bf6e0341da08b61d4e"
+    },
+    {
+      "bytes": 3413,
+      "path": "artifacts/stage3/pilot-correction-1/requests/boltzgen_nanobody_3d8.json",
+      "sha256": "8787f5dac22d1e2c3f7f94fb8ac5dae107c75006eb6f8dc0e4ba081d4ef5488b"
+    },
+    {
+      "bytes": 3460,
+      "path": "artifacts/stage3/pilot-correction-1/requests/boltzgen_nanobody_a5.json",
+      "sha256": "a33b4aae0ea508172d2835df322d82f19ac9a5c6eeac355031b312b20eb4d0bd"
+    },
+    {
+      "bytes": 3468,
+      "path": "artifacts/stage3/pilot-correction-1/requests/boltzgen_protein_3d8.json",
+      "sha256": "ce1e227f487e7cd818d7cf53758289f420ee23b3ee900d825bfefcc6f969559f"
+    },
+    {
+      "bytes": 3515,
+      "path": "artifacts/stage3/pilot-correction-1/requests/boltzgen_protein_a5.json",
+      "sha256": "5330cfb2b375119bbe4d7ba0f0352d076e88da5847fd55256e7f2a2ef5df2caf"
+    },
+    {
+      "bytes": 6713,
+      "path": "artifacts/stage3/pilot-live/approval.json",
+      "sha256": "4f63326689b49681c377026e7d154b6c1a815232a8d40da551b6f74d344d70b9"
+    },
+    {
+      "bytes": 2637,
+      "path": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_3d8/live_record.json",
+      "sha256": "74360d53b347660b99d7b3cfe0c7b5109ff6184b95ef8f1e2cd92b3284d478d7"
+    },
+    {
+      "bytes": 2672,
+      "path": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_a5/live_record.json",
+      "sha256": "0956d9f4f699fe581d66d6cab13f57dc3c15b73ea61ccade4dab144a6581e12f"
+    },
+    {
+      "bytes": 2653,
+      "path": "artifacts/stage3/pilot-live/cases/boltzgen_protein_3d8/live_record.json",
+      "sha256": "0891ee5815072175b8a8491265966e59b449f6506d37253fe6e7c9bd40eda714"
+    },
+    {
+      "bytes": 2688,
+      "path": "artifacts/stage3/pilot-live/cases/boltzgen_protein_a5/live_record.json",
+      "sha256": "50a59c39353b56b9d13da76360ca4e120cafd471f4cb5766d5ec998ffbd9b955"
+    },
+    {
+      "bytes": 7129,
+      "path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/live_record.json",
+      "sha256": "b949d4bf9ef64e11a968a5b1541bc9f011c65c86913bf2b5fb956fb269773787"
+    },
+    {
+      "bytes": 12025132,
+      "path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip",
+      "sha256": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060"
+    },
+    {
+      "bytes": 4003,
+      "path": "artifacts/stage3/pilot-live/handoff.json",
+      "sha256": "fceb8f5b756fa378a8488c48cbe7bea8eae56a2d96e4b8be0acaa871980021cb"
+    },
+    {
+      "bytes": 3449,
+      "path": "artifacts/stage3/pilot-live/live_status.json",
+      "sha256": "d58af47e868e2221f85d6ff1bf7de73c24929f5c511358d7c0559a0d54e43339"
+    },
+    {
+      "bytes": 4358,
+      "path": "artifacts/stage3/pilot-live/revalidation.json",
+      "sha256": "3969ec2739f5a9d3e27d44f65ac585f55ba6f56804e762ae249c21d4bd9a80b3"
+    },
+    {
+      "bytes": 1513,
+      "path": "artifacts/stage3/pilot-preflight/handoff.json",
+      "sha256": "7a462d02864143280f3e3624c1768eb85a43769dcc004a1b2f6b678303b7b007"
+    },
+    {
+      "bytes": 21777,
+      "path": "artifacts/stage3/pilot-preflight/pilot_package.json",
+      "sha256": "643c31639cef0da28201c9426ab219fb4e6ea759274ce63a9fe00f1fed89f620"
+    },
+    {
+      "bytes": 2371,
+      "path": "artifacts/stage3/pilot-preflight/requests/boltzgen_nanobody_3d8.json",
+      "sha256": "bbc55b6a0afe59cb95755a4824ca151451b2ab374351f3fcf58c30fc20c94c05"
+    },
+    {
+      "bytes": 2421,
+      "path": "artifacts/stage3/pilot-preflight/requests/boltzgen_nanobody_a5.json",
+      "sha256": "c93c0aaed9cc30eadcbceb894aff18d17ca0253fa5b8573513b5b6efdcc39bbf"
+    },
+    {
+      "bytes": 2429,
+      "path": "artifacts/stage3/pilot-preflight/requests/boltzgen_protein_3d8.json",
+      "sha256": "e0add7caf603f746634547ed8745e13a9d87e1b9ea7f9cd951a30ba1de06785b"
+    },
+    {
+      "bytes": 2479,
+      "path": "artifacts/stage3/pilot-preflight/requests/boltzgen_protein_a5.json",
+      "sha256": "f693f7e628298734df74f566459258662b2a95d0ca5fc41b436a2c709c7c529f"
+    },
+    {
+      "bytes": 4321,
+      "path": "artifacts/stage3/pilot-preflight/requests/chai_a5_msa_control.json",
+      "sha256": "b322b741453349d846cc78757b7f1881ef24497af8974cbac43f702984dd0033"
+    },
+    {
+      "bytes": 10954,
+      "path": "artifacts/stage3/pilot-preflight/target_sites.json",
+      "sha256": "7a7d2dbda8fa600107882ba8f4b2f6ec09cef7a70d2551760154036cbb1a709f"
+    },
+    {
+      "bytes": 1471,
+      "path": "artifacts/stage3/pilot-preflight/validations/boltzgen_nanobody_3d8.json",
+      "sha256": "b7cfc6cd45e8ec77f2c0b544910632858447a0e8df5911f165efcb2a6db8d484"
+    },
+    {
+      "bytes": 1482,
+      "path": "artifacts/stage3/pilot-preflight/validations/boltzgen_nanobody_a5.json",
+      "sha256": "1cb1142bc7d8137680b58b586e15f8699daea1e872350774354c5ff413205365"
+    },
+    {
+      "bytes": 1510,
+      "path": "artifacts/stage3/pilot-preflight/validations/boltzgen_protein_3d8.json",
+      "sha256": "ea2fe6e8f78347f6f40a63d71fca78406857b0944080f0c25382c862dcff7a1d"
+    },
+    {
+      "bytes": 1521,
+      "path": "artifacts/stage3/pilot-preflight/validations/boltzgen_protein_a5.json",
+      "sha256": "07b2db03855de168cbc4e9a178a03c975155858b767ef458939e64165620df88"
+    },
+    {
+      "bytes": 2807,
+      "path": "artifacts/stage3/pilot-preflight/validations/chai_a5_msa_control.json",
+      "sha256": "90fbff13f965edf9b94206a42eff5ee51e9a8ebf07efc6ffdcf3b9d039c1ffac"
+    },
+    {
+      "bytes": 10954,
+      "path": "artifacts/stage3/pilot-preflight-targets-output.json",
+      "sha256": "7a7d2dbda8fa600107882ba8f4b2f6ec09cef7a70d2551760154036cbb1a709f"
+    },
+    {
+      "bytes": 1513,
+      "path": "artifacts/stage3/pilot-preflight-validation-output.json",
+      "sha256": "7a462d02864143280f3e3624c1768eb85a43769dcc004a1b2f6b678303b7b007"
+    },
+    {
+      "bytes": 12715,
+      "path": "artifacts/stage3/strategy_provenance.json",
+      "sha256": "79eac94a62499353bfc1095d5fcbda9ec1a986fd64ba7b7dfc43e81869eafa6c"
+    }
+  ],
+  "status": "boltzgen_jobs_active_a5_control_failed_complete_session_record",
+  "strategy": {
+    "3d8_hotspots": [
+      234,
+      235,
+      237
+    ],
+    "a5_hotspots": [
+      85,
+      86,
+      94,
+      95,
+      97,
+      100
+    ],
+    "path": "artifacts/stage3/strategy_provenance.json",
+    "policy_path": "config/stage3_pilot_policy.json",
+    "policy_sha256": "3aea05609535dd0af694667ac51bb078a72582896c4c060815b0f796768c7361",
+    "sha256": "79eac94a62499353bfc1095d5fcbda9ec1a986fd64ba7b7dfc43e81869eafa6c",
+    "target_sites_path": "artifacts/stage3/pilot-preflight/target_sites.json",
+    "target_sites_sha256": "7a7d2dbda8fa600107882ba8f4b2f6ec09cef7a70d2551760154036cbb1a709f"
+  },
+  "verification_history": [
+    {
+      "scope": "A5 confidence diagnostic and full repository suite",
+      "tests_passed": 149
+    },
+    {
+      "scope": "A5 pose review and full repository suite",
+      "tests_passed": 154
+    },
+    {
+      "scope": "Stage 3 target, policy, preflight, strategy, and documentation",
+      "tests_passed": 160
+    },
+    {
+      "compileall": "passed",
+      "latest": true,
+      "pip_check": "No broken requirements found",
+      "scope": "Stage 3 live safety, correction, execution provenance, and full repository suite",
+      "tests_passed": 164
+    }
+  ]
+}

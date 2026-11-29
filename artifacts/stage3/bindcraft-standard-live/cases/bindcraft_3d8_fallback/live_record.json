@@ -1,0 +1,62 @@
+{
+  "approval_id": "STAGE3-BINDCRAFT-CORRECTION-001",
+  "cap": {
+    "scope": "One bounded BindCraft 3D8 fallback; ten designs, default filters, at most four runtime hours",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "case_id": "bindcraft_3d8_fallback",
+  "generated_at": "2026-11-29T06:55:22Z",
+  "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+  "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+  "live_record_path": "artifacts/stage3/bindcraft-standard-live/cases/bindcraft_3d8_fallback/live_record.json",
+  "live_submitted": false,
+  "normalized_settings_redacted": {
+    "Binder_RMSD": 3.5,
+    "Binder_pLDDT": 0.8,
+    "Hotspot_RMSD": 6,
+    "Surface_Hydrophobicity": 0.35,
+    "betasheetAdvancedSettings": false,
+    "binderLengthRange": "90,90",
+    "bindomeOptimizations": false,
+    "chains": [
+      "A"
+    ],
+    "claude_inference_optimization": "off",
+    "filterType": "default",
+    "flexibleAdvancedSettings": false,
+    "hardtargetAdvancedSettings": false,
+    "hotspotResidues": {
+      "A": "234 235 237"
+    },
+    "i_pAE": 0.35,
+    "ipTM": 0.5,
+    "maxRunTime": 4,
+    "mode": "default",
+    "mpnnAdvancedSettings": false,
+    "n_InterfaceHbonds": 3,
+    "n_InterfaceResidues": 7,
+    "numDesigns": 10,
+    "omitAAs": "C",
+    "pLDDT": 0.8,
+    "pTM": 0.55,
+    "pdbFile": "<account>/target_5LJY_gc.pdb",
+    "rosetta": false,
+    "trajectoryOnly": false
+  },
+  "request_digest": "3d4d0d1f0422c12cf1acf26ccdb88ae3e9c6bd47dc36fa1105da3727ad138b25",
+  "schema_version": 1,
+  "site_id": "3D8",
+  "submission": {
+    "automatic_retries": 0,
+    "http_status": 400,
+    "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+    "live_submitted": false,
+    "provider_error": "bindcraft field \"pLDDT\" can only be set when filterType equals \"custom\". Remove it or change the controlling setting.",
+    "status": "rejected",
+    "submission_attempts": 1
+  },
+  "type": "bindcraft",
+  "variants_submitted": 0
+}

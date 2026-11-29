@@ -1,0 +1,33 @@
+{
+  "approval_ready": true,
+  "created_utc": "2026-11-29T06:30:51Z",
+  "current_action": "Review the exact normalized requests and total cap. Submit nothing until the user explicitly approves this package; otherwise revise and revalidate.",
+  "live_submitted": false,
+  "package": {
+    "package_normalized_digest": "22fe549eda23ca378f3e47b20eb482d41e465137885c38afa5efc352344b5687",
+    "path": "artifacts/stage3/pilot-preflight/pilot_package.json",
+    "sha256": "643c31639cef0da28201c9426ab219fb4e6ea759274ce63a9fe00f1fed89f620"
+  },
+  "provider_compute_jobs_created": 0,
+  "resume": {
+    "entrypoints": [
+      "artifacts/stage3/pilot-preflight/handoff.json",
+      "artifacts/stage3/pilot-preflight/pilot_package.json",
+      "artifacts/stage3/pilot-preflight/target_sites.json",
+      "config/stage3_pilot_policy.json"
+    ],
+    "next_offline_step": "After any approved jobs complete, download and verify outputs, then apply the frozen Stage 3 shortlist gates before any independent candidate prediction.",
+    "provider_submission": "Not authorized by validation or by this handoff."
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "validated_pending_explicit_user_approval",
+  "total_cap": {
+    "final_boltzgen_designs": 8,
+    "raw_designs": 20,
+    "requested_provider_jobs": 5,
+    "scope": "Four bounded BoltzGen pilots and one MSA-enabled A5 control; no variants, retries, expansion, candidate prediction, or submission CSV",
+    "units": "provider_jobs",
+    "value": 5
+  }
+}

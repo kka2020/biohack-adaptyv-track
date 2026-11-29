@@ -1,0 +1,332 @@
+{
+  "a5_sequence_sha256": "f2e157226c1adf18b7215f119f6814f53fd7e39351be3c27afe071e466adad7b",
+  "approval_ready": true,
+  "approved": false,
+  "automatic_retries": 0,
+  "cases": [
+    {
+      "approval_status": "pending_explicit_user_approval",
+      "approved": false,
+      "cap": {
+        "scope": "One fixed-target A5 control; one seed, one sample, no designs and no retries",
+        "units": "provider_jobs",
+        "value": 1
+      },
+      "case_id": "boltz_a5_fixed_target_control",
+      "correction": {
+        "previous_normalized_request_digest": "87ccd117240fc19ccb2461d350ccbd7e94710047cb2d6c57a6a6e2f08877d132",
+        "previous_submission_outcome": "rejected_http_400_before_job_creation",
+        "reason": "submit-job rejects the normalized predictProteinAffinity default when useBoltzServer is false. Remove only that field; all scientific inputs, template mapping, seed, sample count, and cap remain unchanged.",
+        "rejected_live_record": {
+          "path": "artifacts/stage3/fixed-target-live/cases/boltz_a5_fixed_target_control/live_record.json",
+          "sha256": "ed7d237267a802c5eb1c773920fb896ecbde22933e7c597461319a1ce7305ce3"
+        },
+        "removed_field": "predictProteinAffinity"
+      },
+      "created_utc": "2026-11-29T07:40:11Z",
+      "existing_job": null,
+      "input_sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+      "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+      "job_name_absent_before_validation": true,
+      "live_submitted": false,
+      "modality": "positive_control",
+      "normalized_request_digest": "9aa77004a6426a5eebf0683b18e18bc218c2dcc71997dab647f1d215dd52e3c5",
+      "normalized_settings_redacted": {
+        "addDNA": false,
+        "addLigands": false,
+        "addRNA": false,
+        "bonds": [],
+        "chooseBest": true,
+        "claude_inference_optimization": "off",
+        "contactRestraints": [],
+        "cyclicPeptide": false,
+        "inputFormat": "sequence",
+        "ipsaeInterface": true,
+        "modifications": [],
+        "msaDatabase": "uniref",
+        "numBatches": 1,
+        "numRecycles": 3,
+        "numSamples": 1,
+        "numSeeds": 1,
+        "pocketRestraints": [],
+        "predictAffinity": false,
+        "runIpsae": true,
+        "seed": 1,
+        "sequence": "GVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHACTKYEYPWHTAKCHYERCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPH:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+        "targetChains": "A",
+        "templateFiles": [
+          "<account>/target_5LJY_gc_disulfide_aware.pdb"
+        ],
+        "templateMapping": [
+          {
+            "mappings": [
+              {
+                "boltzChainID": "A",
+                "templateChainID": "A"
+              }
+            ],
+            "template_name": "target_5LJY_gc_disulfide_aware.pdb"
+          }
+        ],
+        "useBoltzServer": false,
+        "useMSA": true,
+        "usePotentials": false,
+        "version": "2.2.1"
+      },
+      "provider_compute_jobs_created": 0,
+      "requested_provider_jobs": 1,
+      "settings": {
+        "inputFormat": "sequence",
+        "ipsaeInterface": true,
+        "numSamples": 1,
+        "numSeeds": 1,
+        "runIpsae": true,
+        "seed": 1,
+        "sequence": "GVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHACTKYEYPWHTAKCHYERCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPH:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+        "targetChains": "A",
+        "templateFiles": [
+          "target_5LJY_gc_disulfide_aware.pdb"
+        ],
+        "templateMapping": [
+          {
+            "mappings": [
+              {
+                "boltzChainID": "A",
+                "templateChainID": "A"
+              }
+            ],
+            "template_name": "target_5LJY_gc_disulfide_aware.pdb"
+          }
+        ],
+        "useMSA": true,
+        "version": "2.2.1"
+      },
+      "site_id": "A5_positive_control_fixed_target",
+      "submission_attempts": 0,
+      "type": "boltz",
+      "validation": {
+        "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+        "normalized": {
+          "addDNA": false,
+          "addLigands": false,
+          "addRNA": false,
+          "bonds": [],
+          "chooseBest": true,
+          "claude_inference_optimization": "off",
+          "contactRestraints": [],
+          "cyclicPeptide": false,
+          "inputFormat": "sequence",
+          "ipsaeInterface": true,
+          "modifications": [],
+          "msaDatabase": "uniref",
+          "numBatches": 1,
+          "numRecycles": 3,
+          "numSamples": 1,
+          "numSeeds": 1,
+          "pocketRestraints": [],
+          "predictAffinity": false,
+          "predictProteinAffinity": false,
+          "runIpsae": true,
+          "seed": 1,
+          "sequence": "GVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHACTKYEYPWHTAKCHYERCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPH:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+          "targetChains": "A",
+          "templateFiles": [
+            "<account>/target_5LJY_gc_disulfide_aware.pdb"
+          ],
+          "templateMapping": [
+            {
+              "mappings": [
+                {
+                  "boltzChainID": "A",
+                  "templateChainID": "A"
+                }
+              ],
+              "template_name": "target_5LJY_gc_disulfide_aware.pdb"
+            }
+          ],
+          "useBoltzServer": false,
+          "useMSA": true,
+          "usePotentials": false,
+          "version": "2.2.1"
+        },
+        "valid": true
+      }
+    }
+  ],
+  "caveats": [
+    "The original request was rejected before job creation; no Boltz job exists.",
+    "This correction removes only the submit-invalid normalized default and requires separate explicit user approval.",
+    "No correction submission is authorized by this artifact."
+  ],
+  "created_utc": "2026-11-29T07:41:47Z",
+  "ending_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 07:10:34.353091Z#25b08eb7b53f",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 25,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "bindcraft": 10,
+            "boltzgen": 4,
+            "chai": 6,
+            "msa": 0,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 25
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 07:10:34.353091Z#25b08eb7b53f",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 12.94,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "bindcraft": 10.01,
+            "boltzgen": 1.78,
+            "chai": 0.85,
+            "msa": 0.02,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 12.94
+        }
+      ]
+    }
+  },
+  "live_submitted": false,
+  "original_submission_attempts": 1,
+  "package_id": "STAGE3-FIXED-TARGET-A5-CORRECTION-001",
+  "package_normalized_digest": "50625cac3124e7f443fe2a3a4edfd753dc150ad105b8388322964e3c6921e066",
+  "policy": {
+    "path": "config/stage3_fixed_target_control_policy.json",
+    "sha256": "51553e6f6389dd75e6b061284653c719b8146f2003a45d9655c5ddf8291293f3"
+  },
+  "provider_compute_jobs_created": 0,
+  "residue_map": {
+    "path": "artifacts/stage3/fixed-target-preflight/control_residue_map.tsv",
+    "sha256": "51740130569269ae6e1dae5fb1341441caddae6e15f9e57bd6fabd5eac51d1b1"
+  },
+  "schema": {
+    "path": "artifacts/stage3/fixed-target-preflight/boltz_schema.json",
+    "sha256": "85cf55639a497c071dcd2669e73d13d7c7f8d40abb38a9511efcb6e0bad92f85"
+  },
+  "schema_version": 1,
+  "settled_billing": "unknown",
+  "source_digests": {
+    "artifacts/stage2/a5-pose-review/pose_review.json": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28",
+    "artifacts/stage3/a5-reference-reset/a5_construct_candidates.json": "905b1ccb745d3fac268540350de025488efb66c7c59e028af50400582ecbcd46",
+    "artifacts/stage3/a5-reference-reset/contact_map.json": "430f1c8f0f66298f235cac0a65d5a03407c5310b8cc99c82ad3614e8563bad61",
+    "artifacts/stage3/offline-reset/fixed_target_control_plan.json": "0ed124a148d434d2ec4e99e198a09cae4d1e0d8936302c9624d32ed5092b5f46",
+    "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+    "artifacts/stage3/offline-reset/target_reset.json": "ddc851cc7ff262af7b2922423702824e784982b7c9a0962afe6637e0087c843b",
+    "config/stage3_fixed_target_control_policy.json": "51553e6f6389dd75e6b061284653c719b8146f2003a45d9655c5ddf8291293f3",
+    "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9"
+  },
+  "source_unchanged": true,
+  "starting_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 07:10:34.353091Z#25b08eb7b53f",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 25,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "bindcraft": 10,
+            "boltzgen": 4,
+            "chai": 6,
+            "msa": 0,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 25
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 07:10:34.353091Z#25b08eb7b53f",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 12.94,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "bindcraft": 10.01,
+            "boltzgen": 1.78,
+            "chai": 0.85,
+            "msa": 0.02,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 12.94
+        }
+      ]
+    }
+  },
+  "status": "corrected_pending_explicit_user_approval",
+  "submission_attempts": 0,
+  "supersedes": {
+    "package_normalized_digest": "f40e8776f940918a70f7ff58b2ffdf968ee5f4a72f7bb31f0c67c34663156076",
+    "path": "artifacts/stage3/fixed-target-preflight/preflight_package.json",
+    "scope": "Remove only predictProteinAffinity after a pre-creation rejection; no original request retry and no scientific input change.",
+    "sha256": "32f8de4a9381e6d68da4d33b2b8a33e09e27e299bcd1564c80b54229c3c6d707"
+  },
+  "target": {
+    "atom_records_unchanged": true,
+    "chain": "A",
+    "disulfide_records_restored": 10,
+    "full_reference_sequence_length": 457,
+    "full_reference_sequence_sha256": "827536b585ac97134e1b894704f3677839e92a9cec542fd3ac2f8d62c0239456",
+    "missing_coordinates_rebuilt": false,
+    "observed_residue_count": 374,
+    "path": "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb",
+    "sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+    "source_target": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_5LJY_gc.pdb",
+      "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6"
+    }
+  },
+  "target_file_registered": true,
+  "total_cap": {
+    "raw_designs": 0,
+    "requested_provider_jobs": 1,
+    "retries": 0,
+    "samples": 1,
+    "scope": "One fixed-target Boltz A5 control; no designs, candidate predictions, retries, or submission CSV",
+    "seeds": 1,
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "upload_performed": true,
+  "upload_record": {
+    "path": "artifacts/stage3/fixed-target-preflight/upload.json",
+    "sha256": "568e02c771ac5171ea047db1a44fc814ad58ebbe57e7c854a2581a5565af912f"
+  },
+  "upload_required": false
+}

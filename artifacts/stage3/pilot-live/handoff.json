@@ -1,0 +1,91 @@
+{
+  "active_jobs": [],
+  "all_jobs_terminal": true,
+  "approval": {
+    "path": "artifacts/stage3/pilot-live/approval.json",
+    "sha256": "4f63326689b49681c377026e7d154b6c1a815232a8d40da551b6f74d344d70b9"
+  },
+  "candidate_submission_recommended": false,
+  "cases": {
+    "boltzgen_nanobody_3d8": {
+      "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_3d8/live_record.json",
+      "submission": {
+        "automatic_retries": 0,
+        "http_status": 400,
+        "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+        "live_submitted": false,
+        "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting.",
+        "status": "rejected",
+        "submission_attempts": 1
+      },
+      "terminal_status": null
+    },
+    "boltzgen_nanobody_a5": {
+      "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_a5/live_record.json",
+      "submission": {
+        "automatic_retries": 0,
+        "http_status": 400,
+        "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+        "live_submitted": false,
+        "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting.",
+        "status": "rejected",
+        "submission_attempts": 1
+      },
+      "terminal_status": null
+    },
+    "boltzgen_protein_3d8": {
+      "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_protein_3d8/live_record.json",
+      "submission": {
+        "automatic_retries": 0,
+        "http_status": 400,
+        "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+        "live_submitted": false,
+        "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting.",
+        "status": "rejected",
+        "submission_attempts": 1
+      },
+      "terminal_status": null
+    },
+    "boltzgen_protein_a5": {
+      "job_name": "stage3-gc-bg-protein-a5-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/boltzgen_protein_a5/live_record.json",
+      "submission": {
+        "automatic_retries": 0,
+        "http_status": 400,
+        "job_name": "stage3-gc-bg-protein-a5-fa020360",
+        "live_submitted": false,
+        "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting.",
+        "status": "rejected",
+        "submission_attempts": 1
+      },
+      "terminal_status": null
+    },
+    "chai_a5_msa_control": {
+      "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+      "live_record": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/live_record.json",
+      "submission": {
+        "automatic_retries": 0,
+        "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+        "live_submitted": true,
+        "status": "submitted",
+        "stored_job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+        "submission_attempts": 1
+      },
+      "terminal_status": "Complete"
+    }
+  },
+  "created_utc": "2026-11-29T06:40:07Z",
+  "current_action": "Verify downloaded archives and apply the frozen Stage 3 shortlist gates. Do not resubmit completed, failed, stopped, or unresolved jobs and do not expand scope.",
+  "next_step": "Analyze BoltzGen outputs and the A5 control offline before requesting any independent candidate prediction.",
+  "package": {
+    "package_normalized_digest": "22fe549eda23ca378f3e47b20eb482d41e465137885c38afa5efc352344b5687",
+    "path": "artifacts/stage3/pilot-preflight/pilot_package.json",
+    "sha256": "643c31639cef0da28201c9426ab219fb4e6ea759274ce63a9fe00f1fed89f620"
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "live_jobs_terminal_review_pending"
+}

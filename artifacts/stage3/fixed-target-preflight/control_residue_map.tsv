@@ -1,0 +1,617 @@
+predicted_chain	predicted_position	construct_role	residue_name	author_chain_id	author_seq_id	insertion_code	deposited_chain	deposited_residue_id	deposited_insertion_code
+A	1	Gc_observed	GLY	A	15		A	15	
+A	2	Gc_observed	VAL	A	16		A	16	
+A	3	Gc_observed	GLY	A	17		A	17	
+A	4	Gc_observed	SER	A	18		A	18	
+A	5	Gc_observed	VAL	A	19		A	19	
+A	6	Gc_observed	PRO	A	20		A	20	
+A	7	Gc_observed	MET	A	21		A	21	
+A	8	Gc_observed	HIS	A	22		A	22	
+A	9	Gc_observed	THR	A	23		A	23	
+A	10	Gc_observed	ASP	A	24		A	24	
+A	11	Gc_observed	LEU	A	25		A	25	
+A	12	Gc_observed	GLU	A	26		A	26	
+A	13	Gc_observed	LEU	A	27		A	27	
+A	14	Gc_observed	ASP	A	28		A	28	
+A	15	Gc_observed	PHE	A	29		A	29	
+A	16	Gc_observed	SER	A	30		A	30	
+A	17	Gc_observed	LEU	A	31		A	31	
+A	18	Gc_observed	THR	A	32		A	32	
+A	19	Gc_observed	SER	A	33		A	33	
+A	20	Gc_observed	SER	A	34		A	34	
+A	21	Gc_observed	SER	A	35		A	35	
+A	22	Gc_observed	LYS	A	36		A	36	
+A	23	Gc_observed	TYR	A	37		A	37	
+A	24	Gc_observed	THR	A	38		A	38	
+A	25	Gc_observed	TYR	A	39		A	39	
+A	26	Gc_observed	ARG	A	40		A	40	
+A	27	Gc_observed	ARG	A	41		A	41	
+A	28	Gc_observed	LYS	A	42		A	42	
+A	29	Gc_observed	LEU	A	43		A	43	
+A	30	Gc_observed	THR	A	44		A	44	
+A	31	Gc_observed	ASN	A	45		A	45	
+A	32	Gc_observed	PRO	A	46		A	46	
+A	33	Gc_observed	LEU	A	47		A	47	
+A	34	Gc_observed	GLU	A	48		A	48	
+A	35	Gc_observed	GLU	A	49		A	49	
+A	36	Gc_observed	ALA	A	50		A	50	
+A	37	Gc_observed	GLN	A	51		A	51	
+A	38	Gc_observed	SER	A	52		A	52	
+A	39	Gc_observed	ILE	A	53		A	53	
+A	40	Gc_observed	ASP	A	54		A	54	
+A	41	Gc_observed	LEU	A	55		A	55	
+A	42	Gc_observed	HIS	A	56		A	56	
+A	43	Gc_observed	ILE	A	57		A	57	
+A	44	Gc_observed	GLU	A	58		A	58	
+A	45	Gc_observed	ILE	A	59		A	59	
+A	46	Gc_observed	GLU	A	60		A	60	
+A	47	Gc_observed	GLU	A	61		A	61	
+A	48	Gc_observed	GLN	A	62		A	62	
+A	49	Gc_observed	THR	A	63		A	63	
+A	50	Gc_observed	ILE	A	64		A	64	
+A	51	Gc_observed	GLY	A	65		A	65	
+A	52	Gc_observed	VAL	A	66		A	66	
+A	53	Gc_observed	ASP	A	67		A	67	
+A	54	Gc_observed	VAL	A	68		A	68	
+A	55	Gc_observed	HIS	A	69		A	69	
+A	56	Gc_observed	ALA	A	70		A	70	
+A	57	Gc_observed	LEU	A	71		A	71	
+A	58	Gc_observed	GLY	A	72		A	72	
+A	59	Gc_observed	HIS	A	73		A	73	
+A	60	Gc_observed	TRP	A	74		A	74	
+A	61	Gc_observed	PHE	A	75		A	75	
+A	62	Gc_observed	ASP	A	76		A	76	
+A	63	Gc_observed	GLY	A	77		A	77	
+A	64	Gc_observed	ARG	A	78		A	78	
+A	65	Gc_observed	LEU	A	79		A	79	
+A	66	Gc_observed	ASN	A	80		A	80	
+A	67	Gc_observed	LEU	A	81		A	81	
+A	68	Gc_observed	LYS	A	82		A	82	
+A	69	Gc_observed	THR	A	83		A	83	
+A	70	Gc_observed	SER	A	84		A	84	
+A	71	Gc_observed	PHE	A	85		A	85	
+A	72	Gc_observed	HIS	A	86		A	86	
+A	73	Gc_observed	ALA	A	90		A	90	
+A	74	Gc_observed	CYS	A	91		A	91	
+A	75	Gc_observed	THR	A	92		A	92	
+A	76	Gc_observed	LYS	A	93		A	93	
+A	77	Gc_observed	TYR	A	94		A	94	
+A	78	Gc_observed	GLU	A	95		A	95	
+A	79	Gc_observed	TYR	A	96		A	96	
+A	80	Gc_observed	PRO	A	97		A	97	
+A	81	Gc_observed	TRP	A	98		A	98	
+A	82	Gc_observed	HIS	A	99		A	99	
+A	83	Gc_observed	THR	A	100		A	100	
+A	84	Gc_observed	ALA	A	101		A	101	
+A	85	Gc_observed	LYS	A	102		A	102	
+A	86	Gc_observed	CYS	A	103		A	103	
+A	87	Gc_observed	HIS	A	104		A	104	
+A	88	Gc_observed	TYR	A	105		A	105	
+A	89	Gc_observed	GLU	A	106		A	106	
+A	90	Gc_observed	ARG	A	107		A	107	
+A	91	Gc_observed	CYS	A	129		A	129	
+A	92	Gc_observed	THR	A	130		A	130	
+A	93	Gc_observed	ALA	A	131		A	131	
+A	94	Gc_observed	CYS	A	132		A	132	
+A	95	Gc_observed	GLY	A	133		A	133	
+A	96	Gc_observed	LEU	A	134		A	134	
+A	97	Gc_observed	TYR	A	135		A	135	
+A	98	Gc_observed	LEU	A	136		A	136	
+A	99	Gc_observed	ASP	A	137		A	137	
+A	100	Gc_observed	GLN	A	138		A	138	
+A	101	Gc_observed	LEU	A	139		A	139	
+A	102	Gc_observed	LYS	A	140		A	140	
+A	103	Gc_observed	PRO	A	141		A	141	
+A	104	Gc_observed	VAL	A	142		A	142	
+A	105	Gc_observed	GLY	A	143		A	143	
+A	106	Gc_observed	SER	A	144		A	144	
+A	107	Gc_observed	ALA	A	145		A	145	
+A	108	Gc_observed	TYR	A	146		A	146	
+A	109	Gc_observed	LYS	A	147		A	147	
+A	110	Gc_observed	ILE	A	148		A	148	
+A	111	Gc_observed	ILE	A	149		A	149	
+A	112	Gc_observed	THR	A	150		A	150	
+A	113	Gc_observed	ILE	A	151		A	151	
+A	114	Gc_observed	ARG	A	152		A	152	
+A	115	Gc_observed	TYR	A	153		A	153	
+A	116	Gc_observed	SER	A	154		A	154	
+A	117	Gc_observed	ARG	A	155		A	155	
+A	118	Gc_observed	ARG	A	156		A	156	
+A	119	Gc_observed	VAL	A	157		A	157	
+A	120	Gc_observed	CYS	A	158		A	158	
+A	121	Gc_observed	VAL	A	159		A	159	
+A	122	Gc_observed	GLN	A	160		A	160	
+A	123	Gc_observed	PHE	A	161		A	161	
+A	124	Gc_observed	GLY	A	162		A	162	
+A	125	Gc_observed	GLU	A	163		A	163	
+A	126	Gc_observed	GLU	A	164		A	164	
+A	127	Gc_observed	ASN	A	165		A	165	
+A	128	Gc_observed	LEU	A	166		A	166	
+A	129	Gc_observed	CYS	A	167		A	167	
+A	130	Gc_observed	LYS	A	168		A	168	
+A	131	Gc_observed	ILE	A	169		A	169	
+A	132	Gc_observed	ILE	A	170		A	170	
+A	133	Gc_observed	ASP	A	171		A	171	
+A	134	Gc_observed	MET	A	172		A	172	
+A	135	Gc_observed	ASN	A	173		A	173	
+A	136	Gc_observed	ASP	A	174		A	174	
+A	137	Gc_observed	CYS	A	175		A	175	
+A	138	Gc_observed	PHE	A	176		A	176	
+A	139	Gc_observed	VAL	A	177		A	177	
+A	140	Gc_observed	SER	A	178		A	178	
+A	141	Gc_observed	ARG	A	179		A	179	
+A	142	Gc_observed	HIS	A	180		A	180	
+A	143	Gc_observed	VAL	A	181		A	181	
+A	144	Gc_observed	LYS	A	182		A	182	
+A	145	Gc_observed	VAL	A	183		A	183	
+A	146	Gc_observed	CYS	A	184		A	184	
+A	147	Gc_observed	ILE	A	185		A	185	
+A	148	Gc_observed	ILE	A	186		A	186	
+A	149	Gc_observed	GLY	A	187		A	187	
+A	150	Gc_observed	THR	A	188		A	188	
+A	151	Gc_observed	VAL	A	189		A	189	
+A	152	Gc_observed	SER	A	190		A	190	
+A	153	Gc_observed	LYS	A	191		A	191	
+A	154	Gc_observed	PHE	A	192		A	192	
+A	155	Gc_observed	SER	A	193		A	193	
+A	156	Gc_observed	GLN	A	194		A	194	
+A	157	Gc_observed	GLY	A	195		A	195	
+A	158	Gc_observed	ASP	A	196		A	196	
+A	159	Gc_observed	THR	A	197		A	197	
+A	160	Gc_observed	LEU	A	198		A	198	
+A	161	Gc_observed	LEU	A	199		A	199	
+A	162	Gc_observed	PHE	A	200		A	200	
+A	163	Gc_observed	PHE	A	201		A	201	
+A	164	Gc_observed	GLY	A	202		A	202	
+A	165	Gc_observed	PRO	A	203		A	203	
+A	166	Gc_observed	LEU	A	204		A	204	
+A	167	Gc_observed	GLY	A	207		A	207	
+A	168	Gc_observed	GLY	A	208		A	208	
+A	169	Gc_observed	LEU	A	209		A	209	
+A	170	Gc_observed	ILE	A	210		A	210	
+A	171	Gc_observed	PHE	A	211		A	211	
+A	172	Gc_observed	LYS	A	212		A	212	
+A	173	Gc_observed	HIS	A	213		A	213	
+A	174	Gc_observed	TRP	A	214		A	214	
+A	175	Gc_observed	CYS	A	215		A	215	
+A	176	Gc_observed	THR	A	216		A	216	
+A	177	Gc_observed	SER	A	217		A	217	
+A	178	Gc_observed	THR	A	218		A	218	
+A	179	Gc_observed	CYS	A	219		A	219	
+A	180	Gc_observed	GLN	A	220		A	220	
+A	181	Gc_observed	PHE	A	221		A	221	
+A	182	Gc_observed	GLY	A	222		A	222	
+A	183	Gc_observed	ASP	A	223		A	223	
+A	184	Gc_observed	PRO	A	224		A	224	
+A	185	Gc_observed	GLY	A	225		A	225	
+A	186	Gc_observed	ASP	A	226		A	226	
+A	187	Gc_observed	ILE	A	227		A	227	
+A	188	Gc_observed	MET	A	228		A	228	
+A	189	Gc_observed	SER	A	229		A	229	
+A	190	Gc_observed	PRO	A	230		A	230	
+A	191	Gc_observed	ARG	A	231		A	231	
+A	192	Gc_observed	ASP	A	232		A	232	
+A	193	Gc_observed	LYS	A	233		A	233	
+A	194	Gc_observed	GLY	A	234		A	234	
+A	195	Gc_observed	PHE	A	235		A	235	
+A	196	Gc_observed	LEU	A	236		A	236	
+A	197	Gc_observed	CYS	A	237		A	237	
+A	198	Gc_observed	PRO	A	238		A	238	
+A	199	Gc_observed	GLU	A	239		A	239	
+A	200	Gc_observed	PHE	A	240		A	240	
+A	201	Gc_observed	PRO	A	241		A	241	
+A	202	Gc_observed	GLY	A	242		A	242	
+A	203	Gc_observed	SER	A	243		A	243	
+A	204	Gc_observed	PHE	A	244		A	244	
+A	205	Gc_observed	ARG	A	245		A	245	
+A	206	Gc_observed	LYS	A	246		A	246	
+A	207	Gc_observed	LYS	A	247		A	247	
+A	208	Gc_observed	CYS	A	248		A	248	
+A	209	Gc_observed	ASN	A	249		A	249	
+A	210	Gc_observed	PHE	A	250		A	250	
+A	211	Gc_observed	ALA	A	251		A	251	
+A	212	Gc_observed	THR	A	252		A	252	
+A	213	Gc_observed	THR	A	253		A	253	
+A	214	Gc_observed	PRO	A	254		A	254	
+A	215	Gc_observed	ILE	A	255		A	255	
+A	216	Gc_observed	CYS	A	256		A	256	
+A	217	Gc_observed	GLU	A	257		A	257	
+A	218	Gc_observed	TYR	A	258		A	258	
+A	219	Gc_observed	ASP	A	259		A	259	
+A	220	Gc_observed	GLY	A	260		A	260	
+A	221	Gc_observed	ASN	A	261		A	261	
+A	222	Gc_observed	MET	A	262		A	262	
+A	223	Gc_observed	VAL	A	263		A	263	
+A	224	Gc_observed	SER	A	264		A	264	
+A	225	Gc_observed	GLY	A	265		A	265	
+A	226	Gc_observed	TYR	A	266		A	266	
+A	227	Gc_observed	LYS	A	267		A	267	
+A	228	Gc_observed	LYS	A	268		A	268	
+A	229	Gc_observed	VAL	A	269		A	269	
+A	230	Gc_observed	MET	A	270		A	270	
+A	231	Gc_observed	ALA	A	271		A	271	
+A	232	Gc_observed	THR	A	272		A	272	
+A	233	Gc_observed	ILE	A	273		A	273	
+A	234	Gc_observed	ASP	A	274		A	274	
+A	235	Gc_observed	SER	A	275		A	275	
+A	236	Gc_observed	PHE	A	276		A	276	
+A	237	Gc_observed	GLN	A	277		A	277	
+A	238	Gc_observed	SER	A	278		A	278	
+A	239	Gc_observed	PHE	A	279		A	279	
+A	240	Gc_observed	ASN	A	280		A	280	
+A	241	Gc_observed	THR	A	281		A	281	
+A	242	Gc_observed	SER	A	282		A	282	
+A	243	Gc_observed	THR	A	283		A	283	
+A	244	Gc_observed	MET	A	284		A	284	
+A	245	Gc_observed	HIS	A	285		A	285	
+A	246	Gc_observed	PHE	A	286		A	286	
+A	247	Gc_observed	THR	A	287		A	287	
+A	248	Gc_observed	ASP	A	288		A	288	
+A	249	Gc_observed	GLU	A	289		A	289	
+A	250	Gc_observed	ARG	A	290		A	290	
+A	251	Gc_observed	ILE	A	291		A	291	
+A	252	Gc_observed	GLU	A	292		A	292	
+A	253	Gc_observed	TRP	A	293		A	293	
+A	254	Gc_observed	LYS	A	294		A	294	
+A	255	Gc_observed	ASP	A	295		A	295	
+A	256	Gc_observed	PRO	A	296		A	296	
+A	257	Gc_observed	ASP	A	297		A	297	
+A	258	Gc_observed	GLY	A	298		A	298	
+A	259	Gc_observed	MET	A	299		A	299	
+A	260	Gc_observed	LEU	A	300		A	300	
+A	261	Gc_observed	ARG	A	301		A	301	
+A	262	Gc_observed	ASP	A	302		A	302	
+A	263	Gc_observed	HIS	A	303		A	303	
+A	264	Gc_observed	ILE	A	304		A	304	
+A	265	Gc_observed	ASN	A	305		A	305	
+A	266	Gc_observed	ILE	A	306		A	306	
+A	267	Gc_observed	LEU	A	307		A	307	
+A	268	Gc_observed	VAL	A	308		A	308	
+A	269	Gc_observed	THR	A	309		A	309	
+A	270	Gc_observed	LYS	A	310		A	310	
+A	271	Gc_observed	ASP	A	311		A	311	
+A	272	Gc_observed	ILE	A	312		A	312	
+A	273	Gc_observed	ASP	A	313		A	313	
+A	274	Gc_observed	PHE	A	314		A	314	
+A	275	Gc_observed	ASP	A	315		A	315	
+A	276	Gc_observed	ASN	A	316		A	316	
+A	277	Gc_observed	LEU	A	317		A	317	
+A	278	Gc_observed	GLY	A	318		A	318	
+A	279	Gc_observed	GLU	A	319		A	319	
+A	280	Gc_observed	ASN	A	320		A	320	
+A	281	Gc_observed	PRO	A	321		A	321	
+A	282	Gc_observed	CYS	A	322		A	322	
+A	283	Gc_observed	LYS	A	323		A	323	
+A	284	Gc_observed	ILE	A	324		A	324	
+A	285	Gc_observed	GLY	A	325		A	325	
+A	286	Gc_observed	LEU	A	326		A	326	
+A	287	Gc_observed	GLN	A	327		A	327	
+A	288	Gc_observed	THR	A	328		A	328	
+A	289	Gc_observed	SER	A	329		A	329	
+A	290	Gc_observed	SER	A	330		A	330	
+A	291	Gc_observed	ILE	A	331		A	331	
+A	292	Gc_observed	GLU	A	332		A	332	
+A	293	Gc_observed	GLY	A	333		A	333	
+A	294	Gc_observed	ALA	A	334		A	334	
+A	295	Gc_observed	TRP	A	335		A	335	
+A	296	Gc_observed	GLY	A	336		A	336	
+A	297	Gc_observed	SER	A	337		A	337	
+A	298	Gc_observed	GLY	A	338		A	338	
+A	299	Gc_observed	VAL	A	339		A	339	
+A	300	Gc_observed	GLY	A	340		A	340	
+A	301	Gc_observed	PHE	A	341		A	341	
+A	302	Gc_observed	THR	A	342		A	342	
+A	303	Gc_observed	LEU	A	343		A	343	
+A	304	Gc_observed	THR	A	344		A	344	
+A	305	Gc_observed	CYS	A	345		A	345	
+A	306	Gc_observed	LEU	A	346		A	346	
+A	307	Gc_observed	VAL	A	347		A	347	
+A	308	Gc_observed	SER	A	348		A	348	
+A	309	Gc_observed	LEU	A	349		A	349	
+A	310	Gc_observed	THR	A	350		A	350	
+A	311	Gc_observed	GLU	A	351		A	351	
+A	312	Gc_observed	CYS	A	352		A	352	
+A	313	Gc_observed	PRO	A	353		A	353	
+A	314	Gc_observed	THR	A	354		A	354	
+A	315	Gc_observed	PHE	A	355		A	355	
+A	316	Gc_observed	LEU	A	356		A	356	
+A	317	Gc_observed	THR	A	357		A	357	
+A	318	Gc_observed	SER	A	358		A	358	
+A	319	Gc_observed	ILE	A	359		A	359	
+A	320	Gc_observed	LYS	A	360		A	360	
+A	321	Gc_observed	ALA	A	361		A	361	
+A	322	Gc_observed	CYS	A	362		A	362	
+A	323	Gc_observed	ASP	A	363		A	363	
+A	324	Gc_observed	LYS	A	364		A	364	
+A	325	Gc_observed	ALA	A	365		A	365	
+A	326	Gc_observed	ILE	A	366		A	366	
+A	327	Gc_observed	CYS	A	367		A	367	
+A	328	Gc_observed	TYR	A	368		A	368	
+A	329	Gc_observed	GLY	A	369		A	369	
+A	330	Gc_observed	ALA	A	370		A	370	
+A	331	Gc_observed	GLU	A	371		A	371	
+A	332	Gc_observed	SER	A	372		A	372	
+A	333	Gc_observed	VAL	A	373		A	373	
+A	334	Gc_observed	THR	A	374		A	374	
+A	335	Gc_observed	LEU	A	375		A	375	
+A	336	Gc_observed	THR	A	376		A	376	
+A	337	Gc_observed	ARG	A	377		A	377	
+A	338	Gc_observed	GLY	A	378		A	378	
+A	339	Gc_observed	GLN	A	379		A	379	
+A	340	Gc_observed	ASN	A	380		A	380	
+A	341	Gc_observed	THR	A	381		A	381	
+A	342	Gc_observed	VAL	A	382		A	382	
+A	343	Gc_observed	LYS	A	383		A	383	
+A	344	Gc_observed	VAL	A	384		A	384	
+A	345	Gc_observed	SER	A	385		A	385	
+A	346	Gc_observed	GLY	A	386		A	386	
+A	347	Gc_observed	LYS	A	387		A	387	
+A	348	Gc_observed	GLY	A	388		A	388	
+A	349	Gc_observed	GLY	A	389		A	389	
+A	350	Gc_observed	HIS	A	390		A	390	
+A	351	Gc_observed	SER	A	391		A	391	
+A	352	Gc_observed	GLY	A	392		A	392	
+A	353	Gc_observed	SER	A	393		A	393	
+A	354	Gc_observed	THR	A	394		A	394	
+A	355	Gc_observed	PHE	A	395		A	395	
+A	356	Gc_observed	ARG	A	396		A	396	
+A	357	Gc_observed	CYS	A	397		A	397	
+A	358	Gc_observed	CYS	A	398		A	398	
+A	359	Gc_observed	HIS	A	399		A	399	
+A	360	Gc_observed	GLY	A	400		A	400	
+A	361	Gc_observed	GLU	A	401		A	401	
+A	362	Gc_observed	ASP	A	402		A	402	
+A	363	Gc_observed	CYS	A	403		A	403	
+A	364	Gc_observed	SER	A	404		A	404	
+A	365	Gc_observed	GLN	A	405		A	405	
+A	366	Gc_observed	ILE	A	406		A	406	
+A	367	Gc_observed	GLY	A	407		A	407	
+A	368	Gc_observed	LEU	A	408		A	408	
+A	369	Gc_observed	HIS	A	409		A	409	
+A	370	Gc_observed	ALA	A	410		A	410	
+A	371	Gc_observed	ALA	A	411		A	411	
+A	372	Gc_observed	ALA	A	412		A	412	
+A	373	Gc_observed	PRO	A	413		A	413	
+A	374	Gc_observed	HIS	A	414		A	414	
+B	1	other_nonvariable	S						
+B	2	other_nonvariable	L						
+B	3	other_nonvariable	G						
+B	4	other_nonvariable	A						
+B	5	other_nonvariable	M						
+B	6	other_nonvariable	A						
+B	7	H_variable_domain	Q				H	1	
+B	8	H_variable_domain	V				H	2	
+B	9	H_variable_domain	Q				H	3	
+B	10	H_variable_domain	L				H	4	
+B	11	H_variable_domain	Q				H	5	
+B	12	H_variable_domain	E				H	6	
+B	13	H_variable_domain	S				H	7	
+B	14	H_variable_domain	G				H	8	
+B	15	H_variable_domain	P				H	9	
+B	16	H_variable_domain	G				H	10	
+B	17	H_variable_domain	L				H	11	
+B	18	H_variable_domain	V				H	12	
+B	19	H_variable_domain	K				H	13	
+B	20	H_variable_domain	P				H	14	
+B	21	H_variable_domain	S				H	15	
+B	22	H_variable_domain	E				H	16	
+B	23	H_variable_domain	T				H	17	
+B	24	H_variable_domain	L				H	18	
+B	25	H_variable_domain	S				H	19	
+B	26	H_variable_domain	L				H	20	
+B	27	H_variable_domain	T				H	21	
+B	28	H_variable_domain	C				H	22	
+B	29	H_variable_domain	V				H	23	
+B	30	H_variable_domain	V				H	24	
+B	31	H_variable_domain	S				H	25	
+B	32	H_variable_domain	G				H	26	
+B	33	H_variable_domain	G				H	27	
+B	34	H_variable_domain	S				H	28	
+B	35	H_variable_domain	I				H	29	
+B	36	H_variable_domain	S				H	30	
+B	37	H_variable_domain	S				H	31	
+B	38	H_variable_domain	S				H	32	
+B	39	H_variable_domain	N				H	33	
+B	40	H_variable_domain	W				H	34	
+B	41	H_variable_domain	W				H	35	
+B	42	H_variable_domain	S				H	35	A
+B	43	H_variable_domain	W				H	36	
+B	44	H_variable_domain	V				H	37	
+B	45	H_variable_domain	R				H	38	
+B	46	H_variable_domain	Q				H	39	
+B	47	H_variable_domain	P				H	40	
+B	48	H_variable_domain	P				H	41	
+B	49	H_variable_domain	G				H	42	
+B	50	H_variable_domain	K				H	43	
+B	51	H_variable_domain	G				H	44	
+B	52	H_variable_domain	L				H	45	
+B	53	H_variable_domain	E				H	46	
+B	54	H_variable_domain	W				H	47	
+B	55	H_variable_domain	I				H	48	
+B	56	H_variable_domain	G				H	49	
+B	57	H_variable_domain	E				H	50	
+B	58	H_variable_domain	I				H	51	
+B	59	H_variable_domain	Y				H	52	
+B	60	H_variable_domain	H				H	53	
+B	61	H_variable_domain	S				H	54	
+B	62	H_variable_domain	G				H	55	
+B	63	H_variable_domain	S				H	56	
+B	64	H_variable_domain	P				H	57	
+B	65	H_variable_domain	N				H	58	
+B	66	H_variable_domain	Y				H	59	
+B	67	H_variable_domain	N				H	60	
+B	68	H_variable_domain	P				H	61	
+B	69	H_variable_domain	S				H	62	
+B	70	H_variable_domain	L				H	63	
+B	71	H_variable_domain	K				H	64	
+B	72	H_variable_domain	S				H	65	
+B	73	H_variable_domain	R				H	66	
+B	74	H_variable_domain	V				H	67	
+B	75	H_variable_domain	T				H	68	
+B	76	H_variable_domain	I				H	69	
+B	77	H_variable_domain	S				H	70	
+B	78	H_variable_domain	V				H	71	
+B	79	H_variable_domain	D				H	72	
+B	80	H_variable_domain	K				H	73	
+B	81	H_variable_domain	S				H	74	
+B	82	H_variable_domain	K				H	75	
+B	83	H_variable_domain	N				H	76	
+B	84	H_variable_domain	Q				H	77	
+B	85	H_variable_domain	F				H	78	
+B	86	H_variable_domain	S				H	79	
+B	87	H_variable_domain	L				H	80	
+B	88	H_variable_domain	K				H	81	
+B	89	H_variable_domain	L				H	82	
+B	90	H_variable_domain	S				H	82	A
+B	91	H_variable_domain	S				H	82	B
+B	92	H_variable_domain	V				H	82	C
+B	93	H_variable_domain	T				H	83	
+B	94	H_variable_domain	A				H	84	
+B	95	H_variable_domain	A				H	85	
+B	96	H_variable_domain	D				H	86	
+B	97	H_variable_domain	T				H	87	
+B	98	H_variable_domain	A				H	88	
+B	99	H_variable_domain	V				H	89	
+B	100	H_variable_domain	Y				H	90	
+B	101	H_variable_domain	Y				H	91	
+B	102	H_variable_domain	C				H	92	
+B	103	H_variable_domain	A				H	93	
+B	104	H_variable_domain	R				H	94	
+B	105	H_variable_domain	Q				H	95	
+B	106	H_variable_domain	M				H	96	
+B	107	H_variable_domain	R				H	101	
+B	108	H_variable_domain	Q				H	102	
+B	109	H_variable_domain	W				H	103	
+B	110	H_variable_domain	G				H	104	
+B	111	H_variable_domain	Q				H	105	
+B	112	H_variable_domain	G				H	106	
+B	113	H_variable_domain	T				H	107	
+B	114	H_variable_domain	L				H	108	
+B	115	H_variable_domain	V				H	109	
+B	116	H_variable_domain	T				H	110	
+B	117	H_variable_domain	V				H	111	
+B	118	H_variable_domain	S				H	112	
+B	119	H_variable_domain	S				H	113	
+B	120	other_nonvariable	G						
+B	121	other_nonvariable	G						
+B	122	other_nonvariable	G						
+B	123	other_nonvariable	G						
+B	124	other_nonvariable	S						
+B	125	other_nonvariable	G						
+B	126	other_nonvariable	G						
+B	127	other_nonvariable	G						
+B	128	other_nonvariable	G						
+B	129	other_nonvariable	S						
+B	130	other_nonvariable	G						
+B	131	other_nonvariable	G						
+B	132	other_nonvariable	S						
+B	133	other_nonvariable	A						
+B	134	other_nonvariable	L						
+B	135	other_nonvariable	S						
+B	136	L_variable_domain	S				L	2	
+B	137	L_variable_domain	E				L	3	
+B	138	L_variable_domain	L				L	4	
+B	139	L_variable_domain	T				L	5	
+B	140	L_variable_domain	Q				L	6	
+B	141	L_variable_domain	D				L	7	
+B	142	L_variable_domain	P				L	8	
+B	143	L_variable_domain	A				L	9	
+B	144	L_variable_domain	V				L	11	
+B	145	L_variable_domain	S				L	12	
+B	146	L_variable_domain	V				L	13	
+B	147	L_variable_domain	A				L	14	
+B	148	L_variable_domain	L				L	15	
+B	149	L_variable_domain	G				L	16	
+B	150	L_variable_domain	Q				L	17	
+B	151	L_variable_domain	T				L	18	
+B	152	L_variable_domain	V				L	19	
+B	153	L_variable_domain	R				L	20	
+B	154	L_variable_domain	I				L	21	
+B	155	L_variable_domain	T				L	22	
+B	156	L_variable_domain	C				L	23	
+B	157	L_variable_domain	Q				L	24	
+B	158	L_variable_domain	G				L	25	
+B	159	L_variable_domain	D				L	26	
+B	160	L_variable_domain	S				L	27	
+B	161	L_variable_domain	L				L	28	
+B	162	L_variable_domain	R				L	29	
+B	163	L_variable_domain	S				L	30	
+B	164	L_variable_domain	Y				L	31	
+B	165	L_variable_domain	Y				L	32	
+B	166	L_variable_domain	A				L	33	
+B	167	L_variable_domain	S				L	34	
+B	168	L_variable_domain	W				L	35	
+B	169	L_variable_domain	Y				L	36	
+B	170	L_variable_domain	Q				L	37	
+B	171	L_variable_domain	Q				L	38	
+B	172	L_variable_domain	K				L	39	
+B	173	L_variable_domain	P				L	40	
+B	174	L_variable_domain	G				L	41	
+B	175	L_variable_domain	Q				L	42	
+B	176	L_variable_domain	A				L	43	
+B	177	L_variable_domain	P				L	44	
+B	178	L_variable_domain	V				L	45	
+B	179	L_variable_domain	L				L	46	
+B	180	L_variable_domain	V				L	47	
+B	181	L_variable_domain	I				L	48	
+B	182	L_variable_domain	Y				L	49	
+B	183	L_variable_domain	G				L	50	
+B	184	L_variable_domain	K				L	51	
+B	185	L_variable_domain	N				L	52	
+B	186	L_variable_domain	N				L	53	
+B	187	L_variable_domain	R				L	54	
+B	188	L_variable_domain	P				L	55	
+B	189	L_variable_domain	S				L	56	
+B	190	L_variable_domain	G				L	57	
+B	191	L_variable_domain	I				L	58	
+B	192	L_variable_domain	P				L	59	
+B	193	L_variable_domain	D				L	60	
+B	194	L_variable_domain	R				L	61	
+B	195	L_variable_domain	F				L	62	
+B	196	L_variable_domain	S				L	63	
+B	197	L_variable_domain	G				L	64	
+B	198	L_variable_domain	S				L	65	
+B	199	L_variable_domain	S				L	66	
+B	200	L_variable_domain	S				L	67	
+B	201	L_variable_domain	G				L	68	
+B	202	L_variable_domain	N				L	69	
+B	203	L_variable_domain	T				L	70	
+B	204	L_variable_domain	A				L	71	
+B	205	L_variable_domain	S				L	72	
+B	206	L_variable_domain	L				L	73	
+B	207	L_variable_domain	T				L	74	
+B	208	L_variable_domain	I				L	75	
+B	209	L_variable_domain	T				L	76	
+B	210	L_variable_domain	G				L	77	
+B	211	L_variable_domain	A				L	78	
+B	212	L_variable_domain	Q				L	79	
+B	213	L_variable_domain	A				L	80	
+B	214	L_variable_domain	E				L	81	
+B	215	L_variable_domain	D				L	82	
+B	216	L_variable_domain	E				L	83	
+B	217	L_variable_domain	A				L	84	
+B	218	L_variable_domain	D				L	85	
+B	219	L_variable_domain	Y				L	86	
+B	220	L_variable_domain	Y				L	87	
+B	221	L_variable_domain	C				L	88	
+B	222	L_variable_domain	N				L	89	
+B	223	L_variable_domain	S				L	90	
+B	224	L_variable_domain	R				L	91	
+B	225	L_variable_domain	D				L	92	
+B	226	L_variable_domain	S				L	93	
+B	227	L_variable_domain	S				L	94	
+B	228	L_variable_domain	G				L	95	
+B	229	L_variable_domain	N				L	95	A
+B	230	L_variable_domain	H				L	95	B
+B	231	L_variable_domain	N				L	96	
+B	232	L_variable_domain	V				L	97	
+B	233	L_variable_domain	F				L	98	
+B	234	L_variable_domain	G				L	99	
+B	235	L_variable_domain	G				L	100	
+B	236	L_variable_domain	G				L	101	
+B	237	L_variable_domain	T				L	102	
+B	238	L_variable_domain	K				L	103	
+B	239	L_variable_domain	L				L	104	
+B	240	L_variable_domain	T				L	105	
+B	241	L_variable_domain	V				L	106	
+B	242	L_variable_domain	L				L	106	A

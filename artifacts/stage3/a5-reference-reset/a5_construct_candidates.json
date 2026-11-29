@@ -1,0 +1,178 @@
+{
+  "candidates": [
+    {
+      "bare_single_chain": true,
+      "candidate_id": "a5_tag_trim_v1",
+      "caveats": [
+        "Tag removal is a sequence edit, not a folding, expression, binding, or novelty result.",
+        "The 22 other nonvariable residues were retained because their structural roles require separate review.",
+        "A5 stabilisation and the purified assay conformation remain unknown.",
+        "A long hydrophobic-residue run may warrant structural review; sequence alone cannot show exposure or aggregation.",
+        "Sequence-only charge, complexity, and hydrophobic heuristics do not establish expression, exposure, aggregation, folding, or binding.",
+        "Sequence-only checks cannot distinguish intended residues from an in-alphabet purification tag; tag removal must be verified from provenance."
+      ],
+      "evaluations": {
+        "developability": {
+          "evidence_status": "computed_provisional",
+          "flags": [
+            {
+              "id": "hydrophobic_run",
+              "message": "A long hydrophobic-residue run may warrant structural review; sequence alone cannot show exposure or aggregation.",
+              "severity": "advisory"
+            }
+          ],
+          "state": "completed",
+          "thresholds": {
+            "homopolymer_run": 5,
+            "hydrophobic_run": 5,
+            "low_complexity_distinct_residues": 6,
+            "low_complexity_max_residue_fraction": 0.5,
+            "maximum_length": 250
+          }
+        }
+      },
+      "evidence_status": "computed_provisional",
+      "expected_variable_residue_count": 220,
+      "length": 242,
+      "metrics": {
+        "backbone_group": "a5_reference",
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 2.548619,
+            "position": 85,
+            "source": "deposited_5LJY_A5_variable_domain_contact"
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.456531,
+            "position": 86,
+            "source": "deposited_5LJY_A5_variable_domain_contact"
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.509122,
+            "position": 94,
+            "source": "deposited_5LJY_A5_variable_domain_contact"
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 2.522934,
+            "position": 95,
+            "source": "deposited_5LJY_A5_variable_domain_contact"
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.21137,
+            "position": 97,
+            "source": "deposited_5LJY_A5_variable_domain_contact"
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 2.532864,
+            "position": 100,
+            "source": "deposited_5LJY_A5_variable_domain_contact"
+          }
+        ],
+        "sequence_cysteine_count": 4,
+        "sequence_distinct_residues": 20,
+        "sequence_hydrophobic_fraction": 0.330579,
+        "sequence_length": 242,
+        "sequence_max_homopolymer": 4,
+        "sequence_max_hydrophobic_run": 5,
+        "sequence_max_residue_fraction": 0.161157,
+        "sequence_net_charge": 3,
+        "target_core_ca_rmsd_angstrom": 0.0,
+        "target_drift_scope": "Self-comparison of the deposited Gc target to itself; not a prediction or assay-conformation check."
+      },
+      "parent_construct": "deposited_A5_scFv_5LJY",
+      "parent_experimental_evidence": {
+        "interface": "Deposited Gc-A5 scFv complex",
+        "pdb_id": "5LJY",
+        "scope": "The parental A5 interface is experimentally observed; the tag-trimmed sequence is a computed derivative and is not independently validated by that observation."
+      },
+      "provenance": {
+        "input_sha256": "9da4bccb86933f45fc13587eda2ee46417625c977de282a8014d70cc88a93c72",
+        "output_sha256": "f2e157226c1adf18b7215f119f6814f53fd7e39351be3c27afe071e466adad7b",
+        "pose_review_path": "artifacts/stage2/a5-pose-review/pose_review.json",
+        "pose_review_sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28",
+        "run_id": "stage3-a5-reference",
+        "source_path": "artifacts/stage2/a5-msa-control/request_draft.json"
+      },
+      "provider": {
+        "used": false
+      },
+      "purification_tag_removed": true,
+      "removed_segments": [
+        {
+          "end": 281,
+          "residue_count": 39,
+          "retained": false,
+          "role": "purification_or_cloning_tag",
+          "sequence": "GAAADDDDKAGWSHPQFEKGGGSGGGSGGGSWSHPQFEK",
+          "start": 243
+        }
+      ],
+      "sequence": "SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+      "sequence_segments": [
+        {
+          "end": 6,
+          "residue_count": 6,
+          "retained": true,
+          "role": "other_nonvariable",
+          "sequence": "SLGAMA",
+          "start": 1
+        },
+        {
+          "end": 119,
+          "residue_count": 113,
+          "retained": true,
+          "role": "H_variable_domain",
+          "sequence": "QVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSS",
+          "start": 7
+        },
+        {
+          "end": 135,
+          "residue_count": 16,
+          "retained": true,
+          "role": "other_nonvariable",
+          "sequence": "GGGGSGGGGSGGSALS",
+          "start": 120
+        },
+        {
+          "end": 242,
+          "residue_count": 107,
+          "retained": true,
+          "role": "L_variable_domain",
+          "sequence": "SELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+          "start": 136
+        }
+      ],
+      "sequence_sha256": "f2e157226c1adf18b7215f119f6814f53fd7e39351be3c27afe071e466adad7b",
+      "source_length": 281,
+      "source_sequence_sha256": "9da4bccb86933f45fc13587eda2ee46417625c977de282a8014d70cc88a93c72",
+      "standard_alphabet": true,
+      "target": {
+        "chain": "A",
+        "hotspots": [
+          85,
+          86,
+          94,
+          95,
+          97,
+          100
+        ],
+        "hotspots_present_with_observed_coordinates": true,
+        "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "site_id": "A5_contacts_4.5_connected_exposed_6"
+      },
+      "unknowns": [
+        "Tag-trimmed folding, expression, binding, specificity, and novelty remain unknown.",
+        "The purified assay conformation and glycan occupancy remain unknown."
+      ],
+      "variable_domain_sequence_preserved": true,
+      "work_completed": "Removed exactly the recorded C-terminal 39 purification-tag residues from the deposited A5 scFv sequence and mapped the parental deposited variable-domain contact geometry; no new model or provider job was run."
+    }
+  ],
+  "schema_version": 1
+}

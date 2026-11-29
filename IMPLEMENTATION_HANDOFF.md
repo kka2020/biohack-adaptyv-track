@@ -1,8 +1,24 @@
 # Hantaan Gc Hackathon: Implementation Handoff
 
+*Sunday, 29 November 2026 | All times GMT*
+
+## Current implementation outcome
+
+The repository now contains a tested Stage 1–3 implementation, real provider outputs, offline analyses, and explicit approval/provenance controls. No provider jobs are active and no sequence is submission-ready.
+
+The four BoltzGen jobs produced 20 designs: 9 rejected and 11 hold, with none recommended. The 10-child BindCraft batch was cancelled and confirmed stopped. The offline reset selects provisional 3D8 residues 245/246/247/248 and preserves all ten deposited disulfide annotations in target `2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0`.
+
+One corrected fixed-target Boltz 2.2.1 control completed with request digest `b949e7d638b817acb1957837a2286d0e0b501936b43cf29021d1e03bb12ee021`. Its result is `contact_rule_passed_full_pose_uncertified`: 5/6 hotspots and 136 deposited pairs are recovered, but target RMSD is 19.88 Å and A5 interface RMSD is 16.61 Å. The custom Gc template was used, and no interchain heavy-atom pair is below 2 Å. ipSAE_interface 0.253356 and ipTM 0.686389 do not establish full-pose recovery or binding.
+
+Do not start a design campaign from the contact count alone. The next action is a successor review of conformational divergence and full-pose criteria. See `artifacts/stage3/fixed-target-review/fixed_target_control_review.json`, `artifacts/stage3/latest.json`, `TEAMMATE_HANDOFF.md`, `ROADMAP_STAGE3.md`, and `AGENTS.md` for the current evidence and reproduction commands. All 222 tests and offline verification pass.
+
+The remainder of this document is the historical pre-implementation handoff.
+
+---
+
 *Sunday, 29 November 2026 | Five-minute read | All times GMT*
 
-## Abstract
+## Historical abstract
 
 **Think of this as an ML project with a spec and a design review, but no first run.** The goal is to submit protein sequences predicted to bind purified Hantaan virus Gc. Implementation hasn't started: this directory has docs only, with no notebook, reproducible environment, run logs, candidate sequences, or scores. The critical path isn't writing the CSV. It's producing candidates and having enough evidence to rank them.
 

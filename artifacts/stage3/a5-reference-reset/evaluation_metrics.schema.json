@@ -1,0 +1,37 @@
+{
+  "a5_reference_fields": {
+    "deposited_contact_pairs_recovered": "Counts at 4.0, 4.5, and 5.0 angstrom with tag and variable-domain partitions",
+    "tag_footprint_coverage": "Fraction of mapped Gc footprint residues contacted by purification tags",
+    "tag_only_decoy_result": "Control result for tag-only contact artifacts",
+    "tag_removal_verification": "Exact retained and removed sequence segments and digests",
+    "target_aligned_pose_rmsd_angstrom": "Direct target-aligned pose difference, not a separate domain fit",
+    "variable_domain_footprint_coverage": "Fraction of mapped Gc footprint residues contacted by A5 variable domains"
+  },
+  "required_candidate_fields": [
+    "candidate_id",
+    "evidence_status",
+    "sequence",
+    "target",
+    "provenance",
+    "provider",
+    "work_completed"
+  ],
+  "required_caveat_fields": [
+    "what_was_done",
+    "evidence_type",
+    "source_input_digest",
+    "source_output_digest",
+    "unknowns",
+    "missing_checks",
+    "failed_checks",
+    "weak_checks",
+    "interpretation_limitations"
+  ],
+  "required_provenance_fields": [
+    "run_id",
+    "source_path",
+    "input_sha256",
+    "output_sha256"
+  ],
+  "schema_version": 1
+}

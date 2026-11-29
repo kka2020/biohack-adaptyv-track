@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "policy_id": "stage3-fixed-target-a5-control-2026-11-29T07-35-40Z",
+  "created_utc": "2026-11-29T07:35:40Z",
+  "status": "frozen",
+  "policy_mode": "hackathon_provisional",
+  "origin": {
+    "type": "successor_fixed_target_control_policy",
+    "reason": "The sequence-only whole-target Chai controls did not recover the deposited A5 pose. This policy replaces that control design with a target-template-guided Boltz canary and preserves the historical candidate policies and outcomes.",
+    "pre_registered_before_fixed_target_control_results": true,
+    "review_type": "provisional_use_review_not_independent_scientific_certification",
+    "reviewer": "Devin (Kimi K3.1 Pro High)",
+    "independent": false
+  },
+  "supersedes": {
+    "policy_id": "stage3-boltzgen-pilot-2026-11-29T06-29-30Z",
+    "path": "config/stage3_pilot_policy.json",
+    "sha256": "3aea05609535dd0af694667ac51bb078a72582896c4c060815b0f796768c7361",
+    "scope": "Supersedes the target construct and positive-control protocol for future work only. Historical candidate evaluations, frozen policies, and provider records are not rewritten."
+  },
+  "scope": {
+    "purpose": "Validate and later evaluate one fixed-target A5 pose-recovery control without confounding whole-target folding with interface recovery.",
+    "control_only": true,
+    "generation_authorized": false,
+    "candidate_prediction_authorized": false,
+    "candidate_submission_authorized": false,
+    "provider_job_cap": 1,
+    "design_cap": 0,
+    "retry_cap": 0,
+    "provider_rule": "Validation creates no compute job. Template upload and provider submission require separate explicit approval of the normalized request, all input digests, and the total cap."
+  },
+  "target": {
+    "path": "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb",
+    "registered_name": "target_5LJY_gc_disulfide_aware.pdb",
+    "sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+    "chain": "A",
+    "observed_residue_count": 374,
+    "full_reference_sequence_length": 457,
+    "missing_coordinates_rebuilt": false,
+    "disulfide_records_restored": 10,
+    "a5_coordinates_present": false
+  },
+  "site_registry": {
+    "3D8_alanine_connected_245_248": {
+      "hotspots": [245, 246, 247, 248],
+      "evidence_status": "computed_provisional",
+      "site_certification": false,
+      "use_in_this_control": false
+    },
+    "A5_contacts_4.5_connected_exposed_6": {
+      "hotspots": [85, 86, 94, 95, 97, 100],
+      "evidence_status": "computed_provisional_from_observed_complex",
+      "site_certification": false,
+      "use_in_this_control": true
+    }
+  },
+  "control": {
+    "case_id": "boltz_a5_fixed_target_control",
+    "type": "boltz",
+    "version": "2.2.1",
+    "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+    "a5_sequence_sha256": "f2e157226c1adf18b7215f119f6814f53fd7e39351be3c27afe071e466adad7b",
+    "a5_residue_count": 242,
+    "removed_tag_residue_count": 39,
+    "input_format": "sequence",
+    "use_msa": true,
+    "seed": 1,
+    "num_seeds": 1,
+    "num_samples": 1,
+    "run_ipsae": true,
+    "ipsae_interface": true,
+    "target_chains": "A",
+    "template_mapping": {
+      "template_name": "target_5LJY_gc_disulfide_aware.pdb",
+      "mappings": [{"boltzChainID": "A", "templateChainID": "A"}]
+    },
+    "known_a5_pose_template_supplied": false,
+    "purification_tag_contacts_count_toward_epitope": false
+  },
+  "pose_review": {
+    "residue_map_required": true,
+    "selected_hotspot_count": 6,
+    "minimum_hotspots_with_variable_domain_contact_within_5_angstrom": 4,
+    "minimum_deposited_variable_domain_pairs_recovered_within_deposited_cutoff": 1,
+    "deposited_contact_cutoffs_angstrom": [4.0, 4.5, 5.0],
+    "purification_tag_contacts_count_toward_epitope": false,
+    "global_target_rmsd_role": "diagnostic_only_not_an_interface_pass_metric",
+    "a5_domain_geometry_scope": "Measure heavy- and light-domain geometry within the returned complex; no separate monomer job is included.",
+    "interpretation": "Provisional pose-recovery heuristic only; not an affinity, binding, specificity, or neutralisation threshold.",
+    "pass_effect": "Permit a separate scientific and provider review; does not automatically authorize generation or candidate promotion.",
+    "failure_effect": "Preserve the negative result and do not expand generation or repeat the same control automatically."
+  },
+  "caveat_ledger": [
+    "The tag-trimmed A5 sequence is a computed derivative of a known binder and is not itself experimentally validated.",
+    "A Gc template guides prediction but does not guarantee that the predicted target remains in the experimental conformation.",
+    "One seed and one sample are a bounded canary, not threshold calibration or independent experimental validation.",
+    "The 3D8 site registry records a stronger provisional hypothesis, not an observed atomic 3D8 interface.",
+    "The assay conformation, glycan occupancy and reach, and target His-tag placement remain unknown.",
+    "Predicted binding to purified Gc is not viral neutralisation."
+  ]
+}

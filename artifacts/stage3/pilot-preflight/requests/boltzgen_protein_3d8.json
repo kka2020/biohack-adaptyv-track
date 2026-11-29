@@ -1,0 +1,87 @@
+{
+  "approval_status": "pending_user_approval",
+  "approved": false,
+  "cap": {
+    "scope": "One bounded BoltzGen pilot with five raw designs and two final designs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "case_id": "boltzgen_protein_3d8",
+  "created_utc": "2026-11-29T06:30:42Z",
+  "existing_job": null,
+  "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+  "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+  "job_name_absent_before_validation": true,
+  "live_submitted": false,
+  "modality": "protein",
+  "normalized_request_digest": "02b92202c33fea2d5726ec14d6af3bef1f0756e3158989d8979b9fe4e7b54704",
+  "normalized_settings_redacted": {
+    "binderType": "protein",
+    "bindingSite": {
+      "A": "234 235 237"
+    },
+    "budget": 2,
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "filterBindingSite": true,
+    "frameworkInputType": "structure",
+    "lengthRange": "90,120",
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "<account>/target_5LJY_gc.pdb"
+  },
+  "provider_compute_jobs_created": 0,
+  "requested_provider_jobs": 1,
+  "schema_version": 1,
+  "settings": {
+    "binderType": "protein",
+    "bindingSite": {
+      "A": "234 235 237"
+    },
+    "budget": 2,
+    "filterBindingSite": true,
+    "lengthRange": "90,120",
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "target_5LJY_gc.pdb"
+  },
+  "site_id": "3D8",
+  "submission_attempts": 0,
+  "type": "boltzgen",
+  "validation": {
+    "job_name": "stage3-gc-bg-protein-3d8-fa020360",
+    "normalized": {
+      "binderType": "protein",
+      "bindingSite": {
+        "A": "234 235 237"
+      },
+      "budget": 2,
+      "claude_inference_optimization": "off",
+      "dist_cutoff": 10,
+      "filterBindingSite": true,
+      "frameworkInputType": "structure",
+      "lengthRange": "90,120",
+      "numDesigns": 5,
+      "omitAAs": "C",
+      "pae_cutoff": 10,
+      "runIpsae": true,
+      "saveIntermediates": true,
+      "scaffold": "default",
+      "skipRefolding": false,
+      "targetChains": "A",
+      "targetFile": "<account>/target_5LJY_gc.pdb"
+    },
+    "valid": true
+  }
+}

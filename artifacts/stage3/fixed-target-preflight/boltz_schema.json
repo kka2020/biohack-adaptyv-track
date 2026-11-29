@@ -1,0 +1,1975 @@
+{
+  "retrieved_utc": "2026-11-29T07:40:11Z",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": true,
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "inputFormat": {
+              "enum": [
+                "molecules"
+              ]
+            }
+          },
+          "required": [
+            "inputFormat"
+          ]
+        },
+        "then": {
+          "required": [
+            "molecules"
+          ]
+        }
+      },
+      {
+        "if": {
+          "anyOf": [
+            {
+              "properties": {
+                "inputFormat": {
+                  "enum": [
+                    "sequence"
+                  ]
+                }
+              },
+              "required": [
+                "inputFormat"
+              ]
+            },
+            {
+              "not": {
+                "required": [
+                  "inputFormat"
+                ]
+              }
+            }
+          ]
+        },
+        "then": {
+          "properties": {
+            "sequence": {
+              "minLength": 1
+            }
+          },
+          "required": [
+            "sequence"
+          ]
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "inputFormat": {
+              "enum": [
+                "yaml"
+              ]
+            }
+          },
+          "required": [
+            "inputFormat"
+          ]
+        },
+        "then": {
+          "properties": {
+            "yamlFile": {
+              "minLength": 1
+            }
+          },
+          "required": [
+            "yamlFile"
+          ]
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "anyOf": [
+              {
+                "properties": {
+                  "version": {
+                    "const": "2.2.1"
+                  }
+                },
+                "required": [
+                  "version"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "version"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "a3mFiles"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "anyOf": [
+              {
+                "properties": {
+                  "version": {
+                    "const": "2.2.1"
+                  }
+                },
+                "required": [
+                  "version"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "version"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "a3mMapping"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "allOf": [
+              {
+                "properties": {
+                  "predictAffinity": {
+                    "anyOf": [
+                      {
+                        "const": true
+                      },
+                      {
+                        "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                        "type": "string"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "predictAffinity"
+                ]
+              },
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "version": {
+                        "const": "2.2.1"
+                      }
+                    },
+                    "required": [
+                      "version"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "version"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "binderChain"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "allOf": [
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "version": {
+                        "const": "2.2.1"
+                      }
+                    },
+                    "required": [
+                      "version"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "version"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "useBoltzServer": {
+                        "not": {
+                          "anyOf": [
+                            {
+                              "const": true
+                            },
+                            {
+                              "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "useBoltzServer"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "useBoltzServer"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "customCcdFiles"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "properties": {
+              "addDNA": {
+                "anyOf": [
+                  {
+                    "const": true
+                  },
+                  {
+                    "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                    "type": "string"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "addDNA"
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "dna"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "anyOf": [
+              {
+                "properties": {
+                  "runIpsae": {
+                    "anyOf": [
+                      {
+                        "const": true
+                      },
+                      {
+                        "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                        "type": "string"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "runIpsae"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "runIpsae"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "ipsaeInterface"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "allOf": [
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "inputFormat": {
+                        "enum": [
+                          "list",
+                          "sequence"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "inputFormat"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "inputFormat"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "properties": {
+                  "addLigands": {
+                    "anyOf": [
+                      {
+                        "const": true
+                      },
+                      {
+                        "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                        "type": "string"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "addLigands"
+                ]
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "ligands"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "allOf": [
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "useMSA": {
+                        "anyOf": [
+                          {
+                            "const": true
+                          },
+                          {
+                            "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                            "type": "string"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "useMSA"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "useMSA"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "useBoltzServer": {
+                        "not": {
+                          "anyOf": [
+                            {
+                              "const": true
+                            },
+                            {
+                              "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "useBoltzServer"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "useBoltzServer"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "maxMsaSeqs"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "allOf": [
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "useBoltzServer": {
+                        "not": {
+                          "anyOf": [
+                            {
+                              "const": true
+                            },
+                            {
+                              "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "useBoltzServer"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "useBoltzServer"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "useBoltzServer": {
+                        "not": {
+                          "anyOf": [
+                            {
+                              "const": true
+                            },
+                            {
+                              "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "useBoltzServer"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "useBoltzServer"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "method"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "anyOf": [
+              {
+                "properties": {
+                  "useMSA": {
+                    "anyOf": [
+                      {
+                        "const": true
+                      },
+                      {
+                        "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                        "type": "string"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "useMSA"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "useMSA"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "msaDatabase"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "anyOf": [
+              {
+                "properties": {
+                  "version": {
+                    "const": "2.2.1"
+                  }
+                },
+                "required": [
+                  "version"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "version"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "predictAffinity"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "properties": {
+              "useBoltzServer": {
+                "anyOf": [
+                  {
+                    "const": true
+                  },
+                  {
+                    "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                    "type": "string"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "useBoltzServer"
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "predictProteinAffinity"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "properties": {
+              "addRNA": {
+                "anyOf": [
+                  {
+                    "const": true
+                  },
+                  {
+                    "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                    "type": "string"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "addRNA"
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "rna"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "allOf": [
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "runIpsae": {
+                        "anyOf": [
+                          {
+                            "const": true
+                          },
+                          {
+                            "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                            "type": "string"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "runIpsae"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "runIpsae"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "properties": {
+                  "ipsaeInterface": {
+                    "anyOf": [
+                      {
+                        "const": true
+                      },
+                      {
+                        "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                        "type": "string"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "ipsaeInterface"
+                ]
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "targetChains"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "anyOf": [
+              {
+                "properties": {
+                  "version": {
+                    "const": "2.2.1"
+                  }
+                },
+                "required": [
+                  "version"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "version"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "templateFiles"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "anyOf": [
+              {
+                "properties": {
+                  "version": {
+                    "const": "2.2.1"
+                  }
+                },
+                "required": [
+                  "version"
+                ]
+              },
+              {
+                "not": {
+                  "required": [
+                    "version"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "templateMapping"
+            ]
+          }
+        }
+      },
+      {
+        "if": {
+          "not": {
+            "allOf": [
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "version": {
+                        "const": "2.2.1"
+                      }
+                    },
+                    "required": [
+                      "version"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "version"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "usePotentials": {
+                        "not": {
+                          "anyOf": [
+                            {
+                              "const": true
+                            },
+                            {
+                              "pattern": "^\\s*[Tt][Rr][Uu][Ee]\\s*$",
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "required": [
+                      "usePotentials"
+                    ]
+                  },
+                  {
+                    "not": {
+                      "required": [
+                        "usePotentials"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "useBoltzServer"
+            ]
+          }
+        }
+      }
+    ],
+    "finetune": false,
+    "pipeline": {
+      "notSettable": [
+        "customCcdFiles",
+        "molecules",
+        "msaDatabase"
+      ],
+      "outputColumns": {
+        "Binding Probability": "number",
+        "complex_ipde": "number",
+        "complex_pde": "number",
+        "complex_plddt": "number",
+        "confidence_score": "number",
+        "filename": "file",
+        "ipSAE_*": "number",
+        "ipSAE_interface": "number",
+        "iptm": "number",
+        "ligand_iptm": "number",
+        "model": "number",
+        "pDockQ2_*": "number",
+        "pDockQ2_interface": "number",
+        "pDockQ_*": "number",
+        "pDockQ_interface": "number",
+        "pIC50 Binding Affinity": "number",
+        "pIC50 Binding Affinity (kcal/mol)": "number",
+        "pdb_filepath": "pdb",
+        "protein_iptm": "number",
+        "ptm": "number",
+        "sequence": "sequence"
+      },
+      "outputColumnsNote": "Union across this tool's tasks \u2014 the catalog does not record which task emits each column. Check the run's `inputFormat` before filtering on one.",
+      "paramBounds": {
+        "numSamples": {
+          "max": 200
+        },
+        "numSeeds": {
+          "max": 25,
+          "min": 1
+        }
+      },
+      "ports": {
+        "ligands": {
+          "acceptsLiteral": true,
+          "conditionals": [
+            {
+              "checkType": "equals",
+              "otherSettingName": "addLigands",
+              "otherSettingValue": true
+            }
+          ],
+          "flow": "molecule",
+          "label": "Ligands (CCD or smiles)",
+          "promoted": true,
+          "rep": "smiles",
+          "tasks": [
+            "list",
+            "sequence"
+          ]
+        },
+        "sequence": {
+          "flow": "molecule",
+          "label": "Protein Sequence",
+          "rep": "sequence",
+          "required": true,
+          "tasks": [
+            "sequence"
+          ]
+        },
+        "yamlFile": {
+          "accepts": [
+            "yaml",
+            "yml"
+          ],
+          "flow": "file",
+          "label": "YAML Configuration File",
+          "required": true,
+          "tasks": [
+            "yaml"
+          ]
+        }
+      },
+      "produces": [
+        "pdb",
+        "sequence"
+      ],
+      "taskField": {
+        "default": "sequence",
+        "name": "inputFormat",
+        "options": [
+          "sequence",
+          "list",
+          "molecules",
+          "yaml"
+        ]
+      },
+      "taskType": "structure-prediction",
+      "toolUri": "boltz",
+      "wireable": true
+    },
+    "properties": {
+      "a3mFiles": {
+        "description": "Upload your own a3m MSAs instead of generating them. The first sequence in each a3m must be exactly the sequence of the protein chain it is for, in uppercase. An a3m is used for every chain with that sequence. Accepts a file with extension: a3m. File type: .a3m (one or more files). Only used when version is 2.2.1.",
+        "items": {
+          "type": "string",
+          "x-tamarind-type": "a3m"
+        },
+        "title": "Custom A3M Files",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              }
+            ]
+          },
+          "extension": [
+            "a3m"
+          ]
+        }
+      },
+      "a3mMapping": {
+        "description": "Optional: which chain each a3m file is for (chain IDs in input order: A, B, C...). Chains you map skip MSA generation; unmapped files are still matched to their chain by sequence. Only used when version is 2.2.1.",
+        "items": {
+          "additionalProperties": false,
+          "examples": [
+            [
+              {
+                "a3mName": "protein_chain_a.a3m",
+                "chainId": "A"
+              }
+            ]
+          ],
+          "properties": {
+            "a3mName": {},
+            "chainId": {}
+          },
+          "type": "object"
+        },
+        "title": "A3M Chain Mappings",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              }
+            ]
+          }
+        }
+      },
+      "addDNA": {
+        "default": false,
+        "description": "Add DNA to your structure prediction",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Add DNA to your complex",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "addLigands": {
+        "default": false,
+        "description": "Add small molecule ligands to your structure prediction",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Add ligands to your complex",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "addRNA": {
+        "default": false,
+        "description": "Add RNA to your structure prediction",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Add RNA to your complex",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "binderChain": {
+        "description": "Optional - defaults to your ligand's chain. Only set this to override which chain affinity is computed for (e.g. a complex with more than one ligand). Chains are assigned in input order: 2 proteins + 1 ligand \u2192 the ligand is chain C. Only used when predictAffinity is true and version is 2.2.1.",
+        "examples": [
+          "C"
+        ],
+        "title": "Small Molecule Binder Chain",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "predictAffinity",
+                "value": true
+              },
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              }
+            ]
+          }
+        },
+        "x-tamarind-type": "string"
+      },
+      "bonds": {
+        "default": [],
+        "items": {
+          "additionalProperties": false,
+          "examples": [
+            [
+              {
+                "atom1Atom": "C",
+                "atom1Chain": "A",
+                "atom1Idx": "32",
+                "atom2Atom": "N",
+                "atom2Chain": "B",
+                "atom2Idx": "1"
+              }
+            ]
+          ],
+          "properties": {
+            "atom1Atom": {},
+            "atom1Chain": {},
+            "atom1Idx": {},
+            "atom2Atom": {},
+            "atom2Chain": {},
+            "atom2Idx": {}
+          },
+          "type": "object"
+        },
+        "title": "Covalent Bonds",
+        "type": "array"
+      },
+      "chooseBest": {
+        "default": true,
+        "description": "In a pipeline, pass only the top-confidence model to the next step. Scores for all models are still reported. Not part of the documented API surface; accepted by /submit-job but not offered here.",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Pipe only best model downstream",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "claude_inference_optimization": {
+        "default": "off",
+        "description": "Runs a faster AI-optimized build of this tool, with results within normal run-to-run variation. Big also lets larger complexes fit. One of: off, fast, big.",
+        "enum": [
+          "off",
+          "fast",
+          "big"
+        ],
+        "title": "Inference Optimization",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "options": [
+            "off",
+            "fast",
+            "big"
+          ]
+        },
+        "x-tamarind-type": "dropdown"
+      },
+      "contactRestraints": {
+        "default": [],
+        "items": {
+          "additionalProperties": false,
+          "examples": [
+            [
+              {
+                "chainA": "A",
+                "chainB": "B",
+                "force": false,
+                "max_distance_angstrom": 5,
+                "res_idxA": 1,
+                "res_idxB": 1
+              }
+            ]
+          ],
+          "properties": {
+            "chainA": {},
+            "chainB": {},
+            "force": {},
+            "max_distance_angstrom": {},
+            "res_idxA": {},
+            "res_idxB": {}
+          },
+          "type": "object"
+        },
+        "title": "Contact Restraints",
+        "type": "array"
+      },
+      "customCcdFiles": {
+        "description": "For ligands or residues not in the PDB Chemical Component Dictionary, such as a custom covalent linker: one chem_comp mmCIF per component. Use its _chem_comp.id as the CCD code and its atom names in covalent bonds; define a linker in its bonded form. Accepts a file with extension: cif. File type: .cif (one or more files). Only used when version is 2.2.1 and useBoltzServer is not true.",
+        "items": {
+          "type": "string",
+          "x-tamarind-type": "cif"
+        },
+        "title": "Custom CCD Definitions",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              },
+              {
+                "check": "not-equals",
+                "setting": "useBoltzServer",
+                "value": true
+              }
+            ]
+          },
+          "extension": [
+            "cif"
+          ]
+        }
+      },
+      "cyclicPeptide": {
+        "default": false,
+        "description": "Automatically set the shortest protein chain to be cyclic for cyclic peptide prediction",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Cyclic Peptide",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "dna": {
+        "description": "DNA to include in your complex (use : to separate multiple DNA sequences) Only used when addDNA is true.",
+        "examples": [
+          "GAGAGAGAAGTCAACCAGAGAAACACACCAACCCATTGCACTCCGGG"
+        ],
+        "title": "DNA",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "addDNA",
+                "value": true
+              }
+            ]
+          }
+        },
+        "x-tamarind-type": "string"
+      },
+      "dnas": {
+        "description": "List of DNA sequences you want included in your complex Applies to task(s): list.",
+        "items": {
+          "examples": [
+            [
+              "GAGAGAGAAGTCAACCAGAGAAACACACCAACCCATTGCACTCCGGG",
+              "TTGGTGGTATATTACCTGGTACGGGGGAAACTTCGTGGTGGCCGGCCACCTGACA"
+            ]
+          ],
+          "type": "string",
+          "x-tamarind-type": "string"
+        },
+        "title": "DNA sequences",
+        "type": "array"
+      },
+      "inputFormat": {
+        "default": "sequence",
+        "description": "One of: sequence, list, molecules, yaml.",
+        "enum": [
+          "sequence",
+          "list",
+          "molecules",
+          "yaml"
+        ],
+        "title": "Input Format",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "options": [
+            "sequence",
+            "list",
+            "molecules",
+            "yaml"
+          ]
+        },
+        "x-tamarind-type": "task"
+      },
+      "ipsaeInterface": {
+        "default": false,
+        "description": "Used for ipSAE calculation for binders, e.g. antibody heavy and light chains against an antigen. Adds ipSAE_interface (plus pDockQ_interface and pDockQ2_interface): each binder chain's ipSAE with the target chains, averaged over the binder chains, so the score reads the binding interface rather than one fixed chain pair such as heavy-light. Only used when runIpsae is true.",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Compute ipSAE at a binder/target interface",
+        "type": [
+          "boolean",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "runIpsae",
+                "value": true
+              }
+            ]
+          }
+        }
+      },
+      "ligands": {
+        "description": "Specify your ligands (CCD code or smiles), use : to separate multiple ligands in one structure prediction (ex. CC:CC). <ui>Each new line is a separate set of ligands, to be paired with each protein sequence.</ui> Applies to task(s): list, sequence. Only used when inputFormat is one of list, sequence and addLigands is true.",
+        "items": {
+          "examples": [
+            [
+              "SAH",
+              "N[C@@H](Cc1ccc(O)cc1)C(=O)O"
+            ]
+          ],
+          "type": "string",
+          "x-tamarind-type": "string"
+        },
+        "title": "Ligands (CCD or smiles)",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "addLigands",
+                "value": true
+              }
+            ],
+            "task": {
+              "oneOf": [
+                "list",
+                "sequence"
+              ],
+              "setting": "inputFormat"
+            }
+          }
+        }
+      },
+      "logan": {
+        "description": "Use BFVD Logan MSA for prediction Available to specific organizations only.",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Query BFVD Logan MSA for prediction",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "maxMsaSeqs": {
+        "description": "Max number of sequences to use for MSA, use less for a more shallow MSA, which may result in prediction closer to your template Only used when useMSA is true and useBoltzServer is not true.",
+        "pattern": "^\\s*[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)([eE][+-]?[0-9]+)?\\s*$",
+        "title": "Max MSA Sequences",
+        "type": [
+          "number",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "useMSA",
+                "value": true
+              },
+              {
+                "check": "not-equals",
+                "setting": "useBoltzServer",
+                "value": true
+              }
+            ]
+          }
+        }
+      },
+      "method": {
+        "description": "Method to use for prediction, conditions predicted structure Available to specific organizations only. One of: md, x-ray diffraction, electron microscopy, solution nmr, solid-state nmr, neutron diffraction, electron crystallography, fiber diffraction, powder diffraction, infrared spectroscopy, fluorescence transfer, epr, \u2026 (17 total). Only used when useBoltzServer is not true. One of: md, x-ray diffraction, electron microscopy, solution nmr, solid-state nmr, neutron diffraction, electron crystallography, fiber diffraction, powder diffraction, infrared spectroscopy, fluorescence transfer, epr, \u2026 (17 total). Only used when useBoltzServer is not true.",
+        "enum": [
+          "md",
+          "x-ray diffraction",
+          "electron microscopy",
+          "solution nmr",
+          "solid-state nmr",
+          "neutron diffraction",
+          "electron crystallography",
+          "fiber diffraction",
+          "powder diffraction",
+          "infrared spectroscopy",
+          "fluorescence transfer",
+          "epr",
+          "theoretical model",
+          "solution scattering",
+          "other",
+          "afdb",
+          "boltz-1"
+        ],
+        "title": "Method",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "anyOf": [
+            {
+              "activeWhen": {
+                "conditions": [
+                  {
+                    "check": "not-equals",
+                    "setting": "useBoltzServer",
+                    "value": true
+                  }
+                ]
+              },
+              "options": [
+                "md",
+                "x-ray diffraction",
+                "electron microscopy",
+                "solution nmr",
+                "solid-state nmr",
+                "neutron diffraction",
+                "electron crystallography",
+                "fiber diffraction",
+                "powder diffraction",
+                "infrared spectroscopy",
+                "fluorescence transfer",
+                "epr",
+                "theoretical model",
+                "solution scattering",
+                "other",
+                "afdb",
+                "boltz-1"
+              ]
+            },
+            {
+              "activeWhen": {
+                "conditions": [
+                  {
+                    "check": "not-equals",
+                    "setting": "useBoltzServer",
+                    "value": true
+                  }
+                ]
+              },
+              "options": [
+                "md",
+                "x-ray diffraction",
+                "electron microscopy",
+                "solution nmr",
+                "solid-state nmr",
+                "neutron diffraction",
+                "electron crystallography",
+                "fiber diffraction",
+                "powder diffraction",
+                "infrared spectroscopy",
+                "fluorescence transfer",
+                "epr",
+                "theoretical model",
+                "solution scattering",
+                "other",
+                "afdb",
+                "boltz-1"
+              ]
+            }
+          ]
+        },
+        "x-tamarind-type": "dropdown"
+      },
+      "modifications": {
+        "default": [],
+        "description": "Post-translational modifications to apply to the protein. A modification can use a PDB CCD code, or a custom residue defined by SMILES.",
+        "items": {
+          "additionalProperties": false,
+          "examples": [
+            [
+              {
+                "chain": "A",
+                "ptmPosition": "15",
+                "ptmResidue": "PTM"
+              }
+            ]
+          ],
+          "properties": {
+            "chain": {},
+            "customSmiles": {},
+            "ptmPosition": {},
+            "ptmResidue": {}
+          },
+          "type": "object"
+        },
+        "title": "Modifications",
+        "type": "array"
+      },
+      "molecules": {
+        "description": "Applies to task(s): molecules. Required when used. Only used when inputFormat is molecules.",
+        "examples": [
+          [
+            {
+              "chain": "A",
+              "sequence": "TRPNHTIYINNLNEKIKKDELKKSLHAIFSRFGQIL",
+              "type": "protein"
+            }
+          ]
+        ],
+        "items": {
+          "properties": {
+            "chain": {},
+            "sequence": {},
+            "type": {
+              "description": "Suggested values: protein, ligand, dna, rna."
+            }
+          },
+          "type": "object"
+        },
+        "minItems": 1,
+        "title": "Molecules",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "task": {
+              "oneOf": [
+                "molecules"
+              ],
+              "setting": "inputFormat"
+            }
+          },
+          "required": true
+        }
+      },
+      "msaDatabase": {
+        "default": "uniref",
+        "description": "Retired. MSAs are always built against UniRef30 plus the ColabFold environmental database. Not part of the documented API surface; accepted by /submit-job but not offered here. One of: uniref, swissprot, uniref+swissprot. Only used when useMSA is true.",
+        "enum": [
+          "uniref",
+          "swissprot",
+          "uniref+swissprot"
+        ],
+        "examples": [
+          "uniref"
+        ],
+        "title": "MSA Database",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "useMSA",
+                "value": true
+              }
+            ]
+          },
+          "options": [
+            "uniref",
+            "swissprot",
+            "uniref+swissprot"
+          ]
+        },
+        "x-tamarind-type": "dropdown"
+      },
+      "numBatches": {
+        "default": 1,
+        "description": "Will submit multiple parallel batches with numSamples designs each If sent as a string it is parsed as a number and must still satisfy these bounds. Whole number, at most 1,000.",
+        "maximum": 1000,
+        "pattern": "^\\s*[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)([eE][+-]?[0-9]+)?\\s*$",
+        "title": "Number of batches",
+        "type": [
+          "number",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "integer": true,
+          "maximum": 1000
+        }
+      },
+      "numRecycles": {
+        "default": 3,
+        "description": "Number of recycles to perform during inference If sent as a string it is parsed as a number and must still satisfy these bounds. Whole number.",
+        "maximum": 999999999999999,
+        "minimum": -999999999999999,
+        "pattern": "^[\\t\\n\\v\\f\\r ]*[+-]?0*[0-9]{1,15}([.]0*)?[\\t\\n\\v\\f\\r ]*$",
+        "title": "Number of recycles",
+        "type": [
+          "integer",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "integer": true
+        }
+      },
+      "numSamples": {
+        "default": 5,
+        "description": "Diffusion samples per seed. Total predictions = seeds x samples. If sent as a string it is parsed as a number and must still satisfy these bounds. Whole number, at most 200.",
+        "maximum": 200,
+        "minimum": -999999999999999,
+        "pattern": "^[\\t\\n\\v\\f\\r ]*[+-]?0*[0-9]{1,15}([.]0*)?[\\t\\n\\v\\f\\r ]*$",
+        "title": "Number of samples",
+        "type": [
+          "integer",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "integer": true,
+          "maximum": 200
+        }
+      },
+      "numSeeds": {
+        "default": 1,
+        "description": "Independent seeds. Each seed runs the model again and draws its own samples. Total predictions = seeds x samples, all ranked together by confidence. If sent as a string it is parsed as a number and must still satisfy these bounds. Whole number from 1 to 25.",
+        "maximum": 25,
+        "minimum": 1,
+        "pattern": "^[\\t\\n\\v\\f\\r ]*[+-]?0*[0-9]{1,15}([.]0*)?[\\t\\n\\v\\f\\r ]*$",
+        "title": "Number of seeds",
+        "type": [
+          "integer",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "integer": true,
+          "maximum": 25,
+          "minimum": 1
+        }
+      },
+      "outputType": {
+        "description": "Output type One of: pdb, mmcif.",
+        "enum": [
+          "pdb",
+          "mmcif"
+        ],
+        "title": "Output Type",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "options": [
+            "pdb",
+            "mmcif"
+          ]
+        },
+        "x-tamarind-type": "dropdown"
+      },
+      "pocketRestraints": {
+        "default": [],
+        "items": {
+          "additionalProperties": false,
+          "examples": [
+            [
+              {
+                "binderChain": "A",
+                "pocketChain": "B",
+                "pocketContacts": "5 6 7"
+              }
+            ]
+          ],
+          "properties": {
+            "binderChain": {},
+            "force": {},
+            "max_distance_angstrom": {},
+            "pocketChain": {},
+            "pocketContacts": {}
+          },
+          "type": "object"
+        },
+        "title": "Pocket Restraints",
+        "type": "array"
+      },
+      "predictAffinity": {
+        "default": false,
+        "description": "Calculate binding affinity for each design (only available for small molecule binders) Only used when version is 2.2.1.",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Predict binding affinity",
+        "type": [
+          "boolean",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              }
+            ]
+          }
+        }
+      },
+      "predictProteinAffinity": {
+        "default": false,
+        "description": "Calculate protein-protein binding affinity (Boltz-2 Server only). Uses the last protein chain as the binder. Only used when useBoltzServer is true.",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Predict protein-protein binding affinity",
+        "type": [
+          "boolean",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "useBoltzServer",
+                "value": true
+              }
+            ]
+          }
+        }
+      },
+      "proteins": {
+        "description": "List of protein sequences you want included in your complex Applies to task(s): list. Only used when inputFormat is list.",
+        "items": {
+          "examples": [
+            [
+              "TRPNHTIYINNLNEKIKKDELKKSLHAIFSRFGQILDILVSRSLK",
+              "MRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSDIIAKM"
+            ]
+          ],
+          "type": "string",
+          "x-tamarind-type": "string"
+        },
+        "title": "Protein Sequences",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "task": {
+              "oneOf": [
+                "list"
+              ],
+              "setting": "inputFormat"
+            }
+          }
+        }
+      },
+      "rna": {
+        "description": "RNA to include in your complex (use : to separate multiple RNA sequences) Only used when addRNA is true.",
+        "examples": [
+          "GGGAGAGAAGUCAACCAGAGAAACACACCAACCCAUUGCACUCCGGG"
+        ],
+        "title": "RNA",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "addRNA",
+                "value": true
+              }
+            ]
+          }
+        },
+        "x-tamarind-type": "string"
+      },
+      "rnas": {
+        "description": "List of RNA sequences you want included in your complex Applies to task(s): list.",
+        "items": {
+          "examples": [
+            [
+              "GAGAGAGAAGTCAACCAGAGAAACACACCAACCCATTGCACTCCGGG",
+              "TTGGTGGTATATTACCTGGTACGGGGGAAACTTCGTGGTGGCCGGCCACCTGACA"
+            ]
+          ],
+          "type": "string",
+          "x-tamarind-type": "string"
+        },
+        "title": "RNA Sequences",
+        "type": "array"
+      },
+      "runIpsae": {
+        "default": true,
+        "description": "Generate IPSAE metrics for protein-protein complex interfaces",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Generate IPSAE metrics",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "seed": {
+        "description": "Seed for inference If sent as a string it is parsed as a number and must still satisfy these bounds. Whole number.",
+        "maximum": 999999999999999,
+        "minimum": -999999999999999,
+        "pattern": "^[\\t\\n\\v\\f\\r ]*[+-]?0*[0-9]{1,15}([.]0*)?[\\t\\n\\v\\f\\r ]*$",
+        "title": "Seed",
+        "type": [
+          "integer",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "integer": true
+        }
+      },
+      "sequence": {
+        "description": "Protein sequence (use : to specify chainbreaks for multimers) Allowed characters: ACDEFGHIKLMNPQRSTVWYX: Applies to task(s): sequence. At most 2900 residues, counted after whitespace is removed. Required when used. Letters ACDEFGHIKLMNPQRSTVWYX (either case). ':' separates chains. Length at most 2,900 residues. Boltz currently can't predict complexes above ~2,900 residues. Trim chains to the domains involved in the interaction. Only used when inputFormat is sequence.",
+        "examples": [
+          "TRPNHTIYINNLNEKIKKDELKKSLHAIFSRFGQILDILVSRSLK:MRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSDIIAKM"
+        ],
+        "title": "Protein Sequence",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "task": {
+              "oneOf": [
+                "sequence"
+              ],
+              "setting": "inputFormat"
+            }
+          },
+          "alphabet": "ACDEFGHIKLMNPQRSTVWYX:",
+          "caseInsensitive": true,
+          "maxLength": 2900,
+          "required": true
+        },
+        "x-tamarind-type": "sequence"
+      },
+      "stepScale": {
+        "description": "Lower step scale means more diversity (recommended between 1 and 2). Left unset, the model uses its version default (Boltz-2 1.5, Boltz-1 1.638).",
+        "pattern": "^\\s*[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)([eE][+-]?[0-9]+)?\\s*$",
+        "title": "Step scale",
+        "type": [
+          "number",
+          "string"
+        ]
+      },
+      "targetChains": {
+        "default": "",
+        "description": "Comma-separated target chain letters, e.g. C. Chains are lettered A, B, C... in input order (a chain with N copies takes N letters). Every other chain is a binder. Leave blank to use the last chain. Only used when runIpsae is true and ipsaeInterface is true.",
+        "examples": [
+          "C"
+        ],
+        "title": "Target Chains",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "runIpsae",
+                "value": true
+              },
+              {
+                "check": "equals",
+                "setting": "ipsaeInterface",
+                "value": true
+              }
+            ]
+          }
+        },
+        "x-tamarind-type": "string"
+      },
+      "templateDistanceThreshold": {
+        "description": "Distance threshold for template files",
+        "pattern": "^\\s*[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)([eE][+-]?[0-9]+)?\\s*$",
+        "title": "Template Distance Threshold",
+        "type": [
+          "number",
+          "string"
+        ]
+      },
+      "templateFiles": {
+        "description": "Use custom structural templates in your prediction. Accepts .cif or .pdb. Accepts a file with extension: cif, pdb. File type: .cif, .pdb (one or more files). Only used when version is 2.2.1.",
+        "items": {
+          "type": "string",
+          "x-tamarind-type": "cif"
+        },
+        "title": "Custom Template Files",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              }
+            ]
+          },
+          "extension": [
+            "cif",
+            "pdb"
+          ]
+        }
+      },
+      "templateMapping": {
+        "description": "Specify which chains in the template files should be used for which chains in the target. Note: In batch jobs, all protein sequences will use the same template files. If you need different templates for different sequences, please submit separate batch jobs. Only used when version is 2.2.1.",
+        "items": {
+          "examples": [
+            [
+              {
+                "mappings": [
+                  {
+                    "boltzChainID": "A",
+                    "templateChainID": "B"
+                  }
+                ],
+                "templateName": "input.cif"
+              }
+            ]
+          ],
+          "x-tamarind-type": "templateMapping"
+        },
+        "title": "Template Chain Mappings",
+        "type": "array",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              }
+            ]
+          }
+        }
+      },
+      "useBoltzServer": {
+        "default": false,
+        "description": "Run on the Boltz-2 hosted server instead of the Tamarind-hosted model. Enables protein-protein binding affinity. Only used when version is 2.2.1 and usePotentials is not true.",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Use Boltz-2 Server",
+        "type": [
+          "boolean",
+          "string"
+        ],
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "conditions": [
+              {
+                "check": "equals",
+                "setting": "version",
+                "value": "2.2.1"
+              },
+              {
+                "check": "not-equals",
+                "setting": "usePotentials",
+                "value": true
+              }
+            ]
+          }
+        }
+      },
+      "useMSA": {
+        "default": true,
+        "description": "When MSAs are disabled, Boltz will not use MSA data for prediction.",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Use Multiple Sequence Alignment",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "usePotentials": {
+        "default": false,
+        "description": "Whether to run the original Boltz-2 model using inference time potentials (significantly improve the physical quality of the poses)",
+        "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+        "title": "Use Potentials",
+        "type": [
+          "boolean",
+          "string"
+        ]
+      },
+      "version": {
+        "default": "2.2.1",
+        "description": "Version of boltz code to use (https://github.com/jwohlwend/boltz/releases) One of: 2.2.1, 1.0.0, 0.4.0.",
+        "enum": [
+          "2.2.1",
+          "1.0.0",
+          "0.4.0"
+        ],
+        "title": "Version",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "options": [
+            "2.2.1",
+            "1.0.0",
+            "0.4.0"
+          ]
+        },
+        "x-tamarind-type": "dropdown"
+      },
+      "yamlFile": {
+        "description": "Boltz YAML input file (see https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md) Accepts a file with extension: yaml, yml. Applies to task(s): yaml. Required when used. File type: .yaml, .yml. Only used when inputFormat is yaml.",
+        "title": "YAML Configuration File",
+        "type": "string",
+        "x-tamarind-constraints": {
+          "activeWhen": {
+            "task": {
+              "oneOf": [
+                "yaml"
+              ],
+              "setting": "inputFormat"
+            }
+          },
+          "extension": [
+            "yaml",
+            "yml"
+          ],
+          "required": true
+        },
+        "x-tamarind-type": "file"
+      }
+    },
+    "title": "boltz settings",
+    "type": "object"
+  }
+}

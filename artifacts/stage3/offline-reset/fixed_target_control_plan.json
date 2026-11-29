@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-11-29T07:29:10Z",
+  "next_action": "Review this offline contract. Any provider validation or submission requires a current schema, a normalized request, and separate explicit approval with a total cap.",
+  "positive_control": {
+    "candidate_id": "a5_tag_trim_v1",
+    "length": 242,
+    "parent": "Deposited A5 scFv in 5LJY",
+    "removed_tag_residue_count": 39,
+    "sequence": "SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+    "sequence_sha256": "f2e157226c1adf18b7215f119f6814f53fd7e39351be3c27afe071e466adad7b"
+  },
+  "protocol": {
+    "experimental_target_template_required": true,
+    "global_target_rmsd_is_not_interface_evidence": true,
+    "initial_sample_count": 1,
+    "known_a5_pose_template_supplied": false,
+    "purification_tag_contacts_count_toward_epitope": false,
+    "sample_caveat": "One sample is a canary only and cannot calibrate a promotion threshold.",
+    "separate_checks": [
+      "target-aligned local contact recovery",
+      "binder placement",
+      "binder-alone fold",
+      "severe interchain clashes"
+    ],
+    "whole_target_folding_from_sequence_required": false
+  },
+  "provider_jobs_created": 0,
+  "provider_request_normalized": false,
+  "provider_submission_authorized": false,
+  "schema_version": 1,
+  "status": "offline_fixed_target_control_draft_not_provider_validated",
+  "target": {
+    "atom_records_unchanged": true,
+    "chain": "A",
+    "disulfide_records_restored": 10,
+    "full_reference_sequence_length": 457,
+    "full_reference_sequence_sha256": "827536b585ac97134e1b894704f3677839e92a9cec542fd3ac2f8d62c0239456",
+    "missing_coordinates_rebuilt": false,
+    "observed_residue_count": 374,
+    "path": "artifacts/stage3/offline-reset/target_5LJY_gc_disulfide_aware.pdb",
+    "sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+    "source_target": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_5LJY_gc.pdb",
+      "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6"
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "approval_ready": true,
+  "approved": false,
+  "cases": [
+    {
+      "approval_status": "pending_explicit_user_approval",
+      "approved": false,
+      "cap": {
+        "scope": "One bounded BindCraft 3D8 fallback; ten designs, default filters, at most four runtime hours",
+        "units": "provider_jobs",
+        "value": 1
+      },
+      "case_id": "bindcraft_3d8_fallback",
+      "correction": {
+        "changes": {
+          "binderLength": {
+            "from": 90,
+            "to": null
+          },
+          "binderLengthRange": {
+            "from": null,
+            "to": "90,90"
+          },
+          "bindomeOptimizations": {
+            "from": true,
+            "to": false
+          }
+        },
+        "normalized_default_reason": "Validation adds binderLength=100 even when bindomeOptimizations=false. It is removed from the normalized standard-BindCraft request so only binderLengthRange=90,90 controls length; submission revalidation will remove it again before digest comparison.",
+        "previous_normalized_request_digest": "982609a49741b48eaf721f13c205721d2ea3d316e0cce7f805f1ec70df6b2430",
+        "previous_submission_outcome": "rejected_http_403_license_before_job_creation",
+        "reason": "Bindome optimizations were rejected before job creation because they require a PyRosetta license. Standard BindCraft does not require that fork.",
+        "rejected_live_record": {
+          "path": "artifacts/stage3/bindcraft-live/cases/bindcraft_3d8_fallback/live_record.json",
+          "sha256": "cefb0d1ec70f5bba10f5ef9a034c4424cf14a6f690d4b5970e01144967c968c0"
+        },
+        "removed_field": "binderLength"
+      },
+      "created_utc": "2026-11-29T06:54:27Z",
+      "existing_job": null,
+      "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+      "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+      "job_name_absent_before_validation": true,
+      "live_submitted": false,
+      "modality": "bindcraft",
+      "normalized_request_digest": "3d4d0d1f0422c12cf1acf26ccdb88ae3e9c6bd47dc36fa1105da3727ad138b25",
+      "normalized_settings_redacted": {
+        "Binder_RMSD": 3.5,
+        "Binder_pLDDT": 0.8,
+        "Hotspot_RMSD": 6,
+        "Surface_Hydrophobicity": 0.35,
+        "betasheetAdvancedSettings": false,
+        "binderLengthRange": "90,90",
+        "bindomeOptimizations": false,
+        "chains": [
+          "A"
+        ],
+        "claude_inference_optimization": "off",
+        "filterType": "default",
+        "flexibleAdvancedSettings": false,
+        "hardtargetAdvancedSettings": false,
+        "hotspotResidues": {
+          "A": "234 235 237"
+        },
+        "i_pAE": 0.35,
+        "ipTM": 0.5,
+        "maxRunTime": 4,
+        "mode": "default",
+        "mpnnAdvancedSettings": false,
+        "n_InterfaceHbonds": 3,
+        "n_InterfaceResidues": 7,
+        "numDesigns": 10,
+        "omitAAs": "C",
+        "pLDDT": 0.8,
+        "pTM": 0.55,
+        "pdbFile": "<account>/target_5LJY_gc.pdb",
+        "rosetta": false,
+        "trajectoryOnly": false
+      },
+      "provider_compute_jobs_created": 0,
+      "request_path": "artifacts/stage3/bindcraft-fallback/request.json",
+      "request_sha256": "fda74ac7a780884a3ed52979b1a12fa92fe82b1e4915659d9e14372d709a0810",
+      "requested_provider_jobs": 1,
+      "schema_version": 1,
+      "settings": {
+        "binderLengthRange": "90,90",
+        "bindomeOptimizations": false,
+        "chains": [
+          "A"
+        ],
+        "filterType": "default",
+        "hotspotResidues": {
+          "A": "234 235 237"
+        },
+        "maxRunTime": 4,
+        "mode": "default",
+        "numDesigns": 10,
+        "omitAAs": "C",
+        "pdbFile": "target_5LJY_gc.pdb",
+        "rosetta": false,
+        "trajectoryOnly": false
+      },
+      "site_id": "3D8",
+      "submission_attempts": 0,
+      "type": "bindcraft",
+      "validation": {
+        "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+        "normalized": {
+          "Binder_RMSD": 3.5,
+          "Binder_pLDDT": 0.8,
+          "Hotspot_RMSD": 6,
+          "Surface_Hydrophobicity": 0.35,
+          "betasheetAdvancedSettings": false,
+          "binderLength": 100,
+          "binderLengthRange": "90,90",
+          "bindomeOptimizations": false,
+          "chains": [
+            "A"
+          ],
+          "claude_inference_optimization": "off",
+          "filterType": "default",
+          "flexibleAdvancedSettings": false,
+          "hardtargetAdvancedSettings": false,
+          "hotspotResidues": {
+            "A": "234 235 237"
+          },
+          "i_pAE": 0.35,
+          "ipTM": 0.5,
+          "maxRunTime": 4,
+          "mode": "default",
+          "mpnnAdvancedSettings": false,
+          "n_InterfaceHbonds": 3,
+          "n_InterfaceResidues": 7,
+          "numDesigns": 10,
+          "omitAAs": "C",
+          "pLDDT": 0.8,
+          "pTM": 0.55,
+          "pdbFile": "<account>/target_5LJY_gc.pdb",
+          "rosetta": false,
+          "trajectoryOnly": false
+        },
+        "valid": true
+      }
+    }
+  ],
+  "caveats": [
+    "The Bindome request was rejected before creating a job; this standard-BindCraft correction has a new normalized digest and no approval yet.",
+    "Default filters may return no passing design, and the four-hour cap does not guarantee outputs or settled cost.",
+    "No candidate is currently submission-ready and no additional independent prediction is authorized.",
+    "The conditional binderLength default is removed from the normalized request; binderLengthRange=90,90 remains the sole length setting."
+  ],
+  "created_utc": "2026-11-29T06:54:44Z",
+  "live_submitted": false,
+  "package_id": "STAGE3-BINDCRAFT-CORRECTION-001",
+  "package_normalized_digest": "1368f10919474306ed89322265ce6c6d7e363240de52177326767844200bf57d",
+  "provider_compute_jobs_created": 0,
+  "schema_version": 1,
+  "settled_billing": "unknown",
+  "starting_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 10,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 5,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 10
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.99,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 0.7,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 0.99
+        }
+      ]
+    }
+  },
+  "status": "validated_pending_explicit_user_approval",
+  "submission_attempts": 0,
+  "supersedes": {
+    "package_id": "STAGE3-BINDCRAFT-FALLBACK-001",
+    "package_normalized_digest": "e54b1a7a5d162ce59c0f53c9fb2b38e2c629ac2f55156a9e46cfa3a4934548c0",
+    "path": "artifacts/stage3/bindcraft-fallback/fallback_package.json",
+    "scope": "Only the rejected Bindome request; no BoltzGen or Chai job is repeated.",
+    "sha256": "02d67383d93631e01da3e4d48a45449d3d5f0dcc3e64984a34c7268d13375414"
+  },
+  "total_cap": {
+    "max_runtime_hours": 4,
+    "raw_designs": 10,
+    "requested_provider_jobs": 1,
+    "scope": "One standard BindCraft 3D8 fallback; no Bindome, variants, retries, expansion, candidate prediction, or submission CSV",
+    "units": "provider_jobs",
+    "value": 1
+  }
+}

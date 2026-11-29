@@ -1,0 +1,97 @@
+{
+  "approval_status": "pending_explicit_user_approval",
+  "approved": false,
+  "cap": {
+    "scope": "One bounded BoltzGen pilot with five raw designs and two final designs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "case_id": "boltzgen_nanobody_3d8",
+  "correction": {
+    "previous_normalized_request_digest": "bf3d35472190b9f337d9bb05dd1d6bc41252373cf755fcf2778b818d485bdf21",
+    "previous_submission_outcome": "rejected_http_400_before_job_creation",
+    "reason": "The original normalized default was rejected by submit-job because this field is allowed only when scaffold=custom. Validation still returns it; it is removed here and the corrected request must be revalidated before submission.",
+    "rejected_live_record": {
+      "path": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_3d8/live_record.json",
+      "sha256": "eba1994e270c1437fbf99e764fb106d75ba384d14a18a102fac0233852f4c86c"
+    },
+    "removed_field": "frameworkInputType"
+  },
+  "created_utc": "2026-11-29T06:36:04Z",
+  "existing_job": null,
+  "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+  "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+  "job_name_absent_before_validation": true,
+  "live_submitted": false,
+  "modality": "nanobody",
+  "normalized_request_digest": "1116ee5fd17597a72939b754838fc8d285d75c49413e102935499a635cab448e",
+  "normalized_settings_redacted": {
+    "binderType": "de-novo-nanobody",
+    "bindingSite": {
+      "A": "234 235 237"
+    },
+    "budget": 2,
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "filterBindingSite": true,
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "<account>/target_5LJY_gc.pdb"
+  },
+  "provider_compute_jobs_created": 0,
+  "request_path": "artifacts/stage3/pilot-preflight/requests/boltzgen_nanobody_3d8.json",
+  "request_sha256": "bbc55b6a0afe59cb95755a4824ca151451b2ab374351f3fcf58c30fc20c94c05",
+  "requested_provider_jobs": 1,
+  "schema_version": 1,
+  "settings": {
+    "binderType": "de-novo-nanobody",
+    "bindingSite": {
+      "A": "234 235 237"
+    },
+    "budget": 2,
+    "filterBindingSite": true,
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "target_5LJY_gc.pdb"
+  },
+  "site_id": "3D8",
+  "submission_attempts": 0,
+  "type": "boltzgen",
+  "validation": {
+    "job_name": "stage3-gc-bg-nanobody-3d8-fa020360",
+    "normalized": {
+      "binderType": "de-novo-nanobody",
+      "bindingSite": {
+        "A": "234 235 237"
+      },
+      "budget": 2,
+      "claude_inference_optimization": "off",
+      "dist_cutoff": 10,
+      "filterBindingSite": true,
+      "frameworkInputType": "structure",
+      "numDesigns": 5,
+      "omitAAs": "C",
+      "pae_cutoff": 10,
+      "runIpsae": true,
+      "saveIntermediates": true,
+      "scaffold": "default",
+      "skipRefolding": false,
+      "targetChains": "A",
+      "targetFile": "<account>/target_5LJY_gc.pdb"
+    },
+    "valid": true
+  },
+  "validation_path": "artifacts/stage3/pilot-preflight/validations/boltzgen_nanobody_3d8.json",
+  "validation_sha256": "b7cfc6cd45e8ec77f2c0b544910632858447a0e8df5911f165efcb2a6db8d484"
+}

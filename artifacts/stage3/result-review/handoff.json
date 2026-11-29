@@ -1,0 +1,14 @@
+{
+  "candidate_submission_recommended": false,
+  "created_utc": "2026-11-29T06:51:11Z",
+  "export_authorized": false,
+  "independent_validation_ready_candidate_ids": [],
+  "new_provider_jobs_requested": false,
+  "next_step": "Review a separately approved fallback design strategy rather than repeating the same BoltzGen settings or spending on independent predictions for failed candidates.",
+  "schema_version": 1,
+  "status": "all_20_evaluated_no_submission_recommendation",
+  "summary": {
+    "path": "artifacts/stage3/result-review/summary.json",
+    "sha256": "4154a40b075c5e767fb8e1ee8deb7cd06f5de95adf771952355b4cc3951d89d7"
+  }
+}

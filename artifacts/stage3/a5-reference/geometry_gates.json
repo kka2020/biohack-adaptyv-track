@@ -1,0 +1,85 @@
+{
+  "a5_reference_rules": {
+    "contact_recovery_cutoffs_angstrom": [
+      4.0,
+      4.5,
+      5.0
+    ],
+    "direct_target_aligned_rmsd_not_replaced_by_domain_fit": true,
+    "footprint_partition_verified": {
+      "a5_variable_domains": {
+        "within_10_angstrom": 16,
+        "within_5_angstrom": 8
+      },
+      "full_construct": {
+        "within_10_angstrom": 19,
+        "within_5_angstrom": 14
+      },
+      "other_nonvariable": {
+        "within_10_angstrom": 9,
+        "within_5_angstrom": 1
+      },
+      "purification_or_cloning_tag": {
+        "within_10_angstrom": 19,
+        "within_5_angstrom": 10
+      }
+    },
+    "tag_contacts_do_not_count_toward_epitope": true
+  },
+  "integrity_hard_stops": [
+    "Fabricated, untraceable, mock, dry-run, or unresolved candidate evidence",
+    "Wrong target digest, chain, site, residue identity, or selected hotspots without observed coordinates",
+    "Missing candidate identity, work description, source paths, or input/output digests",
+    "Nonstandard-alphabet, empty, multichain, tagged, duplicate, or over-length export sequence",
+    "Provider-derived candidates without recorded job authorization, identity, and cap compliance",
+    "Any binder-target heavy-atom pair below 2.0 angstrom in a structure used for recommendation"
+  ],
+  "pilot_shortlist_gates": {
+    "binder_fold": {
+      "binder_only_refold_required": true,
+      "boltzgen_filter_rmsd_maximum_angstrom": 2.5
+    },
+    "design_filters": {
+      "missing_filter_output": "hold_for_evidence",
+      "pass_filters_required_when_available": true
+    },
+    "design_ptm_minimum": 0.75,
+    "developability": {
+      "charge_complexity_and_hydrophobicity_flags": "advisory_and_reported_not_universal_biophysical_cutoffs",
+      "missing_developability_metrics": "hold_for_evidence",
+      "protocol_liability_filters_required_when_available": true
+    },
+    "epitope_geometry": {
+      "direct_contact_distance_angstrom": 5.0,
+      "every_selected_hotspot_maximum_nearest_distance_angstrom": 8.0,
+      "interpretation": "Provisional design-geometry heuristic, not an affinity or binding threshold.",
+      "minimum_hotspots_with_direct_contact_angstrom": 2,
+      "purification_or_cloning_tag_contacts_count_toward_epitope": false
+    },
+    "filter_rmsd_maximum_angstrom": 2.5,
+    "target_drift": {
+      "interpretation": "Provisional guard against the large target distortion observed in the no-MSA A5 control.",
+      "mapping": "Exact author/reference residue map over observed ordered Gc residues",
+      "shared_observed_core_ca_rmsd_maximum_angstrom": 3.0
+    }
+  },
+  "schema_version": 1,
+  "submission_recommendation_gates": {
+    "all_pilot_shortlist_gates_required": true,
+    "caveat_ledger_required": true,
+    "confirmation": {
+      "a5_control_used_for_calibration_not_automatic_candidate_rejection": true,
+      "intended_epitope_and_no_severe_clash_must_reproduce": true,
+      "second_model_or_second_seed_required": true
+    },
+    "experimental_validation_required_for_computational_export": false,
+    "independent_interface": {
+      "intended_epitope_geometry_rechecked": true,
+      "interpretation": "Heuristic candidate-specific confidence gate, not a calibrated affinity threshold or proof of binding.",
+      "ipSAE_interface_minimum": 0.2,
+      "minimum_intended_hotspot_pairs_with_symmetric_pae_at_most_10_angstrom": 1,
+      "predictor": "MSA-enabled Chai or separately reviewed alternative",
+      "required": true
+    }
+  }
+}

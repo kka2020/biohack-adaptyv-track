@@ -1,0 +1,16 @@
+{
+  "active_jobs": [],
+  "control_passed": true,
+  "created_utc": "2026-11-29T07:52:02Z",
+  "full_pose_certified": false,
+  "generation_authorized": false,
+  "new_provider_jobs_requested": false,
+  "next_action": "Do not generate yet: review target/interface drift and template-conditioned conformational divergence. A design preflight requires a separate successor review.",
+  "review": {
+    "path": "artifacts/stage3/fixed-target-review/fixed_target_control_review.json",
+    "sha256": "f223121542c9e60e13e5b479bb4f1ceea224ac5000604469c30c86f868d3363a"
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "contact_rule_passed_full_pose_uncertified"
+}

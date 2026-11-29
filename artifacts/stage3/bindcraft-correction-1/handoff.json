@@ -1,0 +1,31 @@
+{
+  "approval_ready": true,
+  "created_utc": "2026-11-29T06:54:44Z",
+  "current_action": "Review the standard-BindCraft correction and one-job/four-hour cap. Do not submit until explicit user approval.",
+  "live_submitted": false,
+  "package": {
+    "package_normalized_digest": "1368f10919474306ed89322265ce6c6d7e363240de52177326767844200bf57d",
+    "path": "artifacts/stage3/bindcraft-correction-1/correction_package.json",
+    "sha256": "79fced9532588978d94d884b09ab1f4168fd1261554b724a2295d580bbd452a6"
+  },
+  "provider_compute_jobs_created": 0,
+  "resume": {
+    "entrypoints": [
+      "artifacts/stage3/bindcraft-correction-1/handoff.json",
+      "artifacts/stage3/bindcraft-correction-1/correction_package.json",
+      "artifacts/stage3/bindcraft-live/live_status.json"
+    ],
+    "provider_submission": "Not authorized by validation or this handoff."
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "validated_pending_explicit_user_approval",
+  "total_cap": {
+    "max_runtime_hours": 4,
+    "raw_designs": 10,
+    "requested_provider_jobs": 1,
+    "scope": "One standard BindCraft 3D8 fallback; no Bindome, variants, retries, expansion, candidate prediction, or submission CSV",
+    "units": "provider_jobs",
+    "value": 1
+  }
+}

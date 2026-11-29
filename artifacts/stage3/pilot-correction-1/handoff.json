@@ -1,0 +1,31 @@
+{
+  "approval_ready": true,
+  "created_utc": "2026-11-29T06:36:05Z",
+  "current_action": "Review the four corrected normalized requests and four-job cap. Do not submit until the user explicitly approves this correction.",
+  "live_submitted": false,
+  "package": {
+    "package_normalized_digest": "957cf5c63daa88c6f75fdf471941448fac9e705fafbf1c61d0486759a51ec288",
+    "path": "artifacts/stage3/pilot-correction-1/correction_package.json",
+    "sha256": "418a857dfd02f45b8c29a5e3850ba4637d9d2731416cfd4686a6bb08fd78f3f0"
+  },
+  "provider_compute_jobs_created": 0,
+  "resume": {
+    "entrypoints": [
+      "artifacts/stage3/pilot-correction-1/handoff.json",
+      "artifacts/stage3/pilot-correction-1/correction_package.json",
+      "artifacts/stage3/pilot-live/live_status.json"
+    ],
+    "provider_submission": "Not authorized by validation or this handoff."
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "validated_pending_explicit_user_approval",
+  "total_cap": {
+    "final_boltzgen_designs": 8,
+    "raw_designs": 20,
+    "requested_provider_jobs": 4,
+    "scope": "Four corrected BoltzGen submissions only; no A5 duplicate, retries, variants, expansion, candidate prediction, or submission CSV",
+    "units": "provider_jobs",
+    "value": 4
+  }
+}

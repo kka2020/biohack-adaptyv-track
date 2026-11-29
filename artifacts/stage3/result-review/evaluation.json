@@ -1,0 +1,1285 @@
+{
+  "results": [
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_4",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_2",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: binder_fold, confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, design_filters, target_drift.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "binder_fold",
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "bb715746d7667a89b75f95077a86373020f091bad4571e3d90d92fa1f00a98a0",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "filter_rmsd",
+          "target_drift"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 2,
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_3d8_design_spec_2",
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.8349,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 136.0,
+          "liability_violations_summary": "DeAmdH(pos84,sev10); DeAmdM(pos74,sev5); DeAmdL(pos30,sev1); Isomx3(pos54-90,sev10); Isomerx2(pos54-62,sev5); FragM(pos107,sev5); TrpOxx2(pos36-113,sev10); MetOxx3(pos34-83,sev5); Polyreactivex4(pos8-94,sev5); UnpairedCysx2(pos22-96,sev10)"
+        },
+        "filter_rmsd_angstrom": 15.51754,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.628485976178455,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 3.5060961126411745,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 6.9971046046596115,
+            "position": 237
+          }
+        ],
+        "liability_score": 136.0,
+        "provider_design_iptm": 0.12341,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 23.46925,
+        "provider_rank": 2,
+        "target_core_ca_rmsd_angstrom": 3.8028363953425806
+      },
+      "missing_metrics": [
+        "binder_fold",
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "filter_rmsd",
+        "target_drift"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_1",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_3",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_0",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: binder_fold, confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, epitope_geometry:237, direct_hotspot_contacts, design_filters, epitope_geometry:234, epitope_geometry:235.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "binder_fold",
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "081fa86559997f07992e118faeecacdb047e7d353a57a86ea57967244f5b2c4d",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:234",
+          "epitope_geometry:235",
+          "epitope_geometry:237",
+          "filter_rmsd"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_3d8_design_spec_0",
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.82106,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 132.0,
+          "liability_violations_summary": "DeAmdHx2(pos56-87,sev10); DeAmdMx2(pos77-80,sev5); DeAmdLx2(pos55-79,sev1); Isomx2(pos30-92,sev10); Isomerx2(pos30-92,sev5); TrpOxx2(pos37-119,sev10); MetOx(pos86,sev5); Polyreactivex5(pos8-97,sev5); UnpairedCysx2(pos22-99,sev10)"
+        },
+        "filter_rmsd_angstrom": 12.4011,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 24.70031465309071,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 20.774698108156926,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.643446349630082,
+            "position": 237
+          }
+        ],
+        "liability_score": 132.0,
+        "provider_design_iptm": 0.11735,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 24.93259,
+        "provider_rank": 5,
+        "target_core_ca_rmsd_angstrom": 2.056839741757522
+      },
+      "missing_metrics": [
+        "binder_fold",
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:234",
+        "epitope_geometry:235",
+        "epitope_geometry:237",
+        "filter_rmsd"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_2",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_3",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_1",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_4",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: binder_fold, confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, direct_hotspot_contacts, epitope_geometry:95, epitope_geometry:100, design_filters, epitope_geometry:94, epitope_geometry:85, epitope_geometry:86, epitope_geometry:97.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "binder_fold",
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "5b8bef4b44509cd7bcde15762d5b5d74c847a0e3ff8fc1aab3f0f077c1e30c23",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:100",
+          "epitope_geometry:85",
+          "epitope_geometry:86",
+          "epitope_geometry:94",
+          "epitope_geometry:95",
+          "epitope_geometry:97",
+          "filter_rmsd"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_nanobody_a5_design_spec_4",
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.82634,
+        "developability": {
+          "liability_high_severity_violations": 9.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 141.0,
+          "liability_violations_summary": "DeAmdHx2(pos51-83,sev10); DeAmdMx2(pos73-76,sev5); DeAmdL(pos75,sev1); Isomx2(pos53-88,sev10); Isomerx2(pos53-88,sev5); FragH(pos107,sev10); TrpOxx2(pos35-117,sev10); MetOx(pos82,sev5); Polyreactivex5(pos8-98,sev5); UnpairedCysx2(pos22-95,sev10)"
+        },
+        "filter_rmsd_angstrom": 8.90153,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 20.558531784267007,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 22.97774981065707,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 23.078252252479302,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 19.93141179461475,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 13.336146085329618,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.224853682897887,
+            "position": 100
+          }
+        ],
+        "liability_score": 141.0,
+        "provider_design_iptm": 0.17007,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 19.82441,
+        "provider_rank": 4,
+        "target_core_ca_rmsd_angstrom": 2.26456994157413
+      },
+      "missing_metrics": [
+        "binder_fold",
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:100",
+        "epitope_geometry:85",
+        "epitope_geometry:86",
+        "epitope_geometry:94",
+        "epitope_geometry:95",
+        "epitope_geometry:97",
+        "filter_rmsd"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_0",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_1",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, design_filters, epitope_geometry:237, direct_hotspot_contacts.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "1aad67a2eae4aca94671c2ff89e7bf6956afbf49d98d0080c9795aca0a12f6eb",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:237",
+          "filter_rmsd"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 1,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_1",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.7014,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_1.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.87649,
+        "developability": {
+          "liability_high_severity_violations": 8.0,
+          "liability_num_violations": 10.0,
+          "liability_score": 90.0,
+          "liability_violations_summary": "AspCleave(pos91,sev10); NTCycl(pos1,sev5); ProtTrypx6(pos17-100,sev10); TrpOx(pos34,sev10); HydroPatch(pos45,sev5)"
+        },
+        "filter_rmsd_angstrom": 15.57765,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 7.5220224683043835,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 4.936165691019238,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 12.227097561681177,
+            "position": 237
+          }
+        ],
+        "liability_score": 90.0,
+        "provider_design_iptm": 0.4459,
+        "provider_design_to_target_ipsae": 0.0751,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 11.67821,
+        "provider_rank": 1,
+        "target_core_ca_rmsd_angstrom": 1.9944543141932514
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:237",
+        "filter_rmsd"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_0",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, epitope_geometry:237, direct_hotspot_contacts, design_filters, epitope_geometry:234, epitope_geometry:235.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "7eab42d934be28ad2682048888ba8908b9721c92f8a8044fd89c24708290182d",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:234",
+          "epitope_geometry:235",
+          "epitope_geometry:237",
+          "filter_rmsd"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_0",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 1.02423,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.86239,
+        "developability": {
+          "liability_high_severity_violations": 14.0,
+          "liability_num_violations": 17.0,
+          "liability_score": 155.0,
+          "liability_violations_summary": "AspCleavex2(pos39-86,sev10); ProtTrypx9(pos6-74,sev10); MetOx(pos68,sev5); TrpOxx3(pos9-34,sev10); HydroPatchx2(pos20-80,sev5)"
+        },
+        "filter_rmsd_angstrom": 19.51424,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 19.847886997052274,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 15.834663131964536,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 16.973430405231184,
+            "position": 237
+          }
+        ],
+        "liability_score": 155.0,
+        "provider_design_iptm": 0.1524,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 21.23036,
+        "provider_rank": 2,
+        "target_core_ca_rmsd_angstrom": 2.2788741548553446
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:234",
+        "epitope_geometry:235",
+        "epitope_geometry:237",
+        "filter_rmsd"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_3",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, epitope_geometry:237, direct_hotspot_contacts, design_filters, epitope_geometry:234, epitope_geometry:235, target_drift.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "3135b01fe5256af75e6a88f26a30ab864d8bcebdd0577aa673cf4532aff972b8",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:234",
+          "epitope_geometry:235",
+          "epitope_geometry:237",
+          "filter_rmsd",
+          "target_drift"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_3",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 1.26378,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.8158,
+        "developability": {
+          "liability_high_severity_violations": 6.0,
+          "liability_num_violations": 8.0,
+          "liability_score": 70.0,
+          "liability_violations_summary": "AspCleavex3(pos21-71,sev10); NTCycl(pos1,sev5); ProtTrypx3(pos31-57,sev10); HydroPatch(pos54,sev5)"
+        },
+        "filter_rmsd_angstrom": 16.80747,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 43.466024813213096,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 42.07264030183285,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 44.144028008208934,
+            "position": 237
+          }
+        ],
+        "liability_score": 70.0,
+        "provider_design_iptm": 0.28905,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 17.16091,
+        "provider_rank": 3,
+        "target_core_ca_rmsd_angstrom": 3.798043776907691
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:234",
+        "epitope_geometry:235",
+        "epitope_geometry:237",
+        "filter_rmsd",
+        "target_drift"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_4",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, epitope_geometry:237, direct_hotspot_contacts, design_filters, epitope_geometry:234, target_drift.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "4e4e4da0935dbe762ec8dfbb546ea3bfd28b8f7a00695d6327dc90826554a511",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:234",
+          "epitope_geometry:237",
+          "filter_rmsd",
+          "target_drift"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 1,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_4",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 1.25342,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_4.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.81431,
+        "developability": {
+          "liability_high_severity_violations": 14.0,
+          "liability_num_violations": 18.0,
+          "liability_score": 160.0,
+          "liability_violations_summary": "AspBridgex2(pos73-83,sev10); AspCleave(pos100,sev10); ProtTrypx9(pos19-86,sev10); MetOxx2(pos34-82,sev5); TrpOxx2(pos36-105,sev10); HydroPatchx2(pos78-92,sev5)"
+        },
+        "filter_rmsd_angstrom": 20.9516,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 8.734151473517418,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 4.531396670387524,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 10.221663091415099,
+            "position": 237
+          }
+        ],
+        "liability_score": 160.0,
+        "provider_design_iptm": 0.10779,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 25.37483,
+        "provider_rank": 4,
+        "target_core_ca_rmsd_angstrom": 4.543210328041527
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:234",
+        "epitope_geometry:237",
+        "filter_rmsd",
+        "target_drift"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_2",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, design_filters, epitope_geometry:237, direct_hotspot_contacts.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "ab02400c3ad2828cb9aef30e823b4cc69852c800d2c0983cdbc2dfdee628dc09",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:237",
+          "filter_rmsd"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_3d8_design_spec_2",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.77564,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.8526,
+        "developability": {
+          "liability_high_severity_violations": 15.0,
+          "liability_num_violations": 19.0,
+          "liability_score": 170.0,
+          "liability_violations_summary": "AspBridgex2(pos74-84,sev10); AspCleavex2(pos62-99,sev10); ProtTrypx9(pos19-87,sev10); MetOxx2(pos34-83,sev5); TrpOxx2(pos36-104,sev10); HydroPatchx2(pos79-93,sev5)"
+        },
+        "filter_rmsd_angstrom": 14.33733,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 7.13166935693579,
+            "position": 234
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 6.5704026697075015,
+            "position": 235
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 9.647711274036968,
+            "position": 237
+          }
+        ],
+        "liability_score": 170.0,
+        "provider_design_iptm": 0.10774,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 25.35914,
+        "provider_rank": 5,
+        "target_core_ca_rmsd_angstrom": 2.181187928953373
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:237",
+        "filter_rmsd"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_1",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_3",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, binder_fold, direct_hotspot_contacts, epitope_geometry:95, epitope_geometry:100, design_filters, epitope_geometry:94, target_drift, epitope_geometry:85, epitope_geometry:86, epitope_geometry:97.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "8969aa2544fa13871a205abbdd2215b50c9436036e45649fb834e55060e250c8",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "binder_fold",
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:100",
+          "epitope_geometry:85",
+          "epitope_geometry:86",
+          "epitope_geometry:94",
+          "epitope_geometry:95",
+          "epitope_geometry:97",
+          "filter_rmsd",
+          "target_drift"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_3",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 3.60618,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.75931,
+        "developability": {
+          "liability_high_severity_violations": 10.0,
+          "liability_num_violations": 11.0,
+          "liability_score": 105.0,
+          "liability_violations_summary": "AspCleave(pos82,sev10); ProtTrypx7(pos24-110,sev10); TrpOxx2(pos35-88,sev10); HydroPatch(pos85,sev5)"
+        },
+        "filter_rmsd_angstrom": 23.17784,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 63.26267190590609,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 63.131437326820844,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 62.48090852141988,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 61.12206726613268,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 55.12143049027511,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 52.672185140640686,
+            "position": 100
+          }
+        ],
+        "liability_score": 105.0,
+        "provider_design_iptm": 0.1471,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 21.97719,
+        "provider_rank": 2,
+        "target_core_ca_rmsd_angstrom": 3.0011338864415853
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "binder_fold",
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:100",
+        "epitope_geometry:85",
+        "epitope_geometry:86",
+        "epitope_geometry:94",
+        "epitope_geometry:95",
+        "epitope_geometry:97",
+        "filter_rmsd",
+        "target_drift"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_0",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, direct_hotspot_contacts, epitope_geometry:95, epitope_geometry:100, design_filters, epitope_geometry:94, epitope_geometry:85, epitope_geometry:86, epitope_geometry:97.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "c62dafb6a54053a842bbcfa9ecac264334d49c55b6ed2fe6827feccda46b1043",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:100",
+          "epitope_geometry:85",
+          "epitope_geometry:86",
+          "epitope_geometry:94",
+          "epitope_geometry:95",
+          "epitope_geometry:97",
+          "filter_rmsd"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_0",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.95861,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.81945,
+        "developability": {
+          "liability_high_severity_violations": 15.0,
+          "liability_num_violations": 21.0,
+          "liability_score": 180.0,
+          "liability_violations_summary": "AspBridge(pos67,sev10); AspCleavex2(pos45-85,sev10); ProtTrypx9(pos4-70,sev10); MetOxx3(pos1-66,sev5); TrpOxx3(pos7-89,sev10); HydroPatchx3(pos62-87,sev5)"
+        },
+        "filter_rmsd_angstrom": 22.3603,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 38.57643817832467,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 38.26173924425227,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 35.65893010661741,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 34.37282869895787,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 33.06052825341516,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 25.740995418416983,
+            "position": 100
+          }
+        ],
+        "liability_score": 180.0,
+        "provider_design_iptm": 0.13079,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 23.74037,
+        "provider_rank": 3,
+        "target_core_ca_rmsd_angstrom": 2.32394587780279
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:100",
+        "epitope_geometry:85",
+        "epitope_geometry:86",
+        "epitope_geometry:94",
+        "epitope_geometry:95",
+        "epitope_geometry:97",
+        "filter_rmsd"
+      ]
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_4",
+      "eligible": false,
+      "export_authorized": false,
+      "hard_stops": [
+        "severe_clash"
+      ],
+      "rank_group": null,
+      "submission_recommended": false,
+      "tier": "rejected"
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_2",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "BoltzGen confidence and geometry are computational design evidence, not measured binding.",
+          "The selected epitope remains provisional and the assay conformation is unknown.",
+          "Independent-interface and confirmation metrics are intentionally absent rather than inferred from the design pipeline.",
+          "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+          "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+          "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+          "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+          "Computational counter-screens are not experimental negatives.",
+          "Predicted binding to purified Gc is not viral neutralisation.",
+          "Required metrics are missing and cannot pass their gates: confirmation, independent_interface.",
+          "One or more scientific checks are weak and do not support submission readiness: filter_rmsd, direct_hotspot_contacts, epitope_geometry:95, epitope_geometry:100, design_filters, epitope_geometry:94, epitope_geometry:85, epitope_geometry:86, epitope_geometry:97.",
+          "This classification does not itself authorize export or a new provider job."
+        ],
+        "missing_checks": [
+          "confirmation",
+          "independent_interface"
+        ],
+        "source_input_digest": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+        "source_output_digest": "7908507122736b638143743a4f90e2a959389382bad8d54358db8d745c52b0c5",
+        "unknowns": [
+          "No independent candidate-specific interface prediction or second-model/seed confirmation exists.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "design_filters",
+          "direct_hotspot_contacts",
+          "epitope_geometry:100",
+          "epitope_geometry:85",
+          "epitope_geometry:86",
+          "epitope_geometry:94",
+          "epitope_geometry:95",
+          "epitope_geometry:97",
+          "filter_rmsd"
+        ],
+        "what_was_done": "BoltzGen generated and refolded this real candidate. Offline code verified the CIF/score-table sequence match and recomputed target fit, hotspot distances, and severe clashes from the returned structure."
+      },
+      "eligible": true,
+      "export_authorized": false,
+      "hard_stops": [],
+      "intended_hotspot_direct_contacts": 0,
+      "metrics": {
+        "backbone_group": "boltzgen_protein_a5_design_spec_2",
+        "binder_fold": {
+          "filter_rmsd_angstrom": 0.88771,
+          "source_path": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.cif"
+        },
+        "binder_target_pairs_below_2_angstrom": 0,
+        "design_filters_pass": false,
+        "design_ptm": 0.81702,
+        "developability": {
+          "liability_high_severity_violations": 16.0,
+          "liability_num_violations": 20.0,
+          "liability_score": 180.0,
+          "liability_violations_summary": "AspBridgex2(pos19-71,sev10); AspCleave(pos49,sev10); ProtTrypx10(pos6-84,sev10); DPP4(pos1,sev5); MetOxx2(pos21-70,sev5); TrpOxx3(pos9-83,sev10); HydroPatch(pos80,sev5)"
+        },
+        "filter_rmsd_angstrom": 31.71242,
+        "hotspots": [
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 55.7509230150696,
+            "position": 85
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 57.918002075169426,
+            "position": 86
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 55.90577659710731,
+            "position": 94
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 53.41713842257748,
+            "position": 95
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 48.26918532142871,
+            "position": 97
+          },
+          {
+            "is_purification_or_cloning_tag": false,
+            "nearest_distance_angstrom": 44.8254345181887,
+            "position": 100
+          }
+        ],
+        "liability_score": 180.0,
+        "provider_design_iptm": 0.11852,
+        "provider_design_to_target_ipsae": 0.0,
+        "provider_ipSAE_AB": 0.0,
+        "provider_min_design_to_target_pae": 24.58673,
+        "provider_rank": 5,
+        "target_core_ca_rmsd_angstrom": 2.505851487713996
+      },
+      "missing_metrics": [
+        "confirmation",
+        "independent_interface"
+      ],
+      "rank_group": 1,
+      "submission_recommended": false,
+      "tier": "hold_for_evidence",
+      "weak_checks": [
+        "design_filters",
+        "direct_hotspot_contacts",
+        "epitope_geometry:100",
+        "epitope_geometry:85",
+        "epitope_geometry:86",
+        "epitope_geometry:94",
+        "epitope_geometry:95",
+        "epitope_geometry:97",
+        "filter_rmsd"
+      ]
+    }
+  ],
+  "schema_version": 1
+}

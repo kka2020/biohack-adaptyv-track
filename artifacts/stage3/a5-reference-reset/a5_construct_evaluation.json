@@ -1,0 +1,109 @@
+{
+  "candidate_id": "a5_tag_trim_v1",
+  "caveat_ledger": {
+    "evidence_type": "computed_provisional",
+    "failed_checks": [],
+    "interpretation_limitations": [
+      "Tag removal is a sequence edit, not a folding, expression, binding, or novelty result.",
+      "The 22 other nonvariable residues were retained because their structural roles require separate review.",
+      "A5 stabilisation and the purified assay conformation remain unknown.",
+      "A long hydrophobic-residue run may warrant structural review; sequence alone cannot show exposure or aggregation.",
+      "Sequence-only charge, complexity, and hydrophobic heuristics do not establish expression, exposure, aggregation, folding, or binding.",
+      "Sequence-only checks cannot distinguish intended residues from an in-alphabet purification tag; tag removal must be verified from provenance.",
+      "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+      "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+      "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+      "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+      "Computational counter-screens are not experimental negatives.",
+      "Predicted binding to purified Gc is not viral neutralisation.",
+      "Required metrics are missing and cannot pass their gates: binder_fold, filter_rmsd, developability, independent_interface, design_filters, confirmation, design_ptm.",
+      "This classification does not itself authorize export or a new provider job."
+    ],
+    "missing_checks": [
+      "binder_fold",
+      "confirmation",
+      "design_filters",
+      "design_ptm",
+      "developability",
+      "filter_rmsd",
+      "independent_interface"
+    ],
+    "source_input_digest": "9da4bccb86933f45fc13587eda2ee46417625c977de282a8014d70cc88a93c72",
+    "source_output_digest": "f2e157226c1adf18b7215f119f6814f53fd7e39351be3c27afe071e466adad7b",
+    "unknowns": [
+      "Tag-trimmed folding, expression, binding, specificity, and novelty remain unknown.",
+      "The purified assay conformation and glycan occupancy remain unknown.",
+      "Experimental binding, affinity, specificity, expression, and viral neutralisation remain unobserved."
+    ],
+    "weak_checks": [],
+    "what_was_done": "Removed exactly the recorded C-terminal 39 purification-tag residues from the deposited A5 scFv sequence and mapped the parental deposited variable-domain contact geometry; no new model or provider job was run."
+  },
+  "eligible": true,
+  "export_authorized": false,
+  "hard_stops": [],
+  "intended_hotspot_direct_contacts": 6,
+  "metrics": {
+    "backbone_group": "a5_reference",
+    "hotspots": [
+      {
+        "is_purification_or_cloning_tag": false,
+        "nearest_distance_angstrom": 2.548619,
+        "position": 85,
+        "source": "deposited_5LJY_A5_variable_domain_contact"
+      },
+      {
+        "is_purification_or_cloning_tag": false,
+        "nearest_distance_angstrom": 3.456531,
+        "position": 86,
+        "source": "deposited_5LJY_A5_variable_domain_contact"
+      },
+      {
+        "is_purification_or_cloning_tag": false,
+        "nearest_distance_angstrom": 3.509122,
+        "position": 94,
+        "source": "deposited_5LJY_A5_variable_domain_contact"
+      },
+      {
+        "is_purification_or_cloning_tag": false,
+        "nearest_distance_angstrom": 2.522934,
+        "position": 95,
+        "source": "deposited_5LJY_A5_variable_domain_contact"
+      },
+      {
+        "is_purification_or_cloning_tag": false,
+        "nearest_distance_angstrom": 3.21137,
+        "position": 97,
+        "source": "deposited_5LJY_A5_variable_domain_contact"
+      },
+      {
+        "is_purification_or_cloning_tag": false,
+        "nearest_distance_angstrom": 2.532864,
+        "position": 100,
+        "source": "deposited_5LJY_A5_variable_domain_contact"
+      }
+    ],
+    "sequence_cysteine_count": 4,
+    "sequence_distinct_residues": 20,
+    "sequence_hydrophobic_fraction": 0.330579,
+    "sequence_length": 242,
+    "sequence_max_homopolymer": 4,
+    "sequence_max_hydrophobic_run": 5,
+    "sequence_max_residue_fraction": 0.161157,
+    "sequence_net_charge": 3,
+    "target_core_ca_rmsd_angstrom": 0.0,
+    "target_drift_scope": "Self-comparison of the deposited Gc target to itself; not a prediction or assay-conformation check."
+  },
+  "missing_metrics": [
+    "binder_fold",
+    "confirmation",
+    "design_filters",
+    "design_ptm",
+    "developability",
+    "filter_rmsd",
+    "independent_interface"
+  ],
+  "rank_group": 1,
+  "submission_recommended": false,
+  "tier": "hold_for_evidence",
+  "weak_checks": []
+}

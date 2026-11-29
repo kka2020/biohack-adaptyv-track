@@ -1,0 +1,93 @@
+{
+  "approval_id": "STAGE3-BOLTZGEN-PILOT-001",
+  "cap": {
+    "scope": "One bounded BoltzGen pilot with five raw designs and two final designs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "case_id": "boltzgen_nanobody_a5",
+  "ending_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 10,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 5,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 10
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.99,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 0.7,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 0.99
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-11-29T06:33:47Z",
+  "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+  "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+  "live_record_path": "artifacts/stage3/pilot-live/cases/boltzgen_nanobody_a5/live_record.json",
+  "live_submitted": false,
+  "normalized_settings_redacted": {
+    "binderType": "de-novo-nanobody",
+    "bindingSite": {
+      "A": "85 86 94 95 97 100"
+    },
+    "budget": 2,
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "filterBindingSite": true,
+    "frameworkInputType": "structure",
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "<account>/target_5LJY_gc.pdb"
+  },
+  "request_digest": "529eccb2a714df29f9d4d8642b6b4d853efd9645530eacb222dd57ba69b77312",
+  "schema_version": 1,
+  "site_id": "A5_contacts_4.5_connected_exposed_6",
+  "submission": {
+    "automatic_retries": 0,
+    "http_status": 400,
+    "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+    "live_submitted": false,
+    "provider_error": "boltzgen field \"frameworkInputType\" can only be set when scaffold equals \"custom\". Remove it or change the controlling setting.",
+    "status": "rejected",
+    "submission_attempts": 1
+  },
+  "type": "boltzgen",
+  "variants_submitted": 0
+}

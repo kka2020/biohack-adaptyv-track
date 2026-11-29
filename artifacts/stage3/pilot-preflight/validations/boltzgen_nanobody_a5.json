@@ -1,0 +1,52 @@
+{
+  "case_id": "boltzgen_nanobody_a5",
+  "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+  "job_name_absent_before_validation": true,
+  "live_submitted": false,
+  "normalized_request_digest": "529eccb2a714df29f9d4d8642b6b4d853efd9645530eacb222dd57ba69b77312",
+  "normalized_settings_redacted": {
+    "binderType": "de-novo-nanobody",
+    "bindingSite": {
+      "A": "85 86 94 95 97 100"
+    },
+    "budget": 2,
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "filterBindingSite": true,
+    "frameworkInputType": "structure",
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "<account>/target_5LJY_gc.pdb"
+  },
+  "submission_attempts": 0,
+  "validation": {
+    "job_name": "stage3-gc-bg-nanobody-a5-fa020360",
+    "normalized": {
+      "binderType": "de-novo-nanobody",
+      "bindingSite": {
+        "A": "85 86 94 95 97 100"
+      },
+      "budget": 2,
+      "claude_inference_optimization": "off",
+      "dist_cutoff": 10,
+      "filterBindingSite": true,
+      "frameworkInputType": "structure",
+      "numDesigns": 5,
+      "omitAAs": "C",
+      "pae_cutoff": 10,
+      "runIpsae": true,
+      "saveIntermediates": true,
+      "scaffold": "default",
+      "skipRefolding": false,
+      "targetChains": "A",
+      "targetFile": "<account>/target_5LJY_gc.pdb"
+    },
+    "valid": true
+  }
+}

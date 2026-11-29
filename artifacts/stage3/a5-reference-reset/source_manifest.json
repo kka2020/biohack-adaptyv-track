@@ -1,0 +1,37 @@
+{
+  "contact_sources": {
+    "a5_construct_draft": {
+      "path": "artifacts/stage2/a5-msa-control/request_draft.json",
+      "sha256": "f428075285f28df5fe2c3c850662daa1b45dd13f7e7cfc8ec5d5fd96f0efd0a7"
+    },
+    "msa_review": {
+      "path": "artifacts/stage3/a5-msa-review/a5_msa_review.json",
+      "sha256": "a946a777b3ee2771ee860b7c5752718d33ddb87aa93811578ff2895b05ba617e"
+    },
+    "pose_review": {
+      "path": "artifacts/stage2/a5-pose-review/pose_review.json",
+      "sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28"
+    }
+  },
+  "created_utc": "2026-11-29T07:30:03Z",
+  "policy": {
+    "path": "config/stage3_pilot_policy.json",
+    "sha256": "3aea05609535dd0af694667ac51bb078a72582896c4c060815b0f796768c7361"
+  },
+  "residue_map": {
+    "path": "artifacts/stage1/audit-e293c149206e3e48/residue_map.tsv",
+    "sha256": "37290647de5585ec9f513f115be03380eb06875c29113a5c1b7ea764eaaf0d6b"
+  },
+  "schema_version": 1,
+  "source_snapshot": {
+    "path": "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif",
+    "sha256": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9"
+  },
+  "source_unchanged": true,
+  "target": {
+    "chain": "A",
+    "evidence_status": "computed_provisional",
+    "path": "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_5LJY_gc.pdb",
+    "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6"
+  }
+}

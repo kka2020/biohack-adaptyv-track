@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "policy_id": "stage3-boltzgen-pilot-2026-11-29T06-29-30Z",
+  "created_utc": "2026-11-29T06:29:30Z",
+  "status": "frozen",
+  "policy_mode": "hackathon_provisional",
+  "origin": {
+    "type": "successor_scientific_recommendation_policy",
+    "reason": "Stage 2 established evidence completeness but did not separate weak results from scientific submission recommendation. This policy predeclares design, geometry, independent-interface, diversity, and export gates before Stage 3 candidate results are reviewed.",
+    "pre_registered_before_stage3_candidate_results": true,
+    "review_type": "provisional_use_review_not_independent_scientific_certification",
+    "reviewer": "Devin (Kimi K3.1 Pro Max)",
+    "independent": false
+  },
+  "supersedes": {
+    "policy_id": "stage2-hackathon-evaluation-2026-11-29T05-44-44Z",
+    "path": "config/stage2_evaluation_policy_hackathon_v2.json",
+    "sha256": "0640440872a63a15b0e231a539054c4ced5250b45719d14b41500a912c751233",
+    "scope": "Preserves Stage 2 evidence tiers and integrity controls while adding explicit scientific-recommendation and export gates. Historical policies and candidates remain unchanged."
+  },
+  "scope": {
+    "purpose": "Classify real Stage 3 BoltzGen outputs into submission_recommended, hold_for_evidence, unvalidated_fallback, and rejected records without treating model confidence as measured binding.",
+    "candidate_claim": "Exploratory computational design only; not measured binding, affinity, specificity, expression, or viral neutralisation.",
+    "pilot_only": true,
+    "large_generation_authorized": false,
+    "expansion_authorized": false,
+    "additional_provider_jobs_authorized": false,
+    "provider_rule": "Every provider job requires separate explicit approval of its normalized request, input digest, and total cap. This policy does not authorize submission or expansion.",
+    "target_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+    "target_chain": "A",
+    "sites": {
+      "3D8": {
+        "hotspots": [234, 235, 237],
+        "evidence_status": "computed_provisional",
+        "site_certification": false
+      },
+      "A5_contacts_4.5_connected_exposed_6": {
+        "hotspots": [85, 86, 94, 95, 97, 100],
+        "evidence_status": "computed_provisional_from_observed_complex",
+        "site_certification": false
+      }
+    },
+    "provider_job_cap": 5,
+    "boltzgen_job_cap": 4,
+    "raw_design_cap": 20,
+    "final_boltzgen_budget_cap": 8,
+    "chai_a5_control_job_cap": 1
+  },
+  "record_contract": {
+    "required_candidate_fields": ["candidate_id", "evidence_status", "sequence", "target", "provenance", "provider", "work_completed"],
+    "required_provenance_fields": ["run_id", "source_path", "input_sha256", "output_sha256"],
+    "digest_format": "64 lowercase hexadecimal SHA-256 characters",
+    "sequence": {
+      "alphabet": "ACDEFGHIKLMNPQRSTVWY",
+      "maximum_length": 250,
+      "single_bare_chain_only": true,
+      "tags_allowed": false,
+      "duplicates_allowed": false
+    },
+    "supporting_evidence_statuses": ["real_observed", "computed_provisional"],
+    "non_supporting_evidence_statuses": ["dry_run", "mock", "unresolved"],
+    "missing_metrics": "Remain null, are never treated as zero or favourable, and prevent any gate that requires them from passing."
+  },
+  "integrity_hard_stops": [
+    "Fabricated, untraceable, mock, dry-run, or unresolved candidate evidence",
+    "Wrong target digest, chain, site, residue identity, or selected hotspots without observed coordinates",
+    "Missing candidate identity, work description, source paths, or input/output digests",
+    "Nonstandard-alphabet, empty, multichain, tagged, duplicate, or over-length export sequence",
+    "Provider-derived candidates without recorded job authorization, identity, and cap compliance",
+    "Any binder-target heavy-atom pair below 2.0 angstrom in a structure used for recommendation"
+  ],
+  "pilot_shortlist_gates": {
+    "design_filters": {
+      "pass_filters_required_when_available": true,
+      "missing_filter_output": "hold_for_evidence"
+    },
+    "design_ptm_minimum": 0.75,
+    "filter_rmsd_maximum_angstrom": 2.5,
+    "epitope_geometry": {
+      "every_selected_hotspot_maximum_nearest_distance_angstrom": 8.0,
+      "minimum_hotspots_with_direct_contact_angstrom": 2,
+      "direct_contact_distance_angstrom": 5.0,
+      "purification_or_cloning_tag_contacts_count_toward_epitope": false,
+      "interpretation": "Provisional design-geometry heuristic, not an affinity or binding threshold."
+    },
+    "target_drift": {
+      "shared_observed_core_ca_rmsd_maximum_angstrom": 3.0,
+      "mapping": "Exact author/reference residue map over observed ordered Gc residues",
+      "interpretation": "Provisional guard against the large target distortion observed in the no-MSA A5 control."
+    },
+    "binder_fold": {
+      "binder_only_refold_required": true,
+      "boltzgen_filter_rmsd_maximum_angstrom": 2.5
+    },
+    "developability": {
+      "protocol_liability_filters_required_when_available": true,
+      "charge_complexity_and_hydrophobicity_flags": "advisory_and_reported_not_universal_biophysical_cutoffs",
+      "missing_developability_metrics": "hold_for_evidence"
+    }
+  },
+  "submission_recommendation_gates": {
+    "all_pilot_shortlist_gates_required": true,
+    "independent_interface": {
+      "required": true,
+      "predictor": "MSA-enabled Chai or separately reviewed alternative",
+      "ipSAE_interface_minimum": 0.2,
+      "minimum_intended_hotspot_pairs_with_symmetric_pae_at_most_10_angstrom": 1,
+      "intended_epitope_geometry_rechecked": true,
+      "interpretation": "Heuristic candidate-specific confidence gate, not a calibrated affinity threshold or proof of binding."
+    },
+    "confirmation": {
+      "second_model_or_second_seed_required": true,
+      "intended_epitope_and_no_severe_clash_must_reproduce": true,
+      "a5_control_used_for_calibration_not_automatic_candidate_rejection": true
+    },
+    "caveat_ledger_required": true,
+    "experimental_validation_required_for_computational_export": false
+  },
+  "tiers": {
+    "submission_recommended": {
+      "rank_group": 0,
+      "rule": "Every integrity, shortlist, independent-interface, confirmation, provenance, sequence, and export gate passes."
+    },
+    "hold_for_evidence": {
+      "rank_group": 1,
+      "rule": "A real candidate is traceable but one or more scientific metrics are weak or required evidence is missing. It is not submission-ready."
+    },
+    "unvalidated_fallback": {
+      "rank_group": 2,
+      "rule": "A real eligible sequence lacks sufficient candidate-specific scientific support. Export requires a separate explicit fallback decision and must not be described as submission-ready."
+    },
+    "rejected": {
+      "rank_group": null,
+      "rule": "An integrity, identity, coordinate, provenance, eligibility, clash, or provider-spend hard stop applies."
+    }
+  },
+  "ranking": {
+    "ordering": [
+      "tier_rank_group_ascending",
+      "independent_hotspots_with_direct_contact_descending",
+      "independent_ipSAE_interface_descending",
+      "filter_rmsd_ascending_null_last",
+      "design_ptm_descending_null_last",
+      "liability_score_ascending_null_last",
+      "candidate_id_ascending"
+    ],
+    "null_ordering": "Null metrics never pass gates and sort last within otherwise equal nullable metric groups.",
+    "submission_cap": 5,
+    "quota": false,
+    "maximum_sequences_per_backbone_group": 2,
+    "diversity_goal": "At least two scaffold families and both epitope hypotheses when supported by evidence; never fill weak candidates merely to satisfy diversity or row count.",
+    "claim_rule": "Do not describe any tier as experimentally validated, measured affinity, or proof of binding, specificity, expression, or viral neutralisation."
+  },
+  "caveat_ledger": {
+    "required_for_every_non_rejected_candidate": true,
+    "required_fields": [
+      "what_was_done",
+      "evidence_type",
+      "source_input_digest",
+      "source_output_digest",
+      "unknowns",
+      "missing_checks",
+      "failed_checks",
+      "weak_checks",
+      "interpretation_limitations"
+    ],
+    "persistent_limitations": [
+      "Both epitope hypotheses remain provisional and their assay conformations are unknown.",
+      "The A5 site derives from an antibody-stabilised structure and does not establish the purified assay conformation.",
+      "The 3D8 evidence is peptide mapping and alanine scanning rather than an observed atomic antibody contact map.",
+      "Deposited glycan non-occlusion does not establish assay glycan occupancy or reach.",
+      "Computational counter-screens are not experimental negatives.",
+      "Predicted binding to purified Gc is not viral neutralisation."
+    ]
+  }
+}

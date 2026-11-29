@@ -1,0 +1,94 @@
+{
+  "archive_and_member_digests_verified": true,
+  "archive_path": "artifacts/stage3/pilot-live/cases/chai_a5_msa_control/results.zip",
+  "archive_sha256": "a867b1f338a31b5e40d2a39e1e23c0e7f2ad4938bdfbb4ef7b8e63625fd41060",
+  "case_id": "a5_control",
+  "chain_residue_counts": {
+    "A": 457,
+    "B": 281
+  },
+  "evidence_status": "computed_provisional",
+  "fasta_pdb_normalized_sequences_exact": true,
+  "independent_iptm_orientation_check": {
+    "absolute_errors": {
+      "A_B": 0.0,
+      "B_A": 0.0
+    },
+    "calculated": {
+      "A_B": 0.121348,
+      "B_A": 0.123296
+    },
+    "d0_chain_angstrom": 9.329298,
+    "matches_to_1e-6": true,
+    "reported": {
+      "A_B": 0.121348,
+      "B_A": 0.123296
+    }
+  },
+  "interchain_pae": {
+    "A_to_B": {
+      "mean_angstrom": 26.616585,
+      "minimum_angstrom": 20.265831,
+      "pairs_at_or_below_cutoff": 0,
+      "pairs_below_cutoff": 0
+    },
+    "B_to_A": {
+      "mean_angstrom": 27.072422,
+      "minimum_angstrom": 18.896376,
+      "pairs_at_or_below_cutoff": 0,
+      "pairs_below_cutoff": 0
+    }
+  },
+  "job_name": "stage3-gc-chai-a5-msa-control-fa020360",
+  "model_protocol": {
+    "inputFormat": "sequence",
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "seed": 1,
+    "useMSA": true
+  },
+  "normalized_request_digest": "46f82097bacc125219f4dfdcad4edee91bdee46adf80cc18bc8964d12306cb58",
+  "pae_cutoff_angstrom": 10.0,
+  "pae_matrix_and_plddt_chain_boundaries_exact": true,
+  "physical_contacts": {
+    "c_alpha": {
+      "distance_cutoff_angstrom": 10.0,
+      "maximum_symmetric_pae_angstrom": 29.112678,
+      "mean_plddt_chain_a": 0.745581,
+      "mean_plddt_chain_b": 0.536646,
+      "mean_symmetric_pae_angstrom": 27.10788,
+      "median_symmetric_pae_angstrom": 27.671786,
+      "minimum_symmetric_pae_angstrom": 22.670466,
+      "residue_pair_count": 481,
+      "symmetric_pairs_at_or_below_pae_cutoff": 0
+    },
+    "heavy_atom": {
+      "distance_cutoff_angstrom": 10.0,
+      "maximum_symmetric_pae_angstrom": 29.19547,
+      "mean_plddt_chain_a": 0.738073,
+      "mean_plddt_chain_b": 0.569048,
+      "mean_symmetric_pae_angstrom": 26.859886,
+      "median_symmetric_pae_angstrom": 27.097826,
+      "minimum_symmetric_pae_angstrom": 21.576435,
+      "residue_pair_count": 1338,
+      "symmetric_pairs_at_or_below_pae_cutoff": 0
+    },
+    "minimum_heavy_atom_pair": {
+      "chain_a_author_residue_id": "85",
+      "chain_a_sequential_position": 85,
+      "chain_b_author_residue_id": "273",
+      "chain_b_sequential_position": 273,
+      "distance_angstrom": 1.320409
+    }
+  },
+  "raw_ipsae_consistency": {
+    "all_reported_ipsae_variants_zero": true,
+    "all_reported_qualifying_residue_counts_zero": true,
+    "no_matrix_pairs_below_pae_cutoff": true,
+    "raw_cutoffs_match_request": true,
+    "zero_explained_by_pae_threshold": true
+  },
+  "schema_version": 1,
+  "status": "zero_ipsae_explained_by_high_interchain_pae"
+}

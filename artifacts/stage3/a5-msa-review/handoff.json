@@ -1,0 +1,22 @@
+{
+  "a5_control_complete": true,
+  "a5_control_passed": false,
+  "active_boltzgen_jobs": [
+    "stage3-gc-bg-protein-3d8-fa020360",
+    "stage3-gc-bg-protein-a5-fa020360",
+    "stage3-gc-bg-nanobody-3d8-fa020360",
+    "stage3-gc-bg-nanobody-a5-fa020360"
+  ],
+  "candidate_submission_recommended": false,
+  "created_utc": "2026-11-29T06:41:00Z",
+  "current_action": "Analyze BoltzGen outputs when terminal. Do not run another repeated Chai control and do not use Chai as the sole finalist validator.",
+  "new_provider_jobs_requested": false,
+  "next_step": "Verify BoltzGen archives and apply frozen shortlist gates, then seek separate approval for any alternative independent validation.",
+  "review": {
+    "path": "artifacts/stage3/a5-msa-review/a5_msa_review.json",
+    "sha256": "a946a777b3ee2771ee860b7c5752718d33ddb87aa93811578ff2895b05ba617e"
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "msa_improves_global_confidence_but_known_pose_not_recovered"
+}

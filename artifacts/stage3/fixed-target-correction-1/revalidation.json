@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-11-29T07:43:19Z",
+  "job_name_absent": true,
+  "normalized_request_digest": "b949e7d638b817acb1957837a2286d0e0b501936b43cf29021d1e03bb12ee021",
+  "normalized_settings_redacted": {
+    "addDNA": false,
+    "addLigands": false,
+    "addRNA": false,
+    "bonds": [],
+    "chooseBest": true,
+    "claude_inference_optimization": "off",
+    "contactRestraints": [],
+    "cyclicPeptide": false,
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "modifications": [],
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "pocketRestraints": [],
+    "predictAffinity": false,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "GVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHACTKYEYPWHTAKCHYERCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPH:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+    "targetChains": "A",
+    "templateFiles": [
+      "<account>/target_5LJY_gc_disulfide_aware.pdb"
+    ],
+    "templateMapping": [
+      {
+        "mappings": [
+          {
+            "boltzChainID": "A",
+            "templateChainID": "A"
+          }
+        ],
+        "template_name": "target_5LJY_gc_disulfide_aware.pdb"
+      }
+    ],
+    "useBoltzServer": false,
+    "useMSA": true,
+    "usePotentials": false,
+    "version": "2.2.1"
+  },
+  "package_normalized_digest": "2d6c18aba27a374aa767b39eead713848d0b8dd93382662d27504455ef9b27bb",
+  "provider_compute_jobs_created": 0,
+  "removed_field": "predictProteinAffinity",
+  "validation": {
+    "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+    "normalized": {
+      "addDNA": false,
+      "addLigands": false,
+      "addRNA": false,
+      "bonds": [],
+      "chooseBest": true,
+      "claude_inference_optimization": "off",
+      "contactRestraints": [],
+      "cyclicPeptide": false,
+      "inputFormat": "sequence",
+      "ipsaeInterface": true,
+      "modifications": [],
+      "msaDatabase": "uniref",
+      "numBatches": 1,
+      "numRecycles": 3,
+      "numSamples": 1,
+      "numSeeds": 1,
+      "pocketRestraints": [],
+      "predictAffinity": false,
+      "predictProteinAffinity": false,
+      "runIpsae": true,
+      "seed": 1,
+      "sequence": "GVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHACTKYEYPWHTAKCHYERCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPH:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+      "targetChains": "A",
+      "templateFiles": [
+        "<account>/target_5LJY_gc_disulfide_aware.pdb"
+      ],
+      "templateMapping": [
+        {
+          "mappings": [
+            {
+              "boltzChainID": "A",
+              "templateChainID": "A"
+            }
+          ],
+          "template_name": "target_5LJY_gc_disulfide_aware.pdb"
+        }
+      ],
+      "useBoltzServer": false,
+      "useMSA": true,
+      "usePotentials": false,
+      "version": "2.2.1"
+    },
+    "valid": true
+  }
+}

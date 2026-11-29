@@ -1,0 +1,89 @@
+{
+  "candidates": [],
+  "excluded": [
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_2",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_1",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_4",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_4",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_0",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_2",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_3",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_3d8__design_spec_0",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_0",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_3",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_2",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_1",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_3",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_3d8__design_spec_4",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_0",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_1",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_2",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_nanobody_a5__design_spec_3",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_1",
+      "reason": "not_submission_recommended"
+    },
+    {
+      "candidate_id": "boltzgen_protein_a5__design_spec_4",
+      "reason": "not_submission_recommended"
+    }
+  ],
+  "explicit_export_decision_required": true,
+  "export_authorized": false,
+  "maximum_sequences_per_backbone_group": 2,
+  "submission_cap": 5
+}

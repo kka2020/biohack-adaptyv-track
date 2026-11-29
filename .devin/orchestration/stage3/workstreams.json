@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "stage": 3,
+  "created_utc": "2026-11-29T06:40:20Z",
+  "purpose": "Prepare offline result inspection and frozen-policy evaluation while another agent owns all live Stage 3 execution. Prevent duplicate jobs, file collisions, scientific-claim changes, and accidental staging of the other agent's work.",
+  "live_state_at_creation": {
+    "status": "Five approved provider jobs are active: four corrected BoltzGen jobs and one MSA-enabled A5 Chai control.",
+    "authoritative_inventory": "artifacts/stage3/latest.json",
+    "candidate_submission_recommended": false,
+    "additional_candidate_prediction_retry_expansion_or_submission_csv_authorized": false
+  },
+  "workers": {
+    "live_execution_agent": {
+      "owner": "other_running_agent",
+      "owned_and_forbidden_to_this_workstream": [
+        "src/stage3/live_pilot.py",
+        "tests/test_stage3_live_pilot.py",
+        "artifacts/stage3/pilot-live/",
+        "artifacts/stage3/correction-live/",
+        "artifacts/stage3/latest.json",
+        "AGENTS.md",
+        "TEAMMATE_HANDOFF.md",
+        "ROADMAP_STAGE3.md",
+        "config/stage3_pilot_policy.json",
+        "src/stage3/pilot.py",
+        "tests/test_stage3_pilot.py",
+        "All new live output directories and live records"
+      ],
+      "responsibilities": [
+        "Own provider polling, resume, downloads, terminal artifacts, live evidence labels, and execution handoffs.",
+        "Resume only existing job names and never duplicate approved jobs.",
+        "Verify terminal artifacts before applying the frozen shortlist gates."
+      ]
+    },
+    "offline_result_evaluation_agent": {
+      "owner": "Devin",
+      "owned_paths": [
+        ".devin/orchestration/stage3/workstreams.json",
+        "docs/A5_GUIDED_EVALUATION_STRATEGY.md",
+        "docs/A5_REFERENCE_PACKAGE_SCHEMA.md",
+        "artifacts/stage3/a5-reference/",
+        "src/stage3/a5_reference.py",
+        "src/stage3/archive_inspector.py",
+        "src/stage3/result_evaluation.py",
+        "tests/test_stage3_a5_reference.py",
+        "tests/test_stage3_archive_inspector.py",
+        "tests/test_stage3_result_evaluation.py"
+      ],
+      "allowed_read_only_context": [
+        "config/stage3_pilot_policy.json",
+        "src/stage2/source_documents.py",
+        "Existing stable test conventions",
+        "artifacts/stage2/a5-pose-review/pose_review.json",
+        "artifacts/stage2/a5-msa-control/request_draft.json",
+        "artifacts/stage3/a5-msa-review/a5_msa_review.json",
+        "artifacts/stage3/result-review/summary.json",
+        "artifacts/stage1/audit-e293c149206e3e48/residue_map.tsv",
+        "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_config.json",
+        "data/snapshots/5LJY/"
+      ],
+      "responsibilities": [
+        "Implement safe archive and member-digest inspection without extracting provider archives.",
+        "Implement deterministic Stage 3 shortlist, recommendation, fallback, and rejection evaluation using the frozen policy without changing it.",
+        "Use only clearly labelled synthetic fixtures and temporary directories in tests.",
+        "Run offline tests and publish a handoff with observed results and limitations.",
+        "Document the A5-backward design strategy, evaluation scorecard, reference package schema, and current result limitations without changing scientific claims or live handoffs.",
+        "Build the actual A5 reference package from existing digest-verified A5 structures and analyses, with exact construct boundaries, tag-aware contacts, acceptance tests, and no new provider jobs."
+      ],
+      "forbidden": [
+        "Provider or network calls",
+        "Reading, polling, downloading, editing, or deleting live output directories or live records",
+        "Editing any pre-existing file, including pilot.py, live_pilot.py, policy JSON, AGENTS.md, ROADMAP_STAGE3.md, TEAMMATE_HANDOFF.md, or other tests",
+        "Changing candidate tiers, policy thresholds, approvals, or submission recommendations",
+        "Creating a real submission CSV or inspecting real candidate outputs",
+        "Staging or committing any files, including this workstream's files, without a later explicit integration instruction"
+      ]
+    }
+  },
+  "offline_result_evaluation_handoff": {
+    "status": "complete_fixture_only",
+    "completed_utc": "2026-11-29T06:42:38Z",
+    "modules": {
+      "archive_inspector": "src/stage3/archive_inspector.py",
+      "result_evaluator": "src/stage3/result_evaluation.py",
+      "archive_tests": "tests/test_stage3_archive_inspector.py",
+      "evaluation_tests": "tests/test_stage3_result_evaluation.py"
+    },
+    "verification": {
+      "archive_inspection_tests": "9/9 passed",
+      "result_evaluation_tests": "18/18 passed",
+      "stage3_tests": "37/37 passed",
+      "full_repository_tests": "191/191 passed",
+      "compileall": "passed",
+      "pip_check": "passed",
+      "live_outputs_read": false,
+      "provider_or_network_calls": false,
+      "real_submission_csv_created": false,
+      "files_staged_or_committed": false
+    },
+    "integration_interfaces": {
+      "archive": "inspect_archive(path, expected_archive_sha256=None, expected_members=None) streams members without extraction and returns verified inventory and digests.",
+      "evaluation": "evaluate_candidate and evaluate_candidates apply the frozen policy; rank_evaluations provides deterministic ordering; select_for_export applies caps while always returning export_authorized=false.",
+      "live_agent_must_supply": "Verified real archive paths, expected member metadata, normalized candidate records, target/site identities, metric maps, and provider approval provenance."
+    },
+    "limitations": [
+      "No real BoltzGen or Chai output was inspected. Actual member layouts must be verified by the live execution agent.",
+      "The evaluator consumes normalized candidate metrics; it does not parse PDB/CIF structures, score tensors, or compute geometry itself.",
+      "select_for_export is only a selection report and never authorizes export. No real submission CSV or fallback export was created.",
+      "The frozen policy was not changed and this is not independent scientific certification or approval for new provider jobs."
+    ]
+  },
+  "documentation_handoff": {
+    "status": "complete_documentation_only",
+    "completed_utc": "2026-11-29T06:55:13Z",
+    "documents": [
+      {
+        "path": "docs/A5_GUIDED_EVALUATION_STRATEGY.md",
+        "purpose": "Plain-language explanation of the failed attempts, the control-backward strategy, the evaluation scorecard, current BoltzGen results, and the pending BindCraft fallback."
+      },
+      {
+        "path": "docs/A5_REFERENCE_PACKAGE_SCHEMA.md",
+        "purpose": "Implementation-ready layout and field contracts for A5-derived constructs, contact maps, geometric heuristics, candidate records, and acceptance checks."
+      }
+    ],
+    "verification": "All cited evidence files exist and their recorded SHA-256 digests match. Documentation links, required content, and whitespace checks pass.",
+    "limitations": [
+      "No actual A5 reference package, tag-trimmed construct, or candidate sequence was generated.",
+      "No real BoltzGen or BindCraft result was re-evaluated or promoted by these documents.",
+      "No provider or network calls, live-output edits, real submission CSV, staging, or commits were performed."
+    ]
+  },
+  "a5_reference_handoff": {
+    "status": "complete_a5_reference_package",
+    "completed_utc": "2026-11-29T07:02:56Z",
+    "package_directory": "artifacts/stage3/a5-reference",
+    "integration_summary": {
+      "path": "artifacts/stage3/a5-reference/integration_summary.json",
+      "sha256": "a7d223914a72bf271bcdc00e87b98063001a79c0548935817c287faa152071cf"
+    },
+    "candidate": {
+      "candidate_id": "a5_tag_trim_v1",
+      "length": 242,
+      "expected_variable_residue_count": 220,
+      "removed_tag_residue_count": 39,
+      "sequence_sha256": "f2e157226c1adf18b7215f119f6814f53fd7e39351be3c27afe071e466adad7b",
+      "tier": "hold_for_evidence",
+      "submission_recommended": false,
+      "export_authorized": false,
+      "interpretation": "The exact tag-trimmed sequence is a computed-provisional A5-derived construct, not a validated binder or submission-ready sequence."
+    },
+    "verification": {
+      "a5_reference_tests": "3/3 passed",
+      "full_repository_tests": "198/198 passed",
+      "compileall": "passed",
+      "pip_check": "passed",
+      "exact_trim_and_sequence_digest": "passed",
+      "footprint_partition": "Reused and verified directly from the pose review: full construct 19 within 10 Å and 14 within 5 Å; variable domains 16 within 10 Å and 8 within 5 Å",
+      "output_digests": "All output SHA-256 values match the generated files",
+      "provider_or_network_calls": false,
+      "real_submission_csv_created": false,
+      "files_staged_or_committed": false
+    },
+    "limitations": [
+      "Tag removal is a sequence edit and does not establish folding, expression, binding, or novelty.",
+      "No independent fold or interface prediction was run for the tag-trimmed candidate.",
+      "The other 22 nonvariable residues were retained because their structural roles require separate review.",
+      "Current BoltzGen candidates remain subject to their existing no-promotion decision and Chai is not a sole finalist validator."
+    ]
+  },
+  "integration_outcome": {
+    "status": "fixed_target_control_complete_no_generation",
+    "updated_utc": "2026-11-29T07:52:58Z",
+    "historical_ownership_rules_preserved": true,
+    "active_jobs": [],
+    "bindcraft_status": "cancelled_by_user_parent_and_10_children_stopped",
+    "boltzgen_result": "20_evaluated_9_rejected_11_hold_none_submission_ready",
+    "fixed_target_control": {
+      "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+      "request_digest": "b949e7d638b817acb1957837a2286d0e0b501936b43cf29021d1e03bb12ee021",
+      "status": "contact_rule_passed_full_pose_uncertified",
+      "review": "artifacts/stage3/fixed-target-review/fixed_target_control_review.json",
+      "hotspots_recovered": "5/6 within 5 angstrom",
+      "deposited_pairs_recovered": 136,
+      "target_rmsd_angstrom": 19.88245036849531,
+      "a5_interface_rmsd_angstrom": 16.613239288330078,
+      "generation_authorized": false
+    },
+    "verification": {
+      "full_repository_tests": "222/222 passed",
+      "compileall": "passed",
+      "pip_check": "passed",
+      "stage1_audit": "passed"
+    },
+    "next_action": "Review conformational divergence and full-pose criteria before any new design preflight."
+  },
+  "integration_rule": "Only the four declared implementation/test files, two declared documentation files, the A5 reference generator, its tests, the A5 reference output directory, and this workstreams file may be created or edited by this workstream. No other existing file may be edited. If any path already exists, stop rather than merge or overwrite. The live execution agent may read the completed handoff after offline verification, but owns all real-result integration.",
+  "completion_protocol": "Return DONE with new paths, tests actually run, observed results, and limitations. Leave all files unstaged and uncommitted. No real submission CSV, provider call, or scientific-promotion change is permitted."
+}

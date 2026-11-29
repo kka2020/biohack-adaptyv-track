@@ -1,0 +1,777 @@
+{
+  "archive_path": "artifacts/stage3/correction-live/cases/boltzgen_protein_a5/results.zip",
+  "archive_sha256": "ffd1b432360b3f653dc3b70bf7975ff63b949bd5451bc3300445af4816fcad6e",
+  "case_id": "boltzgen_protein_a5",
+  "evidence_status": "computed_provisional",
+  "inventory": {
+    "json": [
+      "settings.json"
+    ],
+    "logs": [
+      "output.log"
+    ],
+    "numpy": [
+      "intermediate_designs/design_spec_0.npz",
+      "intermediate_designs/design_spec_1.npz",
+      "intermediate_designs/design_spec_2.npz",
+      "intermediate_designs/design_spec_3.npz",
+      "intermediate_designs/design_spec_4.npz"
+    ],
+    "sequences": [],
+    "structures_cif": [
+      "design_spec.cif",
+      "intermediate_designs/design_spec_0.cif",
+      "intermediate_designs/design_spec_1.cif",
+      "intermediate_designs/design_spec_2.cif",
+      "intermediate_designs/design_spec_3.cif",
+      "intermediate_designs/design_spec_4.cif",
+      "intermediate_designs_inverse_folded/design_spec_0.cif",
+      "intermediate_designs_inverse_folded/design_spec_1.cif",
+      "intermediate_designs_inverse_folded/design_spec_2.cif",
+      "intermediate_designs_inverse_folded/design_spec_3.cif",
+      "intermediate_designs_inverse_folded/design_spec_4.cif",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_0.cif",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_1.cif",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_2.cif",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_3.cif",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_4.cif",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.cif",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_1.cif",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.cif",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.cif",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_4.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank0_design_spec_1.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank1_design_spec_3.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank2_design_spec_0.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank3_design_spec_4.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank4_design_spec_2.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank0_design_spec_1.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank1_design_spec_3.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank2_design_spec_0.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank3_design_spec_4.cif",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank4_design_spec_2.cif",
+      "final_ranked_designs/final_2_designs/rank1_design_spec_1.cif",
+      "final_ranked_designs/final_2_designs/rank2_design_spec_3.cif",
+      "final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_1.cif",
+      "final_ranked_designs/final_2_designs/before_refolding/rank2_design_spec_3.cif"
+    ],
+    "structures_pdb": [
+      "design_spec.pdb",
+      "intermediate_designs/design_spec_1.pdb",
+      "intermediate_designs/design_spec_0.pdb",
+      "intermediate_designs/design_spec_2.pdb",
+      "intermediate_designs/design_spec_3.pdb",
+      "intermediate_designs/design_spec_4.pdb",
+      "intermediate_designs_inverse_folded/design_spec_0.pdb",
+      "intermediate_designs_inverse_folded/design_spec_1.pdb",
+      "intermediate_designs_inverse_folded/design_spec_2.pdb",
+      "intermediate_designs_inverse_folded/design_spec_3.pdb",
+      "intermediate_designs_inverse_folded/design_spec_4.pdb",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_0.pdb",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_2.pdb",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_1.pdb",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_3.pdb",
+      "intermediate_designs_inverse_folded/refold_cif/design_spec_4.pdb",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.pdb",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.pdb",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_1.pdb",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.pdb",
+      "intermediate_designs_inverse_folded/refold_design_cif/design_spec_4.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank3_design_spec_4.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank2_design_spec_0.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank0_design_spec_1.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank1_design_spec_3.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/rank4_design_spec_2.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank0_design_spec_1.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank3_design_spec_4.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank2_design_spec_0.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank1_design_spec_3.pdb",
+      "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank4_design_spec_2.pdb",
+      "final_ranked_designs/final_2_designs/rank2_design_spec_3.pdb",
+      "final_ranked_designs/final_2_designs/rank1_design_spec_1.pdb",
+      "final_ranked_designs/final_2_designs/before_refolding/rank2_design_spec_3.pdb",
+      "final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_1.pdb"
+    ],
+    "text": [],
+    "unclassified": [
+      "design_spec.yaml",
+      "steps.yaml",
+      "config/design.yaml",
+      "config/inverse_folding.yaml",
+      "config/folding.yaml",
+      "config/design_folding.yaml",
+      "config/analysis.yaml",
+      "config/filtering.yaml",
+      "intermediate_designs/lightning_logs/version_0/hparams.yaml",
+      "intermediate_designs_inverse_folded/aggregate_metrics_analyze.csv",
+      "intermediate_designs_inverse_folded/ca_coords_sequences.pkl.gz",
+      "intermediate_designs_inverse_folded/per_target_metrics_analyze.csv",
+      "intermediate_designs_inverse_folded/aggregate_metrics_analyze.parquet",
+      "intermediate_designs_inverse_folded/per_target_metrics_analyze.parquet",
+      "intermediate_designs_inverse_folded/lightning_logs/version_0/hparams.yaml",
+      "final_ranked_designs/final_designs_metrics_2.csv",
+      "final_ranked_designs/all_designs_metrics.csv",
+      "final_ranked_designs/results_overview.pdf",
+      "final_ranked_designs/final_designs_metrics_2_complete.csv",
+      "final_ranked_designs/all_designs_metrics_complete.csv",
+      "final_ranked_designs/final_designs_metrics_2.parquet",
+      "final_ranked_designs/all_designs_metrics.parquet",
+      "final_ranked_designs/final_designs_metrics_2_complete.parquet",
+      "final_ranked_designs/all_designs_metrics_complete.parquet"
+    ]
+  },
+  "job_name": "stage3-gc-bg-protein-a5-fa020360",
+  "limits": {
+    "max_compression_ratio": 200,
+    "max_member_bytes": 67108864,
+    "max_members": 1024,
+    "max_total_bytes": 268435456
+  },
+  "member_count": 101,
+  "members": [
+    {
+      "bytes": 205,
+      "compressed_bytes": 125,
+      "name": "design_spec.yaml",
+      "sha256": "99b100319e9d64dfbb66c544fe9bf909cadccf261db605be69c196255a423139"
+    },
+    {
+      "bytes": 250021,
+      "compressed_bytes": 63410,
+      "name": "design_spec.cif",
+      "sha256": "545800ba361291bf1cd8f8c2d677a1b45723eaae6eb32865364e87623cebe8d8"
+    },
+    {
+      "bytes": 347,
+      "compressed_bytes": 107,
+      "name": "steps.yaml",
+      "sha256": "e599549344bda60dc3efe02d6755e3e6a818556edbbc3373d5a27ed8bf410ef4"
+    },
+    {
+      "bytes": 24241,
+      "compressed_bytes": 3457,
+      "name": "output.log",
+      "sha256": "e623427745235ecd068b2a17c37734739d525371bffb7c71d4f0b952a6681e55"
+    },
+    {
+      "bytes": 235637,
+      "compressed_bytes": 50842,
+      "name": "design_spec.pdb",
+      "sha256": "67e1acca4865bd45847e2ada7c156d492475ff6216a0a1636daee3119054d0e5"
+    },
+    {
+      "bytes": 643,
+      "compressed_bytes": 346,
+      "name": "settings.json",
+      "sha256": "f26a61ee1c424de788716d022e6bd57679b11bacf6bde2782e091121f530f1cc"
+    },
+    {
+      "bytes": 2744,
+      "compressed_bytes": 1029,
+      "name": "config/design.yaml",
+      "sha256": "ba4d7128f7234fbf366afbd10c4e2c24fb3a6901edfbc2ec8453679bd280557d"
+    },
+    {
+      "bytes": 2555,
+      "compressed_bytes": 1058,
+      "name": "config/inverse_folding.yaml",
+      "sha256": "5494e28d6836e97a94a6bf804f7b970da4247e477895f46e17c44253adba6aa8"
+    },
+    {
+      "bytes": 1845,
+      "compressed_bytes": 781,
+      "name": "config/folding.yaml",
+      "sha256": "5c2b2bedb523b9159c31fae388a35ea2c018cbdb3ab0c22e76341c2c6ac50492"
+    },
+    {
+      "bytes": 1905,
+      "compressed_bytes": 796,
+      "name": "config/design_folding.yaml",
+      "sha256": "215f37b42f37e2d1d778098182c4a21ce9c63575d93333a2c639bd1fe60a759d"
+    },
+    {
+      "bytes": 1819,
+      "compressed_bytes": 742,
+      "name": "config/analysis.yaml",
+      "sha256": "d5d5d4485eb9b996bb2e19be0c5b6dc259acf45ce59c3735e011a5370e0f8851"
+    },
+    {
+      "bytes": 521,
+      "compressed_bytes": 277,
+      "name": "config/filtering.yaml",
+      "sha256": "294e6e525cbde0fd38cb18faef3a27695407322f22f120ee3f920283e4e61ed1"
+    },
+    {
+      "bytes": 320410,
+      "compressed_bytes": 99135,
+      "name": "intermediate_designs/design_spec_0.cif",
+      "sha256": "9bfd67baeba0bbe79c7cb56e4c181b5473b2da9e8586186c3c13167829589954"
+    },
+    {
+      "bytes": 1118,
+      "compressed_bytes": 396,
+      "name": "intermediate_designs/design_spec_0.npz",
+      "sha256": "9b72802e55b12651196f130551cdfc70eb1f71f715b816b5dd613848375e721d"
+    },
+    {
+      "bytes": 333634,
+      "compressed_bytes": 102656,
+      "name": "intermediate_designs/design_spec_1.cif",
+      "sha256": "ecfff551750bca72b94983b81b92e18bce262a720cac5f82ced9f96887b20ead"
+    },
+    {
+      "bytes": 1121,
+      "compressed_bytes": 484,
+      "name": "intermediate_designs/design_spec_1.npz",
+      "sha256": "0be5308923ba1b9699c36d129ae016a701a3d55ce7fc80838cef3296827e920b"
+    },
+    {
+      "bytes": 320743,
+      "compressed_bytes": 98644,
+      "name": "intermediate_designs/design_spec_2.cif",
+      "sha256": "ddfbbefe0ef6dccd9022311d39707c040ba242792fc18e546a3e849b29ef011f"
+    },
+    {
+      "bytes": 1119,
+      "compressed_bytes": 399,
+      "name": "intermediate_designs/design_spec_2.npz",
+      "sha256": "9d4196a9649ec68d6781ac7dc0bd73d926a7cf9e50d0d5d81b104caec76e3a1f"
+    },
+    {
+      "bytes": 322390,
+      "compressed_bytes": 100002,
+      "name": "intermediate_designs/design_spec_3.cif",
+      "sha256": "76114f54c9e9a7502c95911eae124ee23c8824b04e8e7bea4fa0869bdbafb232"
+    },
+    {
+      "bytes": 1121,
+      "compressed_bytes": 397,
+      "name": "intermediate_designs/design_spec_3.npz",
+      "sha256": "488706ee755aa410daf9d25a2a87d7c651aafacade9745af97627217a81dc921"
+    },
+    {
+      "bytes": 312132,
+      "compressed_bytes": 96092,
+      "name": "intermediate_designs/design_spec_4.cif",
+      "sha256": "e6843eb91d794eb264eb599d5b3180207b7db417307e381d27ad1c0e8d45f8dd"
+    },
+    {
+      "bytes": 1119,
+      "compressed_bytes": 397,
+      "name": "intermediate_designs/design_spec_4.npz",
+      "sha256": "d1493fea56e54113f59098369d0405ba636b9eb0a905c9d26185f1d85c30368a"
+    },
+    {
+      "bytes": 308457,
+      "compressed_bytes": 66247,
+      "name": "intermediate_designs/design_spec_1.pdb",
+      "sha256": "ef1a76b6d88431ec7dae24b67ece751d13de9d11d6177adf9bcb32c2cef91a9f"
+    },
+    {
+      "bytes": 296631,
+      "compressed_bytes": 63757,
+      "name": "intermediate_designs/design_spec_0.pdb",
+      "sha256": "8b41ad540c913cefd37b5b5dbe94e40442586f872c49c866990a70d4324fbe01"
+    },
+    {
+      "bytes": 297684,
+      "compressed_bytes": 63977,
+      "name": "intermediate_designs/design_spec_2.pdb",
+      "sha256": "b07e647ebb6708368e20777c5ed79b17f9707258fe374a8c512fb576efa84121"
+    },
+    {
+      "bytes": 298008,
+      "compressed_bytes": 63821,
+      "name": "intermediate_designs/design_spec_3.pdb",
+      "sha256": "8de90e57b275c71a262f3476c3a1854a103bcc646a5e074c28a40cf717224084"
+    },
+    {
+      "bytes": 287721,
+      "compressed_bytes": 61183,
+      "name": "intermediate_designs/design_spec_4.pdb",
+      "sha256": "38bacd91abe5eccb2647a7ca002e3ce497d37b23f891555139063b10db7eb839"
+    },
+    {
+      "bytes": 4615,
+      "compressed_bytes": 1547,
+      "name": "intermediate_designs/lightning_logs/version_0/hparams.yaml",
+      "sha256": "f5c22b6af6954a9c1b3e7abbca3886f26ad2e869079ca85914d14a16f68d6170"
+    },
+    {
+      "bytes": 312237,
+      "compressed_bytes": 93340,
+      "name": "intermediate_designs_inverse_folded/design_spec_0.cif",
+      "sha256": "571dd4d68c4733bdcc342573afb9d2a64ce09fda5888d68fb54a18c5bd6db88e"
+    },
+    {
+      "bytes": 323213,
+      "compressed_bytes": 95945,
+      "name": "intermediate_designs_inverse_folded/design_spec_1.cif",
+      "sha256": "9e611e43b713b31dbcf77f91fc894fe9cf12dde55f371d0cd16d3fb97891d946"
+    },
+    {
+      "bytes": 313045,
+      "compressed_bytes": 92655,
+      "name": "intermediate_designs_inverse_folded/design_spec_2.cif",
+      "sha256": "4f2bdd89ab8d967e3072bb19cf8eb7669fabca8b0df5f06cb6e5d3c81a7ce2a5"
+    },
+    {
+      "bytes": 316680,
+      "compressed_bytes": 95121,
+      "name": "intermediate_designs_inverse_folded/design_spec_3.cif",
+      "sha256": "d18a91342c5b9923102ef19131e256247f02a96908534fa6aa7b5ed2e06eb616"
+    },
+    {
+      "bytes": 308825,
+      "compressed_bytes": 92605,
+      "name": "intermediate_designs_inverse_folded/design_spec_4.cif",
+      "sha256": "0079b36fadb0c9c23b422b9ca48358146e850383f9d919c5473dbcfe2e39f0ab"
+    },
+    {
+      "bytes": 12422,
+      "compressed_bytes": 3101,
+      "name": "intermediate_designs_inverse_folded/aggregate_metrics_analyze.csv",
+      "sha256": "457b57f8a0b66b988b0ca09302df29a52278dd0bd05fe2719800b45221b5b8da"
+    },
+    {
+      "bytes": 16347,
+      "compressed_bytes": 16352,
+      "name": "intermediate_designs_inverse_folded/ca_coords_sequences.pkl.gz",
+      "sha256": "ff004c74ad17e4578503d264b54e3b6a53d197cea19cec66fccdcdf34b0d02df"
+    },
+    {
+      "bytes": 5751,
+      "compressed_bytes": 1246,
+      "name": "intermediate_designs_inverse_folded/per_target_metrics_analyze.csv",
+      "sha256": "266a8a4b8ee7f05525e2c21a4c3c81cdce4357f29210baadec95b5a05a56f6b8"
+    },
+    {
+      "bytes": 299061,
+      "compressed_bytes": 60533,
+      "name": "intermediate_designs_inverse_folded/design_spec_0.pdb",
+      "sha256": "dfc806b83fe67921591784f262debd8286c838847dcf8195774ed25a2c5521b1"
+    },
+    {
+      "bytes": 309672,
+      "compressed_bytes": 62259,
+      "name": "intermediate_designs_inverse_folded/design_spec_1.pdb",
+      "sha256": "e9481a2ac2b94ec74e9b024550de644aeac9c9ff79acd2580f8aa03e5d33fe4f"
+    },
+    {
+      "bytes": 299871,
+      "compressed_bytes": 60767,
+      "name": "intermediate_designs_inverse_folded/design_spec_2.pdb",
+      "sha256": "c7a487b15e9d577093f78c063737ab59721ba3d0d2e03e9c5342dee1aabb8a6f"
+    },
+    {
+      "bytes": 301653,
+      "compressed_bytes": 61262,
+      "name": "intermediate_designs_inverse_folded/design_spec_3.pdb",
+      "sha256": "30c64be94ca0eedd959e6e767469dcead89c54a5f4a05bc9b2f85bacb01ecadd"
+    },
+    {
+      "bytes": 292095,
+      "compressed_bytes": 59477,
+      "name": "intermediate_designs_inverse_folded/design_spec_4.pdb",
+      "sha256": "74808441a5ae4568553ade2f5cdacb2829f79d217b0b2a15106f82c24ec8d0d8"
+    },
+    {
+      "bytes": 152191,
+      "compressed_bytes": 21143,
+      "name": "intermediate_designs_inverse_folded/aggregate_metrics_analyze.parquet",
+      "sha256": "cb0b75860ebfd334b4d3d1e0ad8db525d43aed9832e31db6de4e807f197d4b23"
+    },
+    {
+      "bytes": 125784,
+      "compressed_bytes": 14581,
+      "name": "intermediate_designs_inverse_folded/per_target_metrics_analyze.parquet",
+      "sha256": "5746ba6d8bdfd612730086a9c973139d189afa15cb410ba2e4bdf9371379b73e"
+    },
+    {
+      "bytes": 4364,
+      "compressed_bytes": 1502,
+      "name": "intermediate_designs_inverse_folded/lightning_logs/version_0/hparams.yaml",
+      "sha256": "125c37c76ca97b9ffde4c82384512e3f71cd884f8ade46553377cf740f864253"
+    },
+    {
+      "bytes": 347850,
+      "compressed_bytes": 103213,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.cif",
+      "sha256": "89237b0d1522cb22316212a0062931ea319ac91810a93fc2cfa02e7b551a7b21"
+    },
+    {
+      "bytes": 360159,
+      "compressed_bytes": 107900,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.cif",
+      "sha256": "f0b8f68d01e8344e90547ebc8aa9efbe3ec720d2e015f60eb5c67c0b41f12f34"
+    },
+    {
+      "bytes": 348406,
+      "compressed_bytes": 104407,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.cif",
+      "sha256": "f60c075e8d54f5394f32a4de77e9ebbd6218fd7d0805f9625eef2591862ebba2"
+    },
+    {
+      "bytes": 351262,
+      "compressed_bytes": 105124,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.cif",
+      "sha256": "09c1955b93c712d0f42c076b3c8eb407066b398062dbe3ad15ba47d5dfb4b073"
+    },
+    {
+      "bytes": 341412,
+      "compressed_bytes": 103031,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.cif",
+      "sha256": "a42258cdc82591e9aefba22d592a67c70c4253c1384fd866fd226f5e4b3e21fd"
+    },
+    {
+      "bytes": 299061,
+      "compressed_bytes": 66000,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_0.pdb",
+      "sha256": "259e98bfd87ffb1ec99c9af5e62a8a5e19a91f19ec1dc8bb6f6d9e7bcf7061e3"
+    },
+    {
+      "bytes": 299871,
+      "compressed_bytes": 66578,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_2.pdb",
+      "sha256": "e586d6e996d0efc5514391ac5b604f56880438b972b08a1858ae6ccda24f866f"
+    },
+    {
+      "bytes": 309672,
+      "compressed_bytes": 68796,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_1.pdb",
+      "sha256": "373a66f2853bab41f86770ae15fd7e834bf6ad8776d43f472b64c159d0c2c32f"
+    },
+    {
+      "bytes": 301653,
+      "compressed_bytes": 67364,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_3.pdb",
+      "sha256": "89aba518aecd29a477656bde0e61a282c2f9939626da1a916ebcf3dc64b97029"
+    },
+    {
+      "bytes": 292095,
+      "compressed_bytes": 65056,
+      "name": "intermediate_designs_inverse_folded/refold_cif/design_spec_4.pdb",
+      "sha256": "3e9ca16ca955bac67a61e9ed5e4586497df73d48aefb1779c18611aa9fcd6d63"
+    },
+    {
+      "bytes": 73059,
+      "compressed_bytes": 23376,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.cif",
+      "sha256": "5be10b86a839aed2a3b48545b0db9e4d107d7b2834502fe694696cf256b6b64f"
+    },
+    {
+      "bytes": 85849,
+      "compressed_bytes": 27260,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_1.cif",
+      "sha256": "cdaa5b0134752c057f95b022e39b2eae563219431639cdbfd8403f77c08f2628"
+    },
+    {
+      "bytes": 74219,
+      "compressed_bytes": 23747,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.cif",
+      "sha256": "d13f1eb60963b2e76fcffb0efbe4745d9d11da00eaa00e05e5747925d46d8075"
+    },
+    {
+      "bytes": 77241,
+      "compressed_bytes": 24575,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.cif",
+      "sha256": "7d8a807b23c8ef9f575391a1ab0816813a287a921b15a77698f9b670aed40122"
+    },
+    {
+      "bytes": 66375,
+      "compressed_bytes": 21290,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_4.cif",
+      "sha256": "55b18cbc44c26b2a2b07823b17f5c788b96a10000d83a386794e71b7b355014c"
+    },
+    {
+      "bytes": 63431,
+      "compressed_bytes": 14049,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_0.pdb",
+      "sha256": "c44b6e899df3545369dbc8a89bde9e51c4e741c5a7440305718366efed3cea96"
+    },
+    {
+      "bytes": 64241,
+      "compressed_bytes": 14238,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_2.pdb",
+      "sha256": "7507c2ec02fa3e392542a9fe4c2104aeae0c7e817bfc0eac3164ededbf16262e"
+    },
+    {
+      "bytes": 74042,
+      "compressed_bytes": 16278,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_1.pdb",
+      "sha256": "78dde0468d1b149ccb7ddee36c18e6d6db605a33591d4f482c07e0c5b6f12c03"
+    },
+    {
+      "bytes": 66023,
+      "compressed_bytes": 14626,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_3.pdb",
+      "sha256": "361811af75955204799eb38870ec22d11e0f83d17ad443a14981cfa29bc311a4"
+    },
+    {
+      "bytes": 56465,
+      "compressed_bytes": 12604,
+      "name": "intermediate_designs_inverse_folded/refold_design_cif/design_spec_4.pdb",
+      "sha256": "dc3d5e2dc5a83532c347dd6f3aa790c1dc7023b89e8d566e1a8fc62b8c2c1334"
+    },
+    {
+      "bytes": 2266,
+      "compressed_bytes": 866,
+      "name": "final_ranked_designs/final_designs_metrics_2.csv",
+      "sha256": "aaae097268529fdc7e3fb1ba01708616d59442bf4a9027f327509a810195b20d"
+    },
+    {
+      "bytes": 3868,
+      "compressed_bytes": 1419,
+      "name": "final_ranked_designs/all_designs_metrics.csv",
+      "sha256": "d3c6699f6a644469e8db324ec24d8007273b40ed83384327be37e19c9fb72528"
+    },
+    {
+      "bytes": 162328,
+      "compressed_bytes": 116890,
+      "name": "final_ranked_designs/results_overview.pdf",
+      "sha256": "62e3a1290c40068ec238a44443ac19f7ad08ddad9c245c924a2ae27b7626028d"
+    },
+    {
+      "bytes": 9452,
+      "compressed_bytes": 2269,
+      "name": "final_ranked_designs/final_designs_metrics_2_complete.csv",
+      "sha256": "eaf68e82f63f19784b95ddab637a885ceb3eaecd95a0b9083806e4715da41333"
+    },
+    {
+      "bytes": 14085,
+      "compressed_bytes": 3545,
+      "name": "final_ranked_designs/all_designs_metrics_complete.csv",
+      "sha256": "c7e9a7379e3995bee8bfa98fb56a2bccf62fae5183654fbd18f190aba7d26b82"
+    },
+    {
+      "bytes": 31391,
+      "compressed_bytes": 5828,
+      "name": "final_ranked_designs/final_designs_metrics_2.parquet",
+      "sha256": "fe32e99aaaec5d0f942a25d5e203b3f3b89f8481bf481799e800c70d5c4d7ba4"
+    },
+    {
+      "bytes": 31488,
+      "compressed_bytes": 6809,
+      "name": "final_ranked_designs/all_designs_metrics.parquet",
+      "sha256": "7ad63479fff91a5283ac09207b6fe8585431829caa632bda5b2d51035bd77b2e"
+    },
+    {
+      "bytes": 171222,
+      "compressed_bytes": 22168,
+      "name": "final_ranked_designs/final_designs_metrics_2_complete.parquet",
+      "sha256": "b6a47ce4b95bdb5435883a81f93a358c71a0496efb689d6bb6f26ad05a0de9f7"
+    },
+    {
+      "bytes": 173096,
+      "compressed_bytes": 25044,
+      "name": "final_ranked_designs/all_designs_metrics_complete.parquet",
+      "sha256": "73d4c817427d3f4ffc410a486141bc91d43742c87d0317040197a57c5e84d83a"
+    },
+    {
+      "bytes": 360159,
+      "compressed_bytes": 107900,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank0_design_spec_1.cif",
+      "sha256": "f0b8f68d01e8344e90547ebc8aa9efbe3ec720d2e015f60eb5c67c0b41f12f34"
+    },
+    {
+      "bytes": 351262,
+      "compressed_bytes": 105124,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank1_design_spec_3.cif",
+      "sha256": "09c1955b93c712d0f42c076b3c8eb407066b398062dbe3ad15ba47d5dfb4b073"
+    },
+    {
+      "bytes": 347850,
+      "compressed_bytes": 103213,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank2_design_spec_0.cif",
+      "sha256": "89237b0d1522cb22316212a0062931ea319ac91810a93fc2cfa02e7b551a7b21"
+    },
+    {
+      "bytes": 341412,
+      "compressed_bytes": 103031,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank3_design_spec_4.cif",
+      "sha256": "a42258cdc82591e9aefba22d592a67c70c4253c1384fd866fd226f5e4b3e21fd"
+    },
+    {
+      "bytes": 348406,
+      "compressed_bytes": 104407,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank4_design_spec_2.cif",
+      "sha256": "f60c075e8d54f5394f32a4de77e9ebbd6218fd7d0805f9625eef2591862ebba2"
+    },
+    {
+      "bytes": 292095,
+      "compressed_bytes": 65056,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank3_design_spec_4.pdb",
+      "sha256": "3e9ca16ca955bac67a61e9ed5e4586497df73d48aefb1779c18611aa9fcd6d63"
+    },
+    {
+      "bytes": 299061,
+      "compressed_bytes": 66000,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank2_design_spec_0.pdb",
+      "sha256": "259e98bfd87ffb1ec99c9af5e62a8a5e19a91f19ec1dc8bb6f6d9e7bcf7061e3"
+    },
+    {
+      "bytes": 309672,
+      "compressed_bytes": 68796,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank0_design_spec_1.pdb",
+      "sha256": "373a66f2853bab41f86770ae15fd7e834bf6ad8776d43f472b64c159d0c2c32f"
+    },
+    {
+      "bytes": 301653,
+      "compressed_bytes": 67364,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank1_design_spec_3.pdb",
+      "sha256": "89aba518aecd29a477656bde0e61a282c2f9939626da1a916ebcf3dc64b97029"
+    },
+    {
+      "bytes": 299871,
+      "compressed_bytes": 66578,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/rank4_design_spec_2.pdb",
+      "sha256": "e586d6e996d0efc5514391ac5b604f56880438b972b08a1858ae6ccda24f866f"
+    },
+    {
+      "bytes": 323213,
+      "compressed_bytes": 95945,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank0_design_spec_1.cif",
+      "sha256": "9e611e43b713b31dbcf77f91fc894fe9cf12dde55f371d0cd16d3fb97891d946"
+    },
+    {
+      "bytes": 316680,
+      "compressed_bytes": 95121,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank1_design_spec_3.cif",
+      "sha256": "d18a91342c5b9923102ef19131e256247f02a96908534fa6aa7b5ed2e06eb616"
+    },
+    {
+      "bytes": 312237,
+      "compressed_bytes": 93340,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank2_design_spec_0.cif",
+      "sha256": "571dd4d68c4733bdcc342573afb9d2a64ce09fda5888d68fb54a18c5bd6db88e"
+    },
+    {
+      "bytes": 308825,
+      "compressed_bytes": 92605,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank3_design_spec_4.cif",
+      "sha256": "0079b36fadb0c9c23b422b9ca48358146e850383f9d919c5473dbcfe2e39f0ab"
+    },
+    {
+      "bytes": 313045,
+      "compressed_bytes": 92655,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank4_design_spec_2.cif",
+      "sha256": "4f2bdd89ab8d967e3072bb19cf8eb7669fabca8b0df5f06cb6e5d3c81a7ce2a5"
+    },
+    {
+      "bytes": 309672,
+      "compressed_bytes": 62259,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank0_design_spec_1.pdb",
+      "sha256": "e9481a2ac2b94ec74e9b024550de644aeac9c9ff79acd2580f8aa03e5d33fe4f"
+    },
+    {
+      "bytes": 292095,
+      "compressed_bytes": 59477,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank3_design_spec_4.pdb",
+      "sha256": "74808441a5ae4568553ade2f5cdacb2829f79d217b0b2a15106f82c24ec8d0d8"
+    },
+    {
+      "bytes": 299061,
+      "compressed_bytes": 60533,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank2_design_spec_0.pdb",
+      "sha256": "dfc806b83fe67921591784f262debd8286c838847dcf8195774ed25a2c5521b1"
+    },
+    {
+      "bytes": 301653,
+      "compressed_bytes": 61262,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank1_design_spec_3.pdb",
+      "sha256": "30c64be94ca0eedd959e6e767469dcead89c54a5f4a05bc9b2f85bacb01ecadd"
+    },
+    {
+      "bytes": 299871,
+      "compressed_bytes": 60767,
+      "name": "final_ranked_designs/intermediate_ranked_10_designs/before_refolding/rank4_design_spec_2.pdb",
+      "sha256": "c7a487b15e9d577093f78c063737ab59721ba3d0d2e03e9c5342dee1aabb8a6f"
+    },
+    {
+      "bytes": 360159,
+      "compressed_bytes": 107900,
+      "name": "final_ranked_designs/final_2_designs/rank1_design_spec_1.cif",
+      "sha256": "f0b8f68d01e8344e90547ebc8aa9efbe3ec720d2e015f60eb5c67c0b41f12f34"
+    },
+    {
+      "bytes": 351262,
+      "compressed_bytes": 105124,
+      "name": "final_ranked_designs/final_2_designs/rank2_design_spec_3.cif",
+      "sha256": "09c1955b93c712d0f42c076b3c8eb407066b398062dbe3ad15ba47d5dfb4b073"
+    },
+    {
+      "bytes": 301653,
+      "compressed_bytes": 67364,
+      "name": "final_ranked_designs/final_2_designs/rank2_design_spec_3.pdb",
+      "sha256": "89aba518aecd29a477656bde0e61a282c2f9939626da1a916ebcf3dc64b97029"
+    },
+    {
+      "bytes": 309672,
+      "compressed_bytes": 68796,
+      "name": "final_ranked_designs/final_2_designs/rank1_design_spec_1.pdb",
+      "sha256": "373a66f2853bab41f86770ae15fd7e834bf6ad8776d43f472b64c159d0c2c32f"
+    },
+    {
+      "bytes": 323213,
+      "compressed_bytes": 95945,
+      "name": "final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_1.cif",
+      "sha256": "9e611e43b713b31dbcf77f91fc894fe9cf12dde55f371d0cd16d3fb97891d946"
+    },
+    {
+      "bytes": 316680,
+      "compressed_bytes": 95121,
+      "name": "final_ranked_designs/final_2_designs/before_refolding/rank2_design_spec_3.cif",
+      "sha256": "d18a91342c5b9923102ef19131e256247f02a96908534fa6aa7b5ed2e06eb616"
+    },
+    {
+      "bytes": 301653,
+      "compressed_bytes": 61262,
+      "name": "final_ranked_designs/final_2_designs/before_refolding/rank2_design_spec_3.pdb",
+      "sha256": "30c64be94ca0eedd959e6e767469dcead89c54a5f4a05bc9b2f85bacb01ecadd"
+    },
+    {
+      "bytes": 309672,
+      "compressed_bytes": 62259,
+      "name": "final_ranked_designs/final_2_designs/before_refolding/rank1_design_spec_1.pdb",
+      "sha256": "e9481a2ac2b94ec74e9b024550de644aeac9c9ff79acd2580f8aa03e5d33fe4f"
+    }
+  ],
+  "schema_version": 1,
+  "source_type": "zip_member_stream_no_extraction",
+  "status": "verified_with_unclassified_members",
+  "terminal_status": "Complete",
+  "timing": {
+    "completed": "2026-11-29 06:49:26",
+    "created": "2026-11-29 06:37:25",
+    "queue_seconds": 230,
+    "runtime_seconds": 491,
+    "started": "2026-11-29 06:41:15"
+  },
+  "total_uncompressed_bytes": 20477056,
+  "unclassified_members": [
+    "design_spec.yaml",
+    "steps.yaml",
+    "config/design.yaml",
+    "config/inverse_folding.yaml",
+    "config/folding.yaml",
+    "config/design_folding.yaml",
+    "config/analysis.yaml",
+    "config/filtering.yaml",
+    "intermediate_designs/lightning_logs/version_0/hparams.yaml",
+    "intermediate_designs_inverse_folded/aggregate_metrics_analyze.csv",
+    "intermediate_designs_inverse_folded/ca_coords_sequences.pkl.gz",
+    "intermediate_designs_inverse_folded/per_target_metrics_analyze.csv",
+    "intermediate_designs_inverse_folded/aggregate_metrics_analyze.parquet",
+    "intermediate_designs_inverse_folded/per_target_metrics_analyze.parquet",
+    "intermediate_designs_inverse_folded/lightning_logs/version_0/hparams.yaml",
+    "final_ranked_designs/final_designs_metrics_2.csv",
+    "final_ranked_designs/all_designs_metrics.csv",
+    "final_ranked_designs/results_overview.pdf",
+    "final_ranked_designs/final_designs_metrics_2_complete.csv",
+    "final_ranked_designs/all_designs_metrics_complete.csv",
+    "final_ranked_designs/final_designs_metrics_2.parquet",
+    "final_ranked_designs/all_designs_metrics.parquet",
+    "final_ranked_designs/final_designs_metrics_2_complete.parquet",
+    "final_ranked_designs/all_designs_metrics_complete.parquet"
+  ]
+}

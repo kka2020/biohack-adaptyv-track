@@ -1,0 +1,18 @@
+{
+  "approval_ready": false,
+  "created_utc": "2026-11-29T07:36:27Z",
+  "normalized_request_digest": null,
+  "package_normalized_digest": "b80e9b658044900d5b3d212de1787f1a4025dfd3eeade4430866bd3bcbb7907e",
+  "preservation_note": "Captured from the pre-upload validation record before the approved upload and revalidation replaced the current package files.",
+  "preserved_utc": "2026-11-29T07:40:00Z",
+  "provider_compute_jobs_created": 0,
+  "request_draft_sha256": "7bc1d64f9f6d31a9b68b0dece429616fd6cbc418527a8598fd2f3963abf66c7d",
+  "schema_version": 1,
+  "status": "not_ready_requires_explicit_upload_approval",
+  "submission_called": false,
+  "upload_called": false,
+  "validation": {
+    "path": "artifacts/stage3/fixed-target-preflight/pre-upload/validation.json",
+    "sha256": "767a101e88429f92a669ed5276abbf78a9dc6039fd091e48f10d8763b8b1b534"
+  }
+}

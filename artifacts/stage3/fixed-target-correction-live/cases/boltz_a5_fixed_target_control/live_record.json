@@ -1,0 +1,252 @@
+{
+  "approval_id": "STAGE3-FIXED-TARGET-A5-CORRECTION-001",
+  "cap": {
+    "scope": "One fixed-target A5 control; one seed, one sample, no designs and no retries",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "case_id": "boltz_a5_fixed_target_control",
+  "child_jobs": [],
+  "counts": {
+    "batch_children": 0,
+    "provider_compute_jobs": 1,
+    "requests": 1
+  },
+  "ending_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 07:10:34.353091Z#25b08eb7b53f",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 25,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "bindcraft": 10,
+            "boltzgen": 4,
+            "chai": 6,
+            "msa": 0,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 25
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 07:10:34.353091Z#25b08eb7b53f",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 12.94,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "bindcraft": 10.01,
+            "boltzgen": 1.78,
+            "chai": 0.85,
+            "msa": 0.02,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 12.94
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-11-29T07:49:07Z",
+  "input_sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+  "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+  "live_record_path": "artifacts/stage3/fixed-target-correction-live/cases/boltz_a5_fixed_target_control/live_record.json",
+  "live_submitted": true,
+  "lookup_job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+  "normalized_settings_redacted": {
+    "addDNA": false,
+    "addLigands": false,
+    "addRNA": false,
+    "bonds": [],
+    "chooseBest": true,
+    "claude_inference_optimization": "off",
+    "contactRestraints": [],
+    "cyclicPeptide": false,
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "modifications": [],
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "pocketRestraints": [],
+    "predictAffinity": false,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "GVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHACTKYEYPWHTAKCHYERCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPH:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+    "targetChains": "A",
+    "templateFiles": [
+      "<account>/target_5LJY_gc_disulfide_aware.pdb"
+    ],
+    "templateMapping": [
+      {
+        "mappings": [
+          {
+            "boltzChainID": "A",
+            "templateChainID": "A"
+          }
+        ],
+        "template_name": "target_5LJY_gc_disulfide_aware.pdb"
+      }
+    ],
+    "useBoltzServer": false,
+    "useMSA": true,
+    "usePotentials": false,
+    "version": "2.2.1"
+  },
+  "output_inventory": {
+    "archive_bytes": 4625565,
+    "archive_path": "artifacts/stage3/fixed-target-correction-live/cases/boltz_a5_fixed_target_control/results.zip",
+    "archive_sha256": "2d10f5e5183ea3d5d4d435c0f3f4bca760d7895ff7974758819d1aa417fd2384",
+    "files": [
+      {
+        "bytes": 2710,
+        "compressed_bytes": 1248,
+        "name": "output.log",
+        "sha256": "984b401c282035fa42b7a97837642a503c89ed51367641d0147042b8fec5a5fe"
+      },
+      {
+        "bytes": 541436,
+        "compressed_bytes": 529293,
+        "name": "pae_heatmap_0.png",
+        "sha256": "045093f7bad52040906ef38177a091464df8af5ebf3043105b2b3b36418308cd"
+      },
+      {
+        "bytes": 1271,
+        "compressed_bytes": 757,
+        "name": "metrics.csv",
+        "sha256": "a25cb5baba7de323fb2a00e1eee143a765ad77c23e1c46aa3619924ab0b4300b"
+      },
+      {
+        "bytes": 379646,
+        "compressed_bytes": 85097,
+        "name": "best.pdb",
+        "sha256": "0a351a523bcf6b9298f8e93f71b4f5c35048ba30528a887a74c6ad84fee9faeb"
+      },
+      {
+        "bytes": 1807,
+        "compressed_bytes": 923,
+        "name": "settings.json",
+        "sha256": "92d78978a30e0d0a460ca770067eb56faf8f97bd7c816484715e27e8fc35c4ce"
+      },
+      {
+        "bytes": 132103,
+        "compressed_bytes": 23182,
+        "name": "stage3-gc-boltz-a5-fixed-2201c133_1.a3m",
+        "sha256": "8ef367f9ff5e9c05b106404762a044ef7cf92bdf23d7e610344a1f5e51506212"
+      },
+      {
+        "bytes": 5035622,
+        "compressed_bytes": 1175405,
+        "name": "stage3-gc-boltz-a5-fixed-2201c133_2.a3m",
+        "sha256": "41858fde644e11fb7744776e57b3a8a29dafd31e2eefc1d27d75a573d6bb0bb5"
+      },
+      {
+        "bytes": 33033,
+        "compressed_bytes": 4224,
+        "name": "per_residue_confidence.csv",
+        "sha256": "ee932217fa58afa164eb7eacb65f41a7bc39ee7b38303a2bef370f59e1fcf89d"
+      },
+      {
+        "bytes": 654,
+        "compressed_bytes": 256,
+        "name": "predictions/result/confidence_result_model_0.json",
+        "sha256": "f555f30adf190bcb0d0f3e94a4ecc28ca190cc9893d2e1124863bf1abc4e6f03"
+      },
+      {
+        "bytes": 2311,
+        "compressed_bytes": 2316,
+        "name": "predictions/result/plddt_result_model_0.npz",
+        "sha256": "87b2f85ef793e4804d27ceaf4e153de01c344cfee88e94d710e841b522fc22c3"
+      },
+      {
+        "bytes": 1345394,
+        "compressed_bytes": 1345809,
+        "name": "predictions/result/pae_result_model_0.npz",
+        "sha256": "ea251e68bbfbf98f03a088e714fd15dc34bb6880b3d7d4e6d5bdef9b50d85679"
+      },
+      {
+        "bytes": 1357968,
+        "compressed_bytes": 1354312,
+        "name": "predictions/result/pde_result_model_0.npz",
+        "sha256": "e73d897bceec37b3b28128a3551710da6db6b5238c279c2ff3171c16f48e055f"
+      },
+      {
+        "bytes": 379646,
+        "compressed_bytes": 85097,
+        "name": "predictions/result/result_model_0.pdb",
+        "sha256": "0a351a523bcf6b9298f8e93f71b4f5c35048ba30528a887a74c6ad84fee9faeb"
+      },
+      {
+        "bytes": 829,
+        "compressed_bytes": 314,
+        "name": "predictions/result/result_model_0_ipsae.txt",
+        "sha256": "977249b21b0eca219dd5a79a379d5dffbc82d40fe9e6783f500f375497c35270"
+      },
+      {
+        "bytes": 103655,
+        "compressed_bytes": 14399,
+        "name": "predictions/result/result_model_0_ipsae_byres.txt",
+        "sha256": "a8ab58032635002e00ca7d41cdd91366d7e3a4c8534777ca0c37a9098a9862c8"
+      },
+      {
+        "bytes": 80,
+        "compressed_bytes": 57,
+        "name": "predictions/result/sampling.json",
+        "sha256": "0086a144a51e509c41de8fe42140dff1e2c84acf755e91fa9af98f8b2d50fe6c"
+      },
+      {
+        "bytes": 855,
+        "compressed_bytes": 506,
+        "name": "predictions/result/result.yaml",
+        "sha256": "131e56d3c59d19b62de4e2501942a9d347f4b86f1dbf5a2798fe3496c6678da2"
+      }
+    ],
+    "signed_url_persisted": false
+  },
+  "request_digest": "b949e7d638b817acb1957837a2286d0e0b501936b43cf29021d1e03bb12ee021",
+  "schema_version": 1,
+  "site_id": "A5_positive_control_fixed_target",
+  "submission": {
+    "automatic_retries": 0,
+    "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+    "live_submitted": true,
+    "status": "submitted",
+    "stored_job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+    "submission_attempts": 1
+  },
+  "terminal_job": {
+    "Completed": "2026-11-29 07:48:46",
+    "Created": "2026-11-29 07:43:53",
+    "JobName": "stage3-gc-boltz-a5-fixed-2201c133",
+    "JobStatus": "Complete",
+    "Started": "2026-11-29 07:47:30",
+    "Type": "boltz"
+  },
+  "timing": {
+    "completed": "2026-11-29 07:48:46",
+    "created": "2026-11-29 07:43:53",
+    "queue_seconds": 217,
+    "runtime_seconds": 76,
+    "started": "2026-11-29 07:47:30"
+  },
+  "type": "boltz",
+  "variants_submitted": 0
+}

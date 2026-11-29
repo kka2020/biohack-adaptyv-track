@@ -1,0 +1,193 @@
+{
+  "approval_ready": true,
+  "approved": false,
+  "cases": [
+    {
+      "approval_status": "pending_explicit_user_approval",
+      "approved": false,
+      "cap": {
+        "scope": "One bounded BindCraft 3D8 fallback; ten designs, default filters, at most four runtime hours",
+        "units": "provider_jobs",
+        "value": 1
+      },
+      "case_id": "bindcraft_3d8_fallback",
+      "created_utc": "2026-11-29T06:51:43Z",
+      "existing_job": null,
+      "input_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+      "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+      "job_name_absent_before_validation": true,
+      "live_submitted": false,
+      "modality": "bindcraft",
+      "normalized_request_digest": "982609a49741b48eaf721f13c205721d2ea3d316e0cce7f805f1ec70df6b2430",
+      "normalized_settings_redacted": {
+        "Binder_RMSD": 3.5,
+        "Binder_pLDDT": 0.8,
+        "Hotspot_RMSD": 6,
+        "Surface_Hydrophobicity": 0.35,
+        "betasheetAdvancedSettings": false,
+        "binderLength": 90,
+        "binderLengthRange": "70,150",
+        "bindomeOptimizations": true,
+        "chains": [
+          "A"
+        ],
+        "claude_inference_optimization": "off",
+        "filterType": "default",
+        "flexibleAdvancedSettings": false,
+        "hardtargetAdvancedSettings": false,
+        "hotspotResidues": {
+          "A": "234 235 237"
+        },
+        "i_pAE": 0.35,
+        "ipTM": 0.5,
+        "maxRunTime": 4,
+        "mode": "default",
+        "mpnnAdvancedSettings": false,
+        "n_InterfaceHbonds": 3,
+        "n_InterfaceResidues": 7,
+        "numDesigns": 10,
+        "omitAAs": "C",
+        "pLDDT": 0.8,
+        "pTM": 0.55,
+        "pdbFile": "<account>/target_5LJY_gc.pdb",
+        "rosetta": false,
+        "trajectoryOnly": false
+      },
+      "provider_compute_jobs_created": 0,
+      "request_path": "artifacts/stage3/bindcraft-fallback/request.json",
+      "request_sha256": "ba5c15856a9ee3303bbd4128a67b1af1998d1382ccbc39a8a18e32123843e77a",
+      "requested_provider_jobs": 1,
+      "schema_version": 1,
+      "settings": {
+        "binderLength": 90,
+        "bindomeOptimizations": true,
+        "chains": [
+          "A"
+        ],
+        "filterType": "default",
+        "hotspotResidues": {
+          "A": "234 235 237"
+        },
+        "maxRunTime": 4,
+        "mode": "default",
+        "numDesigns": 10,
+        "omitAAs": "C",
+        "pdbFile": "target_5LJY_gc.pdb",
+        "rosetta": false,
+        "trajectoryOnly": false
+      },
+      "site_id": "3D8",
+      "submission_attempts": 0,
+      "type": "bindcraft",
+      "validation": {
+        "job_name": "stage3-gc-bindcraft-3d8-fa020360",
+        "normalized": {
+          "Binder_RMSD": 3.5,
+          "Binder_pLDDT": 0.8,
+          "Hotspot_RMSD": 6,
+          "Surface_Hydrophobicity": 0.35,
+          "betasheetAdvancedSettings": false,
+          "binderLength": 90,
+          "binderLengthRange": "70,150",
+          "bindomeOptimizations": true,
+          "chains": [
+            "A"
+          ],
+          "claude_inference_optimization": "off",
+          "filterType": "default",
+          "flexibleAdvancedSettings": false,
+          "hardtargetAdvancedSettings": false,
+          "hotspotResidues": {
+            "A": "234 235 237"
+          },
+          "i_pAE": 0.35,
+          "ipTM": 0.5,
+          "maxRunTime": 4,
+          "mode": "default",
+          "mpnnAdvancedSettings": false,
+          "n_InterfaceHbonds": 3,
+          "n_InterfaceResidues": 7,
+          "numDesigns": 10,
+          "omitAAs": "C",
+          "pLDDT": 0.8,
+          "pTM": 0.55,
+          "pdbFile": "<account>/target_5LJY_gc.pdb",
+          "rosetta": false,
+          "trajectoryOnly": false
+        },
+        "valid": true
+      }
+    }
+  ],
+  "caveats": [
+    "BindCraft success rates on other targets are not evidence of Gc success. Default filters may still return no passing design.",
+    "A four-hour runtime cap is a provider setting, not a guarantee of terminal outputs or settled cost.",
+    "No candidate is currently submission-ready and no additional independent prediction is authorized."
+  ],
+  "created_utc": "2026-11-29T06:51:43Z",
+  "live_submitted": false,
+  "package_id": "STAGE3-BINDCRAFT-FALLBACK-001",
+  "package_normalized_digest": "e54b1a7a5d162ce59c0f53c9fb2b38e2c629ac2f55156a9e46cfa3a4934548c0",
+  "provider_compute_jobs_created": 0,
+  "schema_version": 1,
+  "settled_billing": "unknown",
+  "starting_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 10,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 5,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 10
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.99,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 0.7,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 0.99
+        }
+      ]
+    }
+  },
+  "status": "validated_pending_explicit_user_approval",
+  "submission_attempts": 0,
+  "supersedes": {
+    "path": "artifacts/stage3/result-review/summary.json",
+    "scope": "Fallback after all 20 BoltzGen designs failed to produce a submission-recommended candidate; no original or corrected BoltzGen job is repeated.",
+    "sha256": "4154a40b075c5e767fb8e1ee8deb7cd06f5de95adf771952355b4cc3951d89d7"
+  },
+  "total_cap": {
+    "max_runtime_hours": 4,
+    "raw_designs": 10,
+    "requested_provider_jobs": 1,
+    "scope": "One BindCraft fallback only; no variants, retries, expansion, candidate prediction, or submission CSV",
+    "units": "provider_jobs",
+    "value": 1
+  }
+}

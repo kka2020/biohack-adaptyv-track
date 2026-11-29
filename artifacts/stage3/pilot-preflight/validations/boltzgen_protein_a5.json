@@ -1,0 +1,54 @@
+{
+  "case_id": "boltzgen_protein_a5",
+  "job_name": "stage3-gc-bg-protein-a5-fa020360",
+  "job_name_absent_before_validation": true,
+  "live_submitted": false,
+  "normalized_request_digest": "6e092457df99fabb976c837fea9d99a2a85be2edb59c87f0b125e7a3d4f872e8",
+  "normalized_settings_redacted": {
+    "binderType": "protein",
+    "bindingSite": {
+      "A": "85 86 94 95 97 100"
+    },
+    "budget": 2,
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "filterBindingSite": true,
+    "frameworkInputType": "structure",
+    "lengthRange": "90,120",
+    "numDesigns": 5,
+    "omitAAs": "C",
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "saveIntermediates": true,
+    "scaffold": "default",
+    "skipRefolding": false,
+    "targetChains": "A",
+    "targetFile": "<account>/target_5LJY_gc.pdb"
+  },
+  "submission_attempts": 0,
+  "validation": {
+    "job_name": "stage3-gc-bg-protein-a5-fa020360",
+    "normalized": {
+      "binderType": "protein",
+      "bindingSite": {
+        "A": "85 86 94 95 97 100"
+      },
+      "budget": 2,
+      "claude_inference_optimization": "off",
+      "dist_cutoff": 10,
+      "filterBindingSite": true,
+      "frameworkInputType": "structure",
+      "lengthRange": "90,120",
+      "numDesigns": 5,
+      "omitAAs": "C",
+      "pae_cutoff": 10,
+      "runIpsae": true,
+      "saveIntermediates": true,
+      "scaffold": "default",
+      "skipRefolding": false,
+      "targetChains": "A",
+      "targetFile": "<account>/target_5LJY_gc.pdb"
+    },
+    "valid": true
+  }
+}

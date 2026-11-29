@@ -1,0 +1,53 @@
+{
+  "approved": false,
+  "cap": {
+    "scope": "One fixed-target A5 control; one seed, one sample, no designs and no retries",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "case_id": "boltz_a5_fixed_target_control",
+  "created_utc": "2026-11-29T07:40:11Z",
+  "input_sha256": "2201c133e74a86bd17785ad486c775381d1915d7a78297f77562bfa6b78043a0",
+  "job_name": "stage3-gc-boltz-a5-fixed-2201c133",
+  "live_submitted": false,
+  "modality": "positive_control",
+  "provider_compute_jobs_created": 0,
+  "residue_map": {
+    "path": "artifacts/stage3/fixed-target-preflight/control_residue_map.tsv",
+    "sha256": "51740130569269ae6e1dae5fb1341441caddae6e15f9e57bd6fabd5eac51d1b1"
+  },
+  "schema_version": 1,
+  "settings": {
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "GVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHACTKYEYPWHTAKCHYERCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPH:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVL",
+    "targetChains": "A",
+    "templateFiles": [
+      "target_5LJY_gc_disulfide_aware.pdb"
+    ],
+    "templateMapping": [
+      {
+        "mappings": [
+          {
+            "boltzChainID": "A",
+            "templateChainID": "A"
+          }
+        ],
+        "template_name": "target_5LJY_gc_disulfide_aware.pdb"
+      }
+    ],
+    "useMSA": true,
+    "version": "2.2.1"
+  },
+  "site_id": "A5_positive_control_fixed_target",
+  "submission_attempts": 0,
+  "type": "boltz",
+  "validation": {
+    "path": "artifacts/stage3/fixed-target-preflight/validation.json",
+    "sha256": "20a51dfd528a18142b39e6256f19732b6efe48a86233e51d40fdab95d07e2fdf"
+  }
+}

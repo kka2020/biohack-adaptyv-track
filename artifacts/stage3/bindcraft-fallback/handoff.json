@@ -1,0 +1,31 @@
+{
+  "approval_ready": true,
+  "created_utc": "2026-11-29T06:51:43Z",
+  "current_action": "Review the exact normalized BindCraft request and one-job/four-hour cap. Submit nothing until explicit user approval.",
+  "live_submitted": false,
+  "package": {
+    "package_normalized_digest": "e54b1a7a5d162ce59c0f53c9fb2b38e2c629ac2f55156a9e46cfa3a4934548c0",
+    "path": "artifacts/stage3/bindcraft-fallback/fallback_package.json",
+    "sha256": "02d67383d93631e01da3e4d48a45449d3d5f0dcc3e64984a34c7268d13375414"
+  },
+  "provider_compute_jobs_created": 0,
+  "resume": {
+    "entrypoints": [
+      "artifacts/stage3/bindcraft-fallback/handoff.json",
+      "artifacts/stage3/bindcraft-fallback/fallback_package.json",
+      "artifacts/stage3/result-review/summary.json"
+    ],
+    "provider_submission": "Not authorized by validation or this handoff."
+  },
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "validated_pending_explicit_user_approval",
+  "total_cap": {
+    "max_runtime_hours": 4,
+    "raw_designs": 10,
+    "requested_provider_jobs": 1,
+    "scope": "One BindCraft fallback only; no variants, retries, expansion, candidate prediction, or submission CSV",
+    "units": "provider_jobs",
+    "value": 1
+  }
+}
