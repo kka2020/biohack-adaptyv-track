@@ -36,7 +36,17 @@
     "evaluation_sha256": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a",
     "confidence_review_sha256": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741",
     "pose_review_sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28",
-    "control_comparison": "Control outcomes, metrics, provenance, and decisions match the offline checkpoint after excluding only the timestamped matrix digest dependency."
+    "control_comparison": "Control outcomes, metrics, provenance, and decisions match the offline checkpoint after excluding only the timestamped matrix digest dependency.",
+    "fresh_clone": {
+      "source_commit": "52f7bf3bb79436f858e2ec3b93bb8e31c5c5480b",
+      "tests": "154/154 passed",
+      "compileall": "passed",
+      "pip_check": "passed",
+      "offline_stage1_audit": "passed with 914 residue rows",
+      "handoff_paths_and_golden_digests": "passed",
+      "baseline_archive_and_all_six_member_digests": "passed",
+      "note": "The offline audit updated only its normal timestamped target_audit.json and latest.json in the disposable clone; the source working tree was not modified."
+    }
   },
   "handoffs": {
     "stage1_latest": "artifacts/stage1/latest.json",
@@ -64,7 +74,6 @@
     "new_provider_jobs_requested_during_integration": false
   },
   "remaining_steps": [
-    "Verify a fresh local clone and all tracked evidence links before any push.",
     "Obtain explicit user approval before pushing main or publishing a Stage 2 release.",
     "After quota is available, decide whether one normalized MSA-enabled A5 control is worth separate approval and spend; do not bypass the quota or resubmit completed jobs.",
     "Keep both candidates unpromoted unless a separately documented future evidence review supports a different decision."
