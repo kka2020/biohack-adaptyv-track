@@ -1,7 +1,7 @@
 import copy
 from pathlib import Path
 
-from stage2.real_records import RealIntegrationError, SourceDocuments, _require
+from stage2.source_documents import SourceDocuments, _require
 
 
 def _job(source, live_path, approval_path):

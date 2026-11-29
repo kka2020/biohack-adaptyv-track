@@ -2,7 +2,7 @@
   "schema_version": 1,
   "plan_id": "stage2-behavior-preserving-refactor-2026-11-29T06-01-54Z",
   "created_utc": "2026-11-29T06:01:54Z",
-  "status": "active",
+  "status": "source_split_complete",
   "goal": "Improve separation of source snapshotting, provider/approval validation, candidate mapping, and orchestration without changing scientific policy, evidence labels, public commands, artifact schemas, or real evaluation outputs.",
   "baseline": {
     "git_commit_at_inspection": "cd29026bdecd633a66ea4c17c8dd490eac5cbd38",
@@ -26,7 +26,8 @@
     "timestamped_outputs_not_byte_stable": [
       "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json",
       "artifacts/stage2/offline-evaluation/integration_summary.json"
-    ]
+    ],
+    "control_golden_comparison_rule": "control_results.json embeds matrix_sha256 and the matrix source-digest entry. Compare it after excluding only those two matrix-dependent fields; every control outcome, candidate decision, metric, approval provenance, and remaining source digest must remain identical."
   },
   "public_contracts": [
     "PYTHONPATH=src .venv/bin/python -m stage2 evaluate remains available with existing arguments.",
@@ -99,9 +100,11 @@
     },
     {
       "id": "split_source_snapshotting",
+      "status": "complete",
       "action": "Move SourceDocuments and path/digest helpers from real_records.py into source_documents.py; keep adapter behavior unchanged.",
       "risk": "low_after_checkpoint",
-      "acceptance": "Golden candidate_records.json and evaluation.json SHA-256 values remain identical and all tests pass."
+      "acceptance": "Golden candidate_records.json and evaluation.json SHA-256 values remain identical and all tests pass.",
+      "observed_result": "Complete. Both deterministic golden files are byte-identical; control outcomes match after excluding only the timestamped matrix digest dependency; 143/143 tests, compileall, and pip check pass."
     },
     {
       "id": "later_validation_cleanup",

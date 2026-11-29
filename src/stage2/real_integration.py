@@ -8,7 +8,8 @@ from stage2.candidates import attach_sequence_preflight
 from stage2.cli import run_evaluation
 from stage2.control_matrix import build_control_matrix
 from stage2.evaluation_policy import evaluate_candidate, load_policy
-from stage2.real_records import RealIntegrationError, SourceDocuments, adapt_candidate_records
+from stage2.real_records import adapt_candidate_records
+from stage2.source_documents import RealIntegrationError, SourceDocuments
 from stage2.sequence import sequence_preflight
 
 

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from stage1.util import sha256_file, utc_now, write_json
 from stage2.control_results import adapt_control_results, apply_control_matrix
-from stage2.real_records import RealIntegrationError, SourceDocuments
+from stage2.source_documents import RealIntegrationError, SourceDocuments
 
 
 def run_control_review(root, run_dir, output_dir, matrix_path, candidate_evaluation_path=None):

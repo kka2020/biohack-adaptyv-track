@@ -1,6 +1,6 @@
 {
   "control_results_used": false,
-  "created_utc": "2026-11-29T05:56:41Z",
+  "created_utc": "2026-11-29T06:04:04Z",
   "evaluation": {
     "candidate_count": 2,
     "output": "artifacts/stage2/offline-evaluation/evaluation.json",
@@ -15,7 +15,7 @@
     },
     "control_matrix": {
       "path": "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json",
-      "sha256": "a9b572f5a864ed9547360c2018fd1af6584180b8a17b85a3627e2c85986fd888"
+      "sha256": "4f65de19869d37035bc05eafcc0188127aedcd18d84b763883109a9ce46f5c9a"
     },
     "evaluation": {
       "path": "artifacts/stage2/offline-evaluation/evaluation.json",

@@ -103,7 +103,7 @@
       "status": "decoy_ipsae_zero_expected_but_control_not_validating"
     }
   },
-  "matrix_sha256": "a9b572f5a864ed9547360c2018fd1af6584180b8a17b85a3627e2c85986fd888",
+  "matrix_sha256": "4f65de19869d37035bc05eafcc0188127aedcd18d84b763883109a9ce46f5c9a",
   "new_provider_jobs_requested": false,
   "next_action": "Review the A5 physical-pose versus zero-confidence discrepancy before new designs or candidate submission; do not resubmit completed jobs.",
   "pipeline_usable_for_candidate_ranking": false,
@@ -122,7 +122,7 @@
     "artifacts/stage2/gc-canary-fa020360/monomer_001_corrected_v2_approval.json": "d12c7e664d8fe832bd9369a8b9db2d2ba8d79c7d8806611a4042037dc5da5f9b",
     "artifacts/stage2/gc-canary-fa020360/monomer_001_live_record.json": "fb1bd252e55124d93052ef99f731caa8a9dbdd89b613ee304ab76e8f1303c32c",
     "artifacts/stage2/gc-canary-fa020360/monomer_001_results.zip": "70ab713de408151c7cdcbedef26d2965fb97752d5ed09d3d8bdfca7bfe4a19bb",
-    "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json": "a9b572f5a864ed9547360c2018fd1af6584180b8a17b85a3627e2c85986fd888",
+    "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json": "4f65de19869d37035bc05eafcc0188127aedcd18d84b763883109a9ce46f5c9a",
     "artifacts/stage2/offline-evaluation/evaluation.json": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a"
   },
   "status": "control_failed_no_candidate_submission"
