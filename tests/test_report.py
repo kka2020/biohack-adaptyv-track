@@ -174,6 +174,34 @@ class ReportTests(unittest.TestCase):
         self.assertIn("Live job submitted: `false`", report)
         self.assertIn("Live provider jobs: 0", report)
 
+    def test_live_baseline_renders_observed_metrics(self):
+        self.write_provisional_roadmap()
+        live_dir = self.audit_dir / "provider_account" / "baseline_corrected"
+        live_dir.mkdir(parents=True)
+        archive = live_dir / "results.zip"
+        archive.write_bytes(b"verified test archive")
+        write_json(
+            live_dir / "provider_live_baseline.json",
+            {
+                "submission": {"stored_job_name": "nonviral-baseline-job"},
+                "terminal_job": {"JobStatus": "Complete"},
+                "timing": {"queue_seconds": 481, "runtime_seconds": 55},
+                "counts": {"provider_compute_jobs": 1, "returned_artifacts": 6},
+                "output_inventory": {
+                    "archive_path": archive.relative_to(self.root).as_posix(),
+                    "archive_sha256": sha256_file(archive),
+                },
+            },
+        )
+
+        report, _ = generate_report(self.root, self.audit_dir)
+
+        self.assertIn("### Live RFdiffusion baseline", report)
+        self.assertIn("nonviral-baseline-job", report)
+        self.assertIn("Observed queue time: **481 seconds**", report)
+        self.assertIn("runtime: **55 seconds**", report)
+        self.assertIn("returned artifacts: **6**", report)
+
     def test_reference_pass_does_not_close_site_or_provider(self):
         write_json(
             self.audit_dir / "provider_preflight.json",

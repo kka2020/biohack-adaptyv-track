@@ -1,6 +1,6 @@
 # Stage 1 decision
 
-Generated: `2026-11-29T04:59:08Z`  
+Generated: `2026-11-29T05:12:16Z`  
 Run: `audit-e293c149206e3e48`
 
 Stage 1 status: **COMPLETE_PROVISIONAL**
@@ -13,7 +13,7 @@ This handoff keeps reference, scientific-site, and provider decisions independen
 |---|---|---|---|
 | Reference audit | **PASS** | [target_audit.json](target_audit.json), [residue_map.tsv](residue_map.tsv) | No residue-mapping blocker; assay conformation remains unresolved. |
 | Site review | **PROVISIONAL_USABLE** | [site_decision_review_hackathon.json](../orchestration/site_decision_review_hackathon.json) | Provisional canary only; scientific caveats remain. Large generation and live provider submission are separately controlled. |
-| Provider preflight | **REJECTED** | [integration_summary.json](provider_account/integration_summary.json) | Unobserved provider pricing, batch semantics, and scale decisions remain unknown. |
+| Provider preflight | **COMPLETE** | [integration_summary.json](provider_account/integration_summary.json) | Unobserved provider pricing, batch semantics, and scale decisions remain unknown. |
 
 ## Reference audit
 
@@ -81,25 +81,32 @@ Historical contract/evidence digest drift and the hermetic-test and sidecar fixe
 - Local unnormalized baseline: task `Binder Design`, nonviral `insulin_target.pdb`, chain `A`, binderLength `70`, numDesigns `1`, verify `false`. [Dry run](provider_rfdiffusion/rfdiffusion_dry_run.json)
 - Account normalization, sample/seed controls, runtime, output inventory, billing, and all live factor semantics remain unknown.
 
+### Live RFdiffusion baseline
+
+- Job `stage1-rfdiffusion-94e2fcedf9` reached **Complete** with 1 compute job, within the approved one-job cap.
+- Observed queue time: **481 seconds**; runtime: **55 seconds**; returned artifacts: **6**. [Live record](provider_account/baseline_corrected/provider_live_baseline.json)
+- The result archive contains a real RFdiffusion PDB, trajectory files, settings, and a finished-design log. [Results](provider_account/baseline_corrected/results.zip)
+- `numDesigns>1`, `verify=true`, sample/seed semantics, and settled billing remain untested or unavailable.
+
 ## Provider preflight
 
-- Execution mode: `account_schema_validation_and_rejected_live_baseline`.
-- Live job submitted: `false`.
-- Account schema validation: pass.
-- Provider estimate for one rfdiffusion design: 600 seconds; estimate only, not observed runtime.
-- Baseline submission attempts: 2; both rejected with no job created.
-- Live provider jobs: 0.
-- Corrected baseline request: approved for one provider job, but not submitted.
-- Observed runtime, outputs, and settled billing: unknown.
+- Execution mode: `observed_live_rfdiffusion_baseline`.
+- Live job submitted: `true`.
+- Terminal status: Complete.
+- Provider compute jobs: 1; within the approved one-job cap.
+- Observed queue time: 481 seconds.
+- Observed runtime: 55 seconds.
+- Returned artifacts: 6.
+- Result validation: Archive and all six member digests pass; real PDB atoms and finished-design marker verified.
+- Settled billing: unknown; weighted-hours data unavailable.
 
 ## Unresolved questions and evidence-freeze handoff
 
 - Which conformation does the purified assay Gc adopt, given that neither deposited structure proves it?
 - What is the assay glycan occupancy, as distinct from deposited glycan annotations?
 - Organiser updates may indicate an N-terminal tag while the older brief says C-terminal; placement requires confirmation.
-- What queue time, runtime, terminal state, and output inventory occur in an accepted baseline job?
-- What settled billing or weighted-hours change occurs in an accepted baseline job?
-- How are numDesigns and verification expanded into provider jobs, outputs, and billed units in accepted runs?
+- What settled billing or weighted-hours change applies to the completed baseline?
+- How are numDesigns greater than one and verify=true expanded into provider jobs, outputs, and billed units?
 - Which supported settings control generation samples and seeds, and how are they counted?
 - Which structural domain contains each decision residue and its same-chain contacts?
 - Does the local site remain accessible and similarly shaped across the available Gc structures under a complete matched comparison?

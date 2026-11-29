@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "approval_id": "VARIANT-VERIFY-001",
+  "approved": true,
+  "variant_id": "verify-true",
+  "normalized_request_digest": "5a61452b122473ba41eab89295d30e1008013a48ae246e17511c167ac09a0761",
+  "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+  "job_name": "stage1-verify-true-94e2fcedf9",
+  "total_cap": {
+    "value": 2,
+    "units": "provider_jobs",
+    "scope": "verify=true variant only, including possible verification fan-out"
+  },
+  "total_cap_all_variants": {
+    "value": 4,
+    "units": "provider_jobs",
+    "scope": "Both approved variants; no samples/seeds or combinations"
+  },
+  "variants_authorized": true,
+  "live_submitted": false
+}

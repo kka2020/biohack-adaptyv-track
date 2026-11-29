@@ -1,0 +1,55 @@
+{
+  "approval_id": "LIVE-BASELINE-CORRECTED-001",
+  "cap": {
+    "scope": "One baseline only; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "created_at": "2026-11-29T04:56:14Z",
+  "estimated_provider_jobs": 1,
+  "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+  "job_name": "stage1-rfdiffusion-94e2fcedf9",
+  "normalized_settings_redacted": {
+    "binderLength": "70",
+    "claude_inference_optimization": "off",
+    "noiseScaleCa": 1,
+    "noiseScaleFrame": 1,
+    "numDesigns": "1",
+    "pdbFile": "<account>/insulin_target.pdb",
+    "targetChains": [
+      "A"
+    ],
+    "task": "Binder Design",
+    "verify": false,
+    "verifySequences": "verify-none"
+  },
+  "request_digest": "c36bacd4aeae0e1a782ffabcf1d859c85681507be23fa0395ddb6233b8825ab2",
+  "revalidate_before_resume": true,
+  "starting_ledger": {
+    "jobs": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": null,
+      "user_count": 0,
+      "users": []
+    },
+    "weighted_hours": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": null,
+      "user_count": 0,
+      "users": []
+    }
+  },
+  "submission_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "approval_id": "VARIANT-NUMDESIGNS-001",
+  "approved": true,
+  "variant_id": "numdesigns-two",
+  "normalized_request_digest": "bf6c24c7bbe2d8858ffc16bfdf534c34ba36fd6540a75da57ef9a9ae5c377ed5",
+  "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+  "job_name": "stage1-numdesigns-two-94e2fcedf9",
+  "total_cap": {
+    "value": 2,
+    "units": "provider_jobs",
+    "scope": "numDesigns=2 variant only"
+  },
+  "total_cap_all_variants": {
+    "value": 4,
+    "units": "provider_jobs",
+    "scope": "Both approved variants; no samples/seeds or combinations"
+  },
+  "variants_authorized": true,
+  "live_submitted": false
+}

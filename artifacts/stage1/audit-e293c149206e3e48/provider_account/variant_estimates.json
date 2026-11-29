@@ -1,0 +1,118 @@
+{
+  "live_submitted": false,
+  "schema_version": 1,
+  "variants": [
+    {
+      "digest": "bf6c24c7bbe2d8858ffc16bfdf534c34ba36fd6540a75da57ef9a9ae5c377ed5",
+      "estimate": {
+        "jobType": "rfdiffusion",
+        "note": "weightedHours (compute-hour cost) is available to Premium users.",
+        "numJobs": 2,
+        "perJobRuntimeHuman": "10 min",
+        "perJobRuntimeSeconds": 600,
+        "tier": "Free"
+      },
+      "estimate_response": {
+        "id": 10,
+        "jsonrpc": "2.0",
+        "result": {
+          "content": [
+            {
+              "text": "{\"jobType\": \"rfdiffusion\", \"numJobs\": 2, \"perJobRuntimeSeconds\": 600, \"perJobRuntimeHuman\": \"10 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}",
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "result": "{\"jobType\": \"rfdiffusion\", \"numJobs\": 2, \"perJobRuntimeSeconds\": 600, \"perJobRuntimeHuman\": \"10 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+          }
+        }
+      },
+      "id": "numdesigns-two",
+      "normalized": {
+        "binderLength": "70",
+        "claude_inference_optimization": "off",
+        "noiseScaleCa": 1,
+        "noiseScaleFrame": 1,
+        "numDesigns": "2",
+        "pdbFile": "<account>/insulin_target.pdb",
+        "targetChains": [
+          "A"
+        ],
+        "task": "Binder Design",
+        "verify": false,
+        "verifySequences": "verify-none"
+      },
+      "request": {
+        "settings": {
+          "binderLength": "70",
+          "numDesigns": "2",
+          "pdbFile": "insulin_target.pdb",
+          "targetChains": [
+            "A"
+          ],
+          "task": "Binder Design",
+          "verify": false
+        },
+        "type": "rfdiffusion"
+      },
+      "status": "validated_corrected"
+    },
+    {
+      "digest": "5a61452b122473ba41eab89295d30e1008013a48ae246e17511c167ac09a0761",
+      "estimate": {
+        "jobType": "rfdiffusion",
+        "note": "weightedHours (compute-hour cost) is available to Premium users.",
+        "numJobs": 1,
+        "perJobRuntimeHuman": "10 min",
+        "perJobRuntimeSeconds": 600,
+        "tier": "Free"
+      },
+      "estimate_response": {
+        "id": 11,
+        "jsonrpc": "2.0",
+        "result": {
+          "content": [
+            {
+              "text": "{\"jobType\": \"rfdiffusion\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 600, \"perJobRuntimeHuman\": \"10 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}",
+              "type": "text"
+            }
+          ],
+          "isError": false,
+          "structuredContent": {
+            "result": "{\"jobType\": \"rfdiffusion\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 600, \"perJobRuntimeHuman\": \"10 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+          }
+        }
+      },
+      "id": "verify-true",
+      "normalized": {
+        "binderLength": "70",
+        "claude_inference_optimization": "off",
+        "noiseScaleCa": 1,
+        "noiseScaleFrame": 1,
+        "numDesigns": "1",
+        "pdbFile": "<account>/insulin_target.pdb",
+        "targetChains": [
+          "A"
+        ],
+        "task": "Binder Design",
+        "verify": true,
+        "verifySequences": "verify-none"
+      },
+      "request": {
+        "settings": {
+          "binderLength": "70",
+          "numDesigns": "1",
+          "pdbFile": "insulin_target.pdb",
+          "targetChains": [
+            "A"
+          ],
+          "task": "Binder Design",
+          "verify": true
+        },
+        "type": "rfdiffusion"
+      },
+      "status": "validated_corrected"
+    }
+  ]
+}

@@ -54,7 +54,14 @@ def terminal_status(row):
 def poll_job(client, job_name, max_seconds=1800, interval=15):
     deadline = time.monotonic() + max_seconds
     while True:
-        row = client.get_job(job_name)
+        for attempt in range(3):
+            try:
+                row = client.get_job(job_name)
+                break
+            except ProviderHTTPError as error:
+                if error.status != 400 or attempt == 2:
+                    raise
+                time.sleep(5)
         status = terminal_status(row)
         if status in {"Complete", "Stopped", "Failed", "Deleted", "AggregationFailed"}:
             return row

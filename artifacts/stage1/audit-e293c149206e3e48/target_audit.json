@@ -10,7 +10,7 @@
     "mode": "global"
   },
   "assay_claims_source": "config/assay_claims.json",
-  "generated_at": "2026-11-29T04:59:03Z",
+  "generated_at": "2026-11-29T05:12:16Z",
   "reference": {
     "accession": "P08668",
     "end": 1105,

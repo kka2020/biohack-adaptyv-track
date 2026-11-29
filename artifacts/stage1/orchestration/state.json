@@ -6,8 +6,19 @@
   "baseline_audit_run_id": "audit-e293c149206e3e48",
   "baseline_tests_passed": 25,
   "cmux_version": "0.65.2",
-  "live_provider_submitted": false,
-  "verification": {"full_tests_passed": 75, "compileall": "pass", "pip_check": "pass", "offline_audit": "pass"},
+  "live_provider_submitted": true,
+  "provider_baseline": {
+    "job_name": "stage1-rfdiffusion-94e2fcedf9",
+    "target": "nonviral_insulin_example",
+    "status": "Complete",
+    "provider_compute_jobs": 1,
+    "queue_seconds": 481,
+    "runtime_seconds": 55,
+    "returned_artifacts": 6,
+    "archive_sha256": "e963b823135d56cbe491389a5b6884f9b81dc591f235639b35fcdc8ac8334aa2",
+    "gc_canary_submitted": false
+  },
+  "verification": {"full_tests_passed": 76, "compileall": "pass", "pip_check": "pass", "offline_audit": "pass"},
   "hackathon": {
     "constitution": ".devin/rules/hackathon_constitution.md",
     "policy": "config/site_decision_policy_hackathon.json",
@@ -27,6 +38,6 @@
     "target": {"status": "provisional_canary_ready", "workspace": "workspace:1000020004", "tests_passed": 12, "target_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6"},
     "site_review": {"status": "done_provisional_usable_not_independent", "workspace": "workspace:1000020005"},
     "domains": {"status": "done_unresolved_caveated", "workspace": "workspace:1000020006"},
-    "provider": {"status": "done_rejected_no_job_created", "workspace": "workspace:1000020003", "tests_passed": 14, "advisor_id": "PROVIDER-RFDIFFUSION-SCHEMA-001"}
+    "provider": {"status": "done_complete_one_nonviral_baseline", "workspace": "workspace:1000020003", "tests_passed": 14, "advisor_id": "PROVIDER-RFDIFFUSION-SCHEMA-001"}
   }
 }

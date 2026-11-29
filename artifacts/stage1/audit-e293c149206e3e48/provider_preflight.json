@@ -1,57 +1,65 @@
 {
   "account_validation": {
-    "reason": "No credential was read and no account-scoped endpoint was called.",
-    "status": "not_attempted"
+    "artifact": "provider_account/account_rfdiffusion_validation.json",
+    "normalization_defect": "/validate-job adds verifyTopK=0; /submit-job rejects it when verifySequences=verify-none. The exact approved correction removed verifyTopK and succeeded.",
+    "status": "observed_valid_after_correction"
+  },
+  "baseline_observation": {
+    "artifact": "provider_account/baseline_corrected/provider_live_baseline.json",
+    "finished_design_minutes": 0.54,
+    "job_id": "stage1-rfdiffusion-94e2fcedf9",
+    "provider_compute_jobs": 1,
+    "queue_seconds": 481,
+    "result_archive": "provider_account/baseline_corrected/results.zip",
+    "result_archive_sha256": "e963b823135d56cbe491389a5b6884f9b81dc591f235639b35fcdc8ac8334aa2",
+    "returned_artifacts": 6,
+    "runtime_seconds": 55,
+    "signed_url_persisted": false,
+    "terminal_status": "Complete"
   },
   "behavior": [
     {
-      "evidence": "public_catalog.tool",
       "id": "public_tool_contract",
       "scope": "public_catalog",
       "status": "observed"
     },
     {
-      "id": "remote_validate_job_contract",
-      "scope": "provider_documentation",
-      "source": "https://app.tamarind.bio/api-docs/validate-job",
-      "status": "documented"
-    },
-    {
       "id": "account_validation",
-      "scope": "live_account",
-      "status": "unknown"
+      "scope": "no_cost_validation_and_normalized_request",
+      "status": "observed"
     },
     {
       "id": "job_lifecycle",
-      "scope": "live_account",
-      "status": "unknown"
-    },
-    {
-      "id": "settled_cost",
-      "scope": "live_account",
-      "status": "unknown"
+      "scope": "live_baseline_terminal_state_and_output_inventory",
+      "status": "observed"
     },
     {
       "id": "numDesigns",
-      "scope": "live_account",
+      "scope": "baseline observed 1 design to 1 job; numDesigns=2 expansion and billing untested",
       "status": "unknown"
     },
     {
       "id": "verification",
-      "scope": "live_account",
+      "scope": "baseline verify=false only; verify=true additional jobs and billing untested",
       "status": "unknown"
     },
     {
       "id": "samples_and_seeds",
-      "scope": "live_account",
+      "scope": "no explicit account-schema controls identified",
+      "status": "unknown"
+    },
+    {
+      "id": "settled_cost",
+      "scope": "ledger endpoints returned no usage rows and terminal job exposed no WeightedHours",
       "status": "unknown"
     },
     {
       "id": "batch_pricing",
-      "scope": "live_account",
+      "scope": "variants not approved or run",
       "status": "unknown"
     }
   ],
+  "credentials_persisted": false,
   "documentation": [
     "https://app.tamarind.bio/api-docs/tools",
     "https://app.tamarind.bio/api-docs/validate-job",
@@ -63,17 +71,38 @@
     "note": "The ESMFold example is a dry-run baseline only. It cannot establish RFdiffusion numDesigns, verification, sample, or seed billing semantics.",
     "source": "https://app.tamarind.bio/api-docs/validate-job"
   },
-  "execution_mode": "public_catalog_dry_run",
-  "generated_at": "2026-11-29T03:33:10Z",
+  "execution_mode": "live_baseline_observed",
+  "failure_observations": [
+    {
+      "approval_id": "LIVE-BASELINE-001",
+      "http_status": 400,
+      "job_created": false
+    },
+    {
+      "approval_id": "LIVE-BASELINE-RETRY-001",
+      "error": "verifyTopK is invalid when verifySequences=verify-none",
+      "http_status": 400,
+      "job_created": false
+    }
+  ],
+  "generated_at": "2026-11-29T05:05:41Z",
   "interpretation_limits": [
     "Public catalog observation is not account-scoped validation or a live compute result.",
     "Mock failures test client behavior only and never establish provider failure rates or billing.",
     "No baseline cost, batch pricing, runtime, output inventory, or ledger delta was observed."
   ],
-  "live_job_submitted": false,
+  "live_job_submitted": true,
   "live_submission": {
-    "approved": false,
-    "spend_cap": null
+    "approval_id": "LIVE-BASELINE-CORRECTED-001",
+    "automatic_retries": 0,
+    "cap": {
+      "scope": "One baseline only; no variants",
+      "units": "provider_jobs",
+      "value": 1
+    },
+    "cap_status": "within_cap",
+    "submission_attempts": 1,
+    "variants_submitted": 0
   },
   "local_validation": {
     "checks": [
@@ -129,6 +158,9 @@
     }
   ],
   "provider": "tamarind",
+  "provider_job_ids": [
+    "stage1-rfdiffusion-94e2fcedf9"
+  ],
   "public_catalog": {
     "catalog_count": 1,
     "retrieved_at": "2026-11-29T03:33:10Z",
@@ -153,23 +185,8 @@
   },
   "questions": [
     {
-      "id": "account_validation",
-      "question": "Does account-scoped /validate-job accept the normalized request, and which defaults does it add?",
-      "status": "unknown"
-    },
-    {
-      "id": "job_lifecycle",
-      "question": "What queue time, runtime, terminal status, and output inventory are observed for a live baseline?",
-      "status": "unknown"
-    },
-    {
-      "id": "settled_cost",
-      "question": "What settled job-level WeightedHours or account ledger delta is observed for the baseline?",
-      "status": "unknown"
-    },
-    {
       "id": "numDesigns",
-      "question": "Does RFdiffusion numDesigns expand into one provider job or multiple billed jobs?",
+      "question": "Does numDesigns=2 create two compute jobs and how are artifacts/billed units counted?",
       "status": "unknown"
     },
     {
@@ -179,12 +196,17 @@
     },
     {
       "id": "samples_and_seeds",
-      "question": "How are samples and seeds counted as requests, provider jobs, outputs, and billed units?",
+      "question": "How are samples and seeds counted as requests, provider jobs, outputs and billed units?",
+      "status": "unknown"
+    },
+    {
+      "id": "settled_cost",
+      "question": "What settled WeightedHours or account ledger delta applies to the baseline?",
       "status": "unknown"
     },
     {
       "id": "batch_pricing",
-      "question": "How does billing change when exactly one design, verification, sample, or seed parameter is varied?",
+      "question": "How does billing change when exactly one design, verification, sample or seed parameter is varied?",
       "status": "unknown"
     }
   ],
@@ -198,12 +220,14 @@
   },
   "run_id": "audit-e293c149206e3e48",
   "schema_version": 1,
-  "status": "dry_run",
+  "status": "observed_partial",
   "summary": {
-    "live_provider_jobs": 0,
-    "local_payload_validation": "pass; required settings only",
-    "public_catalog_tool": "esmfold observed in the unauthenticated catalog",
-    "rf_diffusion_batch_semantics": "unknown; the nonviral ESMFold example cannot establish them",
-    "settled_cost": "unknown"
+    "baseline_queue_seconds": 481,
+    "baseline_runtime_seconds": 55,
+    "baseline_terminal_status": "Complete",
+    "live_provider_jobs": 1,
+    "returned_artifacts": 6,
+    "rf_diffusion_batch_semantics": "partially observed; numDesigns=1 and verify=false only",
+    "settled_cost": "unknown; no usage rows or job WeightedHours were returned"
   }
 }

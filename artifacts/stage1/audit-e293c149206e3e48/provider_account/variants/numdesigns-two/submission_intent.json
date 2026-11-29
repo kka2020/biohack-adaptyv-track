@@ -1,0 +1,68 @@
+{
+  "approval_id": "VARIANT-NUMDESIGNS-001",
+  "cap": {
+    "scope": "numDesigns=2 variant only",
+    "units": "provider_jobs",
+    "value": 2
+  },
+  "created_at": "2026-11-29T05:15:11Z",
+  "estimated_provider_jobs": 2,
+  "job_name": "stage1-numdesigns-two-94e2fcedf9",
+  "normalized_settings_redacted": {
+    "binderLength": "70",
+    "claude_inference_optimization": "off",
+    "noiseScaleCa": 1,
+    "noiseScaleFrame": 1,
+    "numDesigns": "2",
+    "pdbFile": "<account>/insulin_target.pdb",
+    "targetChains": [
+      "A"
+    ],
+    "task": "Binder Design",
+    "verify": false,
+    "verifySequences": "verify-none"
+  },
+  "request_digest": "bf6c24c7bbe2d8858ffc16bfdf534c34ba36fd6540a75da57ef9a9ae5c377ed5",
+  "starting_ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 05:10:46.828025Z#9e5e03eea3d0",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 1,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "rfdiffusion": 1
+          },
+          "total": 1
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 05:10:46.828025Z#9e5e03eea3d0",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.05,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "rfdiffusion": 0.05
+          },
+          "total": 0.05
+        }
+      ]
+    }
+  },
+  "submission_attempts": 1,
+  "variant_id": "numdesigns-two"
+}

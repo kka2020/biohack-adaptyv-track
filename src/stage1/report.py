@@ -63,12 +63,19 @@ def load_roadmap_extension(root, audit_dir):
     contacts_path = root / decision["provenance"]["a5_contacts"]["path"]
     verify_declared_digest(decision["provenance"]["a5_contacts"], contacts_path, "A5 contacts")
     rfdiff_path = audit_dir / "provider_rfdiffusion" / "rfdiffusion_dry_run.json"
+    live_path = audit_dir / "provider_account" / "baseline_corrected" / "provider_live_baseline.json"
+    live = read_json(live_path) if live_path.exists() else None
+    if live:
+        archive = root / live["output_inventory"]["archive_path"]
+        if sha256_file(archive) != live["output_inventory"]["archive_sha256"]:
+            raise Stage1Error(f"Digest mismatch for live result archive: {archive}")
     domain_path = root / "config" / "gc_domain_assignments.json"
     return {
         "decision": decision,
         "metrics": read_json(metrics_path),
         "target": target,
         "rfdiff": read_json(rfdiff_path) if rfdiff_path.exists() else None,
+        "live": live,
         "domains": read_json(domain_path) if domain_path.exists() else None,
         "reconciliation": (root / "artifacts" / "stage1" / "orchestration" / "provenance_reconciliation.json").exists(),
         "coordinate_audit": (audit_dir / "coordinate_sequence_audit.json").exists(),
@@ -172,6 +179,21 @@ def render_roadmap_extension(extension):
                 f"- Status: `{rfdiff['status']}`; live_submitted={str(rfdiff['live_submitted']).lower()}; account-scoped routes called={str(rfdiff['account_and_live_behavior']['account_scoped_routes_called']).lower()}.",
                 f"- Local unnormalized baseline: task `{settings['task']}`, nonviral `{settings['pdbFile']}`, chain `{settings['targetChains'][0]}`, binderLength `{settings['binderLength']}`, numDesigns `{settings['numDesigns']}`, verify `{str(settings['verify']).lower()}`. [Dry run](provider_rfdiffusion/rfdiffusion_dry_run.json)",
                 "- Account normalization, sample/seed controls, runtime, output inventory, billing, and all live factor semantics remain unknown.",
+                "",
+            ]
+        )
+    live = extension.get("live")
+    if live:
+        timing = live["timing"]
+        counts = live["counts"]
+        lines.extend(
+            [
+                "### Live RFdiffusion baseline",
+                "",
+                f"- Job `{live['submission']['stored_job_name']}` reached **{live['terminal_job']['JobStatus']}** with {counts['provider_compute_jobs']} compute job, within the approved one-job cap.",
+                f"- Observed queue time: **{timing['queue_seconds']} seconds**; runtime: **{timing['runtime_seconds']} seconds**; returned artifacts: **{counts['returned_artifacts']}**. [Live record](provider_account/baseline_corrected/provider_live_baseline.json)",
+                "- The result archive contains a real RFdiffusion PDB, trajectory files, settings, and a finished-design log. [Results](provider_account/baseline_corrected/results.zip)",
+                "- `numDesigns>1`, `verify=true`, sample/seed semantics, and settled billing remain untested or unavailable.",
                 "",
             ]
         )
