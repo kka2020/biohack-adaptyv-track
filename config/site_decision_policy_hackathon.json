@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "policy_id": "stage1-hackathon-provisional-2026-11-29T04-56-31Z",
+  "created_utc": "2026-11-29T04:56:31Z",
+  "status": "frozen",
+  "policy_mode": "hackathon_provisional",
+  "origin": {
+    "type": "post_hoc_hackathon_scope_change",
+    "reason": "The hackathon requires useful exploratory evidence under a short deadline. Unresolved scientific questions are recorded as caveats rather than treated as automatic canary blockers.",
+    "constitution_path": ".devin/rules/hackathon_constitution.md",
+    "pre_registered_before_metrics_review": false
+  },
+  "supersedes": {
+    "policy_id": "stage1-site-decision-3ff02b71-82ab-49bb-bcd6-b256b9ffacb1",
+    "path": "config/site_decision_policy.json",
+    "sha256": "73a1959d459861817fc084bd1ad2ed3e866c9491cc572285d7bf8c1172b239ca"
+  },
+  "scope": {
+    "purpose": "Permit one small, explicitly provisional computational canary using existing real structural evidence while preserving every scientific caveat.",
+    "evidence_status": "computed_provisional",
+    "site_certification": false,
+    "experimental_validation": false,
+    "large_generation_blocked": true,
+    "live_provider_authorization": "Separate approval of the normalized request, input digest, and total spend cap is required."
+  },
+  "reference_and_structural_context": {
+    "required_risk_register": {
+      "expected_soluble_monomer": "The expected assay construct is a soluble monomer, but its atomic conformation is unknown.",
+      "assay_conformation": "unknown",
+      "N280_glycan": {
+        "uniprot_position": 928,
+        "gc_position": 280,
+        "expected_residue": "N",
+        "assay_occupancy": "unknown",
+        "rule": "Deposited non-occlusion does not establish assay glycan occupancy, glycan size, or glycan reach."
+      },
+      "his_tag_placement": "unconfirmed",
+      "A5_stabilisation": "Geometry observed in 5LJY may depend on A5; removing A5 does not prove that the same geometry persists in the assay target.",
+      "3D8_evidence": "Peptide mapping and alanine scanning are not an observed atomic 3D8 contact footprint.",
+      "A5_3G1_evidence": "The artifacts contain an observed A5 complex but no observed 3G1 footprint or proof of A5/3G1 equivalence."
+    }
+  },
+  "candidate_sites": {
+    "3D8": {
+      "decision_region": {
+        "id": "3D8_full_mapped_peptide",
+        "gc_range_inclusive": [234, 248],
+        "uniprot_range_inclusive": [882, 896],
+        "evidence_claim_id": "3D8_mapped_peptide"
+      },
+      "provisional_selection_allowed": true
+    },
+    "A5_3G1": {
+      "mandatory_disorder_risk_statement": "A5/3G1 remains secondary with unresolved disorder and conformational risk: 5LJY is A5-stabilised, so antibody-associated ordering, geometry after A5 removal, and correspondence to the unknown assay monomer are not established."
+    }
+  },
+  "provisional_canary_requirements": {
+    "target": "Passing target audit, digest-verified cleaned target, and verified one-to-one residue mappings.",
+    "hotspot_count_inclusive": [3, 6],
+    "same_site_and_connected_patch": true,
+    "required_identity": "Every hotspot must include its PDB, model, entity, archive, author, insertion-code, Gc, and UniProt identifiers and must resolve uniquely in the cleaned target.",
+    "required_coordinates": "Observed, backbone-ordered, and fully modeled coordinates are required for every selected hotspot.",
+    "required_exposure_evidence": "Reuse the existing passing exposure result for every selected residue; an explicit exposure failure is not eligible.",
+    "required_glycan_evidence": "No deposited glycan occlusion at the declared cutoff; unknown assay occupancy remains a caveat.",
+    "caveat_ledger_required": true,
+    "not_required_before_canary": [
+      "A complete residue-level domain map",
+      "A complete matched 5LJZ CAR convergence comparison",
+      "Proof of the assay conformation or geometry after A5 removal",
+      "Multiple prediction seeds or a second structure predictor",
+      "Experimental binding or neutralisation evidence"
+    ]
+  },
+  "primary_secondary_and_run_decision": {
+    "decision_matrix": [
+      {
+        "3D8": "unresolved",
+        "A5_3G1": "unresolved",
+        "primary": null,
+        "secondary": "A5_3G1",
+        "run_scope": "canary_only",
+        "required_action": "Use one documented provisional 3-6 residue set for a small canary if all concrete identity, coordinate, exposure, glycan, digest, and caveat-ledger checks pass. Do not certify either site. Large generation and live provider submission remain separately controlled."
+      }
+    ],
+    "canary_only_definition": "Canary-only authorizes exploratory computation with a provisional site hypothesis. It is not site validation and does not waive target, residue, coordinate, or provider-spend controls.",
+    "large_generation_rule": "Large generation remains blocked."
+  },
+  "required_application_record": {
+    "evidence_and_provenance": "Record the successor policy, all source and target digests, existing metrics, reviewer identity and independence limitations, and the post-hoc policy-change rationale.",
+    "decision": "Keep both scientific site outcomes unresolved; record provisional_usable separately and select only one provisional canary set.",
+    "caveats": "Record incomplete domain assignments, the incomplete matched alternate-structure comparison, A5 stabilisation, non-atomic 3D8 evidence, unknown assay conformation, unknown N280 occupancy, and unconfirmed tag placement in plain language.",
+    "provider": "Report provider state independently. Never treat a dry run or target readiness as live-provider authorization."
+  }
+}

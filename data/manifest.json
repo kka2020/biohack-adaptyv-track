@@ -1,0 +1,112 @@
+{
+  "current": {
+    "5LJY": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9",
+    "5LJZ": "01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595",
+    "P08668": "ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980"
+  },
+  "schema_version": 1,
+  "snapshots": [
+    {
+      "bytes": 946608,
+      "kind": "mmcif",
+      "last_retrieved_at": "2026-11-29T03:32:37Z",
+      "path": "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif",
+      "retrievals": [
+        {
+          "final_url": "https://files.rcsb.org/download/5LJY.cif",
+          "headers": {
+            "content-type": "chemical/x-cif",
+            "etag": "W/\"1cba10353010e952126618bd44b9b441-identity\"",
+            "last-modified": "Sat, 29 Aug 2026 13:05:24 GMT"
+          },
+          "http_status": 200,
+          "retrieved_at": "2026-11-29T03:24:11Z",
+          "source_url": "https://files.rcsb.org/download/5LJY.cif"
+        },
+        {
+          "final_url": "https://files.rcsb.org/download/5LJY.cif",
+          "headers": {
+            "content-type": "chemical/x-cif",
+            "etag": "W/\"1cba10353010e952126618bd44b9b441-identity\"",
+            "last-modified": "Sat, 29 Aug 2026 13:05:24 GMT"
+          },
+          "http_status": 200,
+          "retrieved_at": "2026-11-29T03:32:37Z",
+          "source_url": "https://files.rcsb.org/download/5LJY.cif"
+        }
+      ],
+      "retrieved_at": "2026-11-29T03:24:11Z",
+      "revision_or_release": "W/\"1cba10353010e952126618bd44b9b441-identity\"",
+      "sha256": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9",
+      "source_id": "5LJY"
+    },
+    {
+      "bytes": 761238,
+      "kind": "mmcif",
+      "last_retrieved_at": "2026-11-29T03:32:37Z",
+      "path": "data/snapshots/5LJZ/01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595-5LJZ.cif",
+      "retrievals": [
+        {
+          "final_url": "https://files.rcsb.org/download/5LJZ.cif",
+          "headers": {
+            "content-type": "chemical/x-cif",
+            "etag": "W/\"ce6a5e83b5cd74675a4a5395e679bfef-identity\"",
+            "last-modified": "Thu, 25 Sep 2025 17:22:31 GMT"
+          },
+          "http_status": 200,
+          "retrieved_at": "2026-11-29T03:24:11Z",
+          "source_url": "https://files.rcsb.org/download/5LJZ.cif"
+        },
+        {
+          "final_url": "https://files.rcsb.org/download/5LJZ.cif",
+          "headers": {
+            "content-type": "chemical/x-cif",
+            "etag": "W/\"ce6a5e83b5cd74675a4a5395e679bfef-identity\"",
+            "last-modified": "Thu, 25 Sep 2025 17:22:31 GMT"
+          },
+          "http_status": 200,
+          "retrieved_at": "2026-11-29T03:32:37Z",
+          "source_url": "https://files.rcsb.org/download/5LJZ.cif"
+        }
+      ],
+      "retrieved_at": "2026-11-29T03:24:11Z",
+      "revision_or_release": "W/\"ce6a5e83b5cd74675a4a5395e679bfef-identity\"",
+      "sha256": "01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595",
+      "source_id": "5LJZ"
+    },
+    {
+      "bytes": 1256,
+      "kind": "fasta",
+      "last_retrieved_at": "2026-11-29T03:32:36Z",
+      "path": "data/snapshots/P08668/ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980-P08668.fasta",
+      "retrievals": [
+        {
+          "final_url": "https://rest.uniprot.org/uniprotkb/P08668.fasta",
+          "headers": {
+            "content-type": "text/plain;format=fasta",
+            "x-uniprot-release": "2026_04",
+            "x-uniprot-release-date": "04-November-2026"
+          },
+          "http_status": 200,
+          "retrieved_at": "2026-11-29T03:24:10Z",
+          "source_url": "https://rest.uniprot.org/uniprotkb/P08668.fasta"
+        },
+        {
+          "final_url": "https://rest.uniprot.org/uniprotkb/P08668.fasta",
+          "headers": {
+            "content-type": "text/plain;format=fasta",
+            "x-uniprot-release": "2026_04",
+            "x-uniprot-release-date": "04-November-2026"
+          },
+          "http_status": 200,
+          "retrieved_at": "2026-11-29T03:32:36Z",
+          "source_url": "https://rest.uniprot.org/uniprotkb/P08668.fasta"
+        }
+      ],
+      "retrieved_at": "2026-11-29T03:24:10Z",
+      "revision_or_release": "2026_04",
+      "sha256": "ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980",
+      "source_id": "P08668"
+    }
+  ]
+}

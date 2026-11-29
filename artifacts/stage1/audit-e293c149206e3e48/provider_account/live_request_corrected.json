@@ -1,0 +1,39 @@
+{
+  "correction": {
+    "normalized_default_value": 0,
+    "reason": "Provider submit-job rejects verifyTopK when verifySequences is verify-none, although validate-job adds it as a default",
+    "removed_field": "verifyTopK"
+  },
+  "estimate": {
+    "numJobs": 1,
+    "perJobRuntimeHuman": "10 min",
+    "perJobRuntimeSeconds": 600,
+    "tier": "Free",
+    "weightedHours": "unavailable_to_free_users"
+  },
+  "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+  "job_name": "stage1-rfdiffusion-94e2fcedf9",
+  "live_submitted": false,
+  "normalized_request_digest": "c36bacd4aeae0e1a782ffabcf1d859c85681507be23fa0395ddb6233b8825ab2",
+  "normalized_settings_redacted": {
+    "binderLength": "70",
+    "claude_inference_optimization": "off",
+    "noiseScaleCa": 1,
+    "noiseScaleFrame": 1,
+    "numDesigns": "1",
+    "pdbFile": "<account>/insulin_target.pdb",
+    "targetChains": [
+      "A"
+    ],
+    "task": "Binder Design",
+    "verify": false,
+    "verifySequences": "verify-none"
+  },
+  "proposed_total_cap": {
+    "scope": "corrected baseline only; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "request_type": "rfdiffusion",
+  "schema_version": 1
+}

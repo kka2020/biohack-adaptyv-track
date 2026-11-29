@@ -1,0 +1,35 @@
+{
+  "estimate": {
+    "numJobs": 1,
+    "perJobRuntimeHuman": "10 min",
+    "perJobRuntimeSeconds": 600,
+    "tier": "Free",
+    "weightedHours": "unavailable_to_free_users"
+  },
+  "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+  "job_name": "stage1-rfdiffusion-94e2fcedf9",
+  "live_submitted": false,
+  "normalized_request_digest": "b88ec2342f561c45d42d2b569d22381a2939135fdf756e68276a185412023667",
+  "normalized_settings_redacted": {
+    "binderLength": "70",
+    "claude_inference_optimization": "off",
+    "noiseScaleCa": 1,
+    "noiseScaleFrame": 1,
+    "numDesigns": "1",
+    "pdbFile": "<account>/insulin_target.pdb",
+    "targetChains": [
+      "A"
+    ],
+    "task": "Binder Design",
+    "verify": false,
+    "verifySequences": "verify-none",
+    "verifyTopK": 0
+  },
+  "proposed_total_cap": {
+    "scope": "baseline only; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "request_type": "rfdiffusion",
+  "schema_version": 1
+}

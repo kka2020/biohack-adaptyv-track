@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "site_review": {
+    "status": "open",
+    "decision": null,
+    "reason": "No separate scientific site review has been recorded; Stage 1 does not select hotspots."
+  },
+  "claims": [
+    {
+      "id": "5LJY_interpretation",
+      "evidence_type": "published_structural_interpretation",
+      "statement": "5LJY is an A5-stabilised extended intermediate, not genuine pre-fusion Gc or a proven match to the assay conformation.",
+      "sources": ["PMID:27783711", "PMID:32937107"],
+      "pdb_ids": ["5LJY"]
+    },
+    {
+      "id": "5LJZ_interpretation",
+      "evidence_type": "published_structural_interpretation",
+      "statement": "5LJZ is a W115H mutant acidic-pH post-fusion trimer used only for local comparison.",
+      "sources": ["PMID:27783711"],
+      "pdb_ids": ["5LJZ"]
+    },
+    {
+      "id": "A5_complex",
+      "evidence_type": "experimentally_observed_antibody_complex",
+      "statement": "The 5LJY complex provides experimentally observed A5 binding geometry; it is distinct from peptide mapping.",
+      "sources": ["PMID:27783711"],
+      "pdb_ids": ["5LJY"],
+      "observed_atomic_contact_map": true
+    },
+    {
+      "id": "3D8_mapped_peptide",
+      "evidence_type": "peptide_mapping",
+      "statement": "The mapped 3D8 peptide is not an observed atomic antibody contact footprint.",
+      "sources": ["PMID:22933664"],
+      "observed_atomic_contact_map": false,
+      "ranges": [
+        {
+          "reference": "P08668",
+          "start": 882,
+          "end": 896,
+          "gc_start": 234,
+          "gc_end": 248,
+          "expected_sequence": "GFLCPEFPGSFRKKC"
+        }
+      ]
+    },
+    {
+      "id": "3D8_i_strand",
+      "evidence_type": "published_structural_review",
+      "statement": "The shorter i-strand region is related to, but not interchangeable with, the full mapped peptide.",
+      "sources": ["PMID:27783711"],
+      "observed_atomic_contact_map": false,
+      "ranges": [
+        {
+          "reference": "P08668",
+          "start": 890,
+          "end": 896,
+          "gc_start": 242,
+          "gc_end": 248,
+          "expected_sequence": "GSFRKKC"
+        }
+      ]
+    },
+    {
+      "id": "3D8_key_residues",
+      "evidence_type": "alanine_scanning",
+      "statement": "Reported important residues are evidence from peptide/alanine scanning, not an observed contact map.",
+      "sources": ["PMID:22933664"],
+      "observed_atomic_contact_map": false,
+      "positions": [
+        {"reference": "P08668", "uniprot_position": 885, "gc_position": 237, "expected_residue": "C"},
+        {"reference": "P08668", "uniprot_position": 893, "gc_position": 245, "expected_residue": "R"},
+        {"reference": "P08668", "uniprot_position": 894, "gc_position": 246, "expected_residue": "K"},
+        {"reference": "P08668", "uniprot_position": 895, "gc_position": 247, "expected_residue": "K"},
+        {"reference": "P08668", "uniprot_position": 896, "gc_position": 248, "expected_residue": "C"}
+      ]
+    },
+    {
+      "id": "N280_glycosylation",
+      "evidence_type": "published_glycosylation_site",
+      "statement": "Gc N280 is a published N-linked glycosylation site; neither deposited records nor this claim establish assay glycan occupancy.",
+      "sources": ["PMID:27783711"],
+      "assay_occupancy": "unknown",
+      "positions": [
+        {"reference": "P08668", "uniprot_position": 928, "gc_position": 280, "expected_residue": "N"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "reference": {
+    "accession": "P08668",
+    "start": 649,
+    "end": 1105,
+    "expected_length": 457
+  },
+  "sources": {
+    "P08668": {
+      "kind": "fasta",
+      "url": "https://rest.uniprot.org/uniprotkb/P08668.fasta",
+      "filename": "P08668.fasta"
+    },
+    "5LJY": {
+      "kind": "mmcif",
+      "url": "https://files.rcsb.org/download/5LJY.cif",
+      "filename": "5LJY.cif"
+    },
+    "5LJZ": {
+      "kind": "mmcif",
+      "url": "https://files.rcsb.org/download/5LJZ.cif",
+      "filename": "5LJZ.cif"
+    }
+  }
+}

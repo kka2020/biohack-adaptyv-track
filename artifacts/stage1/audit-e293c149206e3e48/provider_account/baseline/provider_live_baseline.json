@@ -1,0 +1,90 @@
+{
+  "approval_id": "LIVE-BASELINE-001",
+  "cap": {
+    "scope": "One baseline only; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "ending_ledger": {
+    "jobs": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": null,
+      "user_count": 0,
+      "users": []
+    },
+    "weighted_hours": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": null,
+      "user_count": 0,
+      "users": []
+    }
+  },
+  "generated_at": "2026-11-29T04:54:44Z",
+  "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+  "live_submitted": false,
+  "normalized_settings_redacted": {
+    "binderLength": "70",
+    "claude_inference_optimization": "off",
+    "noiseScaleCa": 1,
+    "noiseScaleFrame": 1,
+    "numDesigns": "1",
+    "pdbFile": "<account>/insulin_target.pdb",
+    "targetChains": [
+      "A"
+    ],
+    "task": "Binder Design",
+    "verify": false,
+    "verifySequences": "verify-none",
+    "verifyTopK": 0
+  },
+  "request_digest": "b88ec2342f561c45d42d2b569d22381a2939135fdf756e68276a185412023667",
+  "run_id": "audit-e293c149206e3e48",
+  "schema_version": 1,
+  "starting_ledger": {
+    "jobs": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": null,
+      "user_count": 0,
+      "users": []
+    },
+    "weighted_hours": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": null,
+      "user_count": 0,
+      "users": []
+    }
+  },
+  "submission": {
+    "automatic_retries": 0,
+    "http_status": 400,
+    "job_name": "stage1-rfdiffusion-94e2fcedf9",
+    "live_submitted": false,
+    "status": "rejected",
+    "submission_attempts": 1
+  },
+  "variants_submitted": 0
+}

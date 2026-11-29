@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "site_decision": "artifacts/stage1/orchestration/site_decision_review_hackathon.json",
+  "patch_metrics": "artifacts/stage1/audit-e293c149206e3e48/structure_release/patch_metrics.json",
+  "evaluation_target": "artifacts/stage1/audit-e293c149206e3e48/evaluation_final/target_5LJY_gc.pdb",
+  "target_config": "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_config.json"
+}

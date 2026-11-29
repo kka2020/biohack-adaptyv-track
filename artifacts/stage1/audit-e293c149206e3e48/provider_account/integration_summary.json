@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "run_id": "audit-e293c149206e3e48",
+  "generated_at": "2026-11-29T04:58:25Z",
+  "status": "rejected",
+  "execution_mode": "account_schema_validation_and_rejected_live_baseline",
+  "live_job_submitted": false,
+  "live_submitted": false,
+  "summary": {
+    "Account schema validation": "pass",
+    "Provider estimate for one RFdiffusion design": "600 seconds; estimate only, not observed runtime",
+    "Baseline submission attempts": "2; both rejected with no job created",
+    "Live provider jobs": 0,
+    "Corrected baseline request": "approved for one provider job, but not submitted",
+    "Observed runtime, outputs, and settled billing": "unknown"
+  },
+  "corrected_request": {
+    "normalized_request_digest": "c36bacd4aeae0e1a782ffabcf1d859c85681507be23fa0395ddb6233b8825ab2",
+    "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+    "approval_id": "LIVE-BASELINE-CORRECTED-001",
+    "approved": true,
+    "live_submitted": false,
+    "cap": {
+      "value": 1,
+      "units": "provider_jobs",
+      "scope": "One corrected nonviral baseline only; no variants and no Gc canary"
+    }
+  },
+  "questions": [
+    {
+      "id": "observed_lifecycle",
+      "status": "unknown",
+      "question": "What queue time, runtime, terminal state, and output inventory occur in an accepted baseline job?"
+    },
+    {
+      "id": "settled_billing",
+      "status": "unknown",
+      "question": "What settled billing or weighted-hours change occurs in an accepted baseline job?"
+    },
+    {
+      "id": "design_and_verification_fanout",
+      "status": "unknown",
+      "question": "How are numDesigns and verification expanded into provider jobs, outputs, and billed units in accepted runs?"
+    },
+    {
+      "id": "sample_seed_controls",
+      "status": "unknown",
+      "question": "Which supported settings control generation samples and seeds, and how are they counted?"
+    }
+  ],
+  "evidence": {
+    "account_validation": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/provider_account/account_rfdiffusion_validation.json",
+      "sha256": "9c476d0cfd7c1461d292c3b22c1170b784bf369d4d11454f66d462a0d8424cf1"
+    },
+    "first_rejected_baseline": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/provider_account/baseline/provider_live_baseline.json",
+      "sha256": "6b45d1a377f825ce0d5684485b11e926759048057cc76693231e0779a74235b3"
+    },
+    "second_rejected_baseline": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/provider_account/baseline_retry/provider_live_baseline.json",
+      "sha256": "5503367e23c7db9e88a6b1788c253df4664ae40c01ebe91af6d7e5bf66de6b8f"
+    },
+    "corrected_unsubmitted_request": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/provider_account/live_request_corrected.json",
+      "sha256": "4dd6e0304953f378dfc1ed0b9dbef3c2d22627fd12f65e10d4b4bacfe40b99f8"
+    },
+    "corrected_baseline_approval": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/provider_account/live_approval.json",
+      "sha256": "044f493f21b817633b07c1fa829458f76c174662a75f2e7bcdfa8073c09b2b37"
+    }
+  },
+  "integration_note": "This record consolidates existing provider artifacts only. No new job, retry, upload, or account action was performed. The corrected baseline approval does not authorize a Gc canary or any additional provider job."
+}

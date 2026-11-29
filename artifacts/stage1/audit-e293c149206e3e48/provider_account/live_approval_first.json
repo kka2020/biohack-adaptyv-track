@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "approval_id": "LIVE-BASELINE-001",
+  "approved": true,
+  "normalized_request_digest": "b88ec2342f561c45d42d2b569d22381a2939135fdf756e68276a185412023667",
+  "input_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+  "job_name": "stage1-rfdiffusion-94e2fcedf9",
+  "total_cap": {
+    "value": 1,
+    "units": "provider_jobs",
+    "scope": "One baseline only; no variants"
+  },
+  "variants_authorized": false,
+  "live_submitted": false
+}

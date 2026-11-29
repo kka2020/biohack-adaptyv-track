@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "tamarind": {
+      "source": "K-Dense-AI/scientific-agent-skills",
+      "commit": "c21d13b3cc2894680229ba9959a53281acb9200e",
+      "sourceType": "github",
+      "skillPath": "skills/tamarind/SKILL.md",
+      "computedHash": "af59638b24974be30933bcc4d810701724c54ace3cd21df1cef06817c69f54bf"
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "status": "unresolved",
+  "retrieval_date": "2026-11-29",
+  "target": {
+    "virus": "Hantaan virus strain 76-118",
+    "protein": "Gc",
+    "pdb_ids": [
+      "5LJY",
+      "5LJZ"
+    ],
+    "pdb_chain": "A",
+    "reference_defined_construct": {
+      "gc_start": 1,
+      "gc_end": 457,
+      "uniprot_accession": "P08668",
+      "uniprot_start": 649,
+      "uniprot_end": 1105,
+      "ranges_are_inclusive": true,
+      "uniprot_equals_gc_plus": 648
+    },
+    "sequence_caveat": "5LJZ is the deposited W115H Gc mutant (Gc 115, P08668 763); its reference alignment still spans Gc 1-457 and P08668 649-1105."
+  },
+  "complete_assignment": null,
+  "status_reason": "The primary Hantaan paper and the deposited records do not provide a defensible residue-level assignment for every residue 1-457. Exact evidence is available for selected domain II loops, the domain I/III linker, and isolated N-tail and domain III residues, but not for complete domain I, domain II, domain III, N-tail, or stem boundaries. No missing interval was filled from class-II topology, secondary structure, antibody patches, computed metrics, or another hantavirus numbering system.",
+  "numbering_evidence": [
+    {
+      "source_id": "pdb_5ljy",
+      "location": "5LJY mmCIF _struct_ref_seq, align_id 1",
+      "evidence_excerpt": "1 1 5LJY A 1 ? 457 ? P08668 649 ? 1105 ? 1 457",
+      "supports": "Direct deposited alignment of 5LJY chain A Gc 1-457 to UniProt P08668 649-1105."
+    },
+    {
+      "source_id": "pdb_5ljz",
+      "location": "5LJZ mmCIF _struct_ref_seq and _struct_ref_seq_dif",
+      "evidence_excerpt": "_struct_ref_seq.seq_align_beg 1; _struct_ref_seq.seq_align_end 457; _struct_ref_seq.pdbx_db_accession P08668; _struct_ref_seq.db_align_beg 649; _struct_ref_seq.db_align_end 1105. The sequence-difference record lists HIS at auth residue 115 versus UNP P08668 TRP 763 (conflict).",
+      "supports": "The same numbering alignment applies to 5LJZ, with the W115H mutation explicitly recorded."
+    },
+    {
+      "source_id": "uniprot_p08668",
+      "location": "UniProt P08668 flat-file FEATURES",
+      "evidence_excerpt": "FT   CHAIN           649..1135\nFT   TOPO_DOM        649..1105\nFT   TRANSMEM        1106..1126",
+      "supports": "P08668 identifies the Gc chain and the 649-1105 lumenal/ectodomain interval. TOPO_DOM is topological annotation, not a domain I/II/III residue assignment."
+    }
+  ],
+  "partial_facts": [
+    {
+      "fact_id": "hntv_domain_ii_disordered_tip_loops",
+      "label": "domain_II_tip",
+      "assignment_scope": "Two explicitly identified discontinuous loops only; these are not complete domain II boundaries.",
+      "discontinuous": true,
+      "gc_ranges": [
+        {
+          "start": 84,
+          "end": 91
+        },
+        {
+          "start": 108,
+          "end": 132
+        }
+      ],
+      "uniprot_ranges": [
+        {
+          "start": 732,
+          "end": 739
+        },
+        {
+          "start": 756,
+          "end": 780
+        }
+      ],
+      "source_id": "guardado_calvo_2016",
+      "location": "Results, 'The hantavirus Gc ectodomain is monomeric in solution'; Fig 1A-B",
+      "evidence_excerpt": "The final electron density map was clear for amino acids (aa) 16–414 of rGc (out of residues 1–457 in the intact Gc ectodomain, Fig 1A), with internal breaks at loops 84–91 and 108–132 (Fig 1B). These disordered segments map to the tip of domain II, at the membrane interacting region, as discussed below.",
+      "numbering_application": "The excerpt is directly in intact Hantaan rGc numbering. UniProt ranges use the deposited 1-457 to 649-1105 alignment, not an inferred domain offset."
+    },
+    {
+      "fact_id": "hntv_domain_ii_architecture",
+      "label": "domain_II",
+      "assignment_scope": "Architecture only; exact Hantaan residue ranges of the two excursions are not stated in the primary text.",
+      "discontinuous": true,
+      "gc_ranges": null,
+      "uniprot_ranges": null,
+      "source_id": "guardado_calvo_2016",
+      "location": "Results, 'Hantavirus Gc has a typical class II fold'; Fig 1B and 1D",
+      "evidence_excerpt": "The segments connecting β-strands D0 to E0 in the outer sheet and H0 to I0 in the inner sheet are very long and elaborated. They make up domain II (yellow in the Figures), which is composed of 13 β-strands (labeled a through l) and a couple of short helices (η1 and α2, Fig 1).",
+      "numbering_application": "Establishes that domain II is discontinuous in the primary sequence, but supplies no exact inclusive Hantaan Gc ranges to record."
+    },
+    {
+      "fact_id": "hntv_domain_i_iii_linker",
+      "label": "domain_I_domain_III_linker",
+      "assignment_scope": "Complete linker segment explicitly stated in the primary text; not assigned to either domain I or domain III.",
+      "discontinuous": false,
+      "gc_ranges": [
+        {
+          "start": 310,
+          "end": 321
+        }
+      ],
+      "uniprot_ranges": [
+        {
+          "start": 958,
+          "end": 969
+        }
+      ],
+      "source_id": "guardado_calvo_2016",
+      "location": "Results, 'The post-fusion form of Gc'; Fig 4C",
+      "evidence_excerpt": "The domain I/III linker (residues 310–321) runs along the A0 strand, making several antiparallel β-sheet interactions with it (Fig 4C).",
+      "numbering_application": "Direct Hantaan Gc numbering; UniProt conversion follows the deposited one-to-one reference alignment."
+    },
+    {
+      "fact_id": "hntv_domain_iii_isolated_residues",
+      "label": "domain_III",
+      "assignment_scope": "Isolated explicitly assigned residues only. No continuous interval between or around these residues is assigned.",
+      "discontinuous": true,
+      "gc_ranges": [
+        {
+          "start": 322,
+          "end": 322
+        },
+        {
+          "start": 352,
+          "end": 352
+        },
+        {
+          "start": 399,
+          "end": 399
+        }
+      ],
+      "uniprot_ranges": [
+        {
+          "start": 970,
+          "end": 970
+        },
+        {
+          "start": 1000,
+          "end": 1000
+        },
+        {
+          "start": 1047,
+          "end": 1047
+        }
+      ],
+      "source_id": "guardado_calvo_2016",
+      "location": "Results, 'The post-fusion form of Gc'; Fig 4C",
+      "evidence_excerpt": "Other inter-chain interactions between strictly conserved residues involving the Gc N tail include hydrogen bonds and salt bridges between His14 and Asp174 in β-strand G0 and between Asp11 and His399 in domain III, as well as Trp9 packing against Pro321 and disulfide 9 (Cys322-Cys352) (Fig 4C), also in domain III.",
+      "numbering_application": "Direct Hantaan Gc residue identities. The wording around Pro321 is not used to assign that residue to domain III because the same paragraph explicitly places 310-321 in the linker."
+    },
+    {
+      "fact_id": "hntv_n_tail_isolated_residues",
+      "label": "N_tail",
+      "assignment_scope": "Isolated N-tail residues only; the complete N-tail boundaries are not established.",
+      "discontinuous": true,
+      "gc_ranges": [
+        {
+          "start": 9,
+          "end": 9
+        },
+        {
+          "start": 11,
+          "end": 11
+        },
+        {
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "uniprot_ranges": [
+        {
+          "start": 657,
+          "end": 657
+        },
+        {
+          "start": 659,
+          "end": 659
+        },
+        {
+          "start": 662,
+          "end": 662
+        }
+      ],
+      "source_id": "guardado_calvo_2016",
+      "location": "Results, 'The post-fusion form of Gc'; Fig 4C",
+      "evidence_excerpt": "Other inter-chain interactions between strictly conserved residues involving the Gc N tail include hydrogen bonds and salt bridges between His14 and Asp174 in β-strand G0 and between Asp11 and His399 in domain III, as well as Trp9 packing against Pro321 and disulfide 9 (Cys322-Cys352) (Fig 4C), also in domain III.",
+      "numbering_application": "Trp9, Asp11, and His14 match the deposited Hantaan Gc sequence and are explicitly described as N-tail interactions. No complete N-tail interval is inferred."
+    }
+  ],
+  "source_assessments": [
+    {
+      "source_id": "guardado_calvo_2016",
+      "assessment": "Authoritative primary Hantaan Gc structural study, but not a complete textual residue-range table.",
+      "relevant_locations": [
+        "Results, 'The hantavirus Gc ectodomain is monomeric in solution'",
+        "Results, 'Hantavirus Gc has a typical class II fold'",
+        "Results, 'The post-fusion form of Gc'",
+        "Fig 1B and 1D and their caption",
+        "Fig 4C and its associated main text"
+      ],
+      "figure_evidence_excerpt": "Fig 1B: 'Gc is colored according to domains with domains I, II, and III in red, yellow, and blue, respectively... The linker between domains I and III is shown in cyan, and the C-terminal end in magenta (beginning of the “stem” region).' Fig 1D: 'The secondary structure elements are displayed above the sequences, on a background colored according to the tertiary structure, as in panel B.'",
+      "limitation": "The figure caption defines colors but does not tabulate exact residue transitions for every domain, tail, linker, and stem segment. Color transitions were not converted into an unreviewed complete assignment. The main text also states that domain I connects via a 12-residue linker to domain III and separately gives that linker as 310-321, but does not state complete domain I or III endpoints.",
+      "coverage_limitation_excerpt": "Crystallization followed limited trypsin proteolysis that 'removed a C-terminal segment of rGc'; neutral-pH electron density was clear only for Gc 16-414 out of the intact 1-457 ectodomain, with internal breaks at 84-91 and 108-132."
+    },
+    {
+      "source_id": "pdb_5ljy",
+      "assessment": "Authoritative deposited numbering and sequence evidence; no depositor-provided residue-level domain I/II/III assignment found in the mmCIF.",
+      "limitation": "The _struct_ref_seq alignment is exact numbering evidence, not domain-boundary evidence. Secondary-structure records were not used to infer domain ranges."
+    },
+    {
+      "source_id": "pdb_5ljz",
+      "assessment": "Authoritative deposited numbering and mutation evidence; no depositor-provided residue-level domain I/II/III assignment found in the mmCIF.",
+      "limitation": "The _struct_ref_seq alignment is exact numbering evidence, not domain-boundary evidence. Secondary-structure records were not used to infer domain ranges."
+    },
+    {
+      "source_id": "uniprot_p08668",
+      "assessment": "Reviewed UniProt record confirming the Gc chain and ectodomain topology.",
+      "limitation": "CHAIN, TOPO_DOM, and TRANSMEM features do not supply structural domain I, II, III, linker, N-tail, or stem assignments."
+    }
+  ],
+  "excluded_cross_virus_ranges": {
+    "source_id": "serris_2020",
+    "location": "Results, 'Organization of the GnH/Gc Protomer in the Prefusion Form'; Figure 3 and Figure S1",
+    "evidence_excerpt": "The D0E0 and H0I0 connections between adjacent domain I β strands form two long excursions (amino acids [aa] 713–804 and 840–949) projecting from one end of the domain I β sandwich to form the elongated domain II (yellow in Figure 3). A flexible linker connects the opposite end of the domain I β sandwich to the IgS domain III (aa 973–1,061, blue in Figure 3), which in turn connects to the C-terminal TM anchor (aa 1,108–1,130) via an extended segment termed 'stem' (cyan).",
+    "additional_excerpt": "The same section reports N-tail aa 652-668, stem K0 aa 1,077-1,082, and A0 aa 669-672. Figure 3A's caption explicitly states 'ANDV numbering; Figure S1'.",
+    "reported_source_ranges_not_applied_to_target": {
+      "domain_ii": [
+        [
+          713,
+          804
+        ],
+        [
+          840,
+          949
+        ]
+      ],
+      "domain_iii": [
+        [
+          973,
+          1061
+        ]
+      ],
+      "n_tail": [
+        [
+          652,
+          668
+        ]
+      ],
+      "stem_K0": [
+        [
+          1077,
+          1082
+        ]
+      ],
+      "A0": [
+        [
+          669,
+          672
+        ]
+      ]
+    },
+    "gc_relative_assignment": null,
+    "uniprot_P08668_assignment": null,
+    "exclusion_reason": "The 2020 structures are ANDV/MAPV and the associated figure uses ANDV numbering. Its A0 position 669-672 is not identical to the direct Hantaan statement that A0 starts at Gc 18 (P08668 666). Transferring these ranges to P08668 would require an explicit reviewed ortholog alignment and boundary interpretation; none was performed or assumed."
+  },
+  "ambiguities": [
+    {
+      "topic": "complete_domain_boundaries",
+      "detail": "The primary text defines domain architecture and selected exact segments but does not enumerate complete inclusive Hantaan Gc boundaries for discontinuous domain I, discontinuous domain II, domain III, the N-tail, or the C-terminal stem."
+    },
+    {
+      "topic": "A0_is_not_a_domain_boundary",
+      "detail": "The primary text says A0 starts at residue 18, later describes A0 as residues 19-21 in the pre-fusion form and 14-19 in the post-fusion form, and identifies the domain I/III linker separately as 310-321. These conformation-dependent secondary-structure statements were not used to infer domain endpoints."
+    },
+    {
+      "topic": "domain_iii_start_and_residue_321",
+      "detail": "Residues 310-321 are explicitly called the domain I/III linker, while the Fig 4C prose places Pro321 next to interactions described as 'also in domain III'. This wording was retained as an ambiguity; no domain III start was inferred at residue 321 or 322."
+    },
+    {
+      "topic": "C_terminal_construct",
+      "detail": "The intact reference construct includes Gc 1-457, but the neutral-pH model covers only 16-414 with internal breaks and the crystallization protocol removed a C-terminal segment. The primary text does not provide a complete exact stem range through residue 457."
+    },
+    {
+      "topic": "figure_only_completion",
+      "detail": "Fig 1D is a domain-colored sequence/secondary-structure alignment, not a textual residue-range table. A complete assignment from color transitions would require independent visual transcription and scientific review; no such interpretation is presented as verified evidence here."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "guardado_calvo_2016",
+      "citation": "Guardado-Calvo P, Bignon EA, Stettner E, et al. Mechanistic Insight into Bunyavirus-Induced Membrane Fusion from Structure-Function Analyses of the Hantavirus Envelope Glycoprotein Gc. PLoS Pathogens. 2016;12(10):e1005813.",
+      "pmid": "27783711",
+      "pmcid": "PMC5082683",
+      "doi": "10.1371/journal.ppat.1005813",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/27783711/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082683/",
+        "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1005813",
+        "https://doi.org/10.1371/journal.ppat.1005813.g001"
+      ],
+      "amass_id": "AMBC_JkvfXFWGFCQJj8UVbrN3GeD6ODg",
+      "retrieved_via": [
+        "Amass BiomedCore lookup and fulltext",
+        "PLOS primary article"
+      ]
+    },
+    {
+      "source_id": "pdb_5ljy",
+      "citation": "Protein Data Bank entry 5LJY, Structure of hantavirus envelope glycoprotein Gc in complex with scFv A5.",
+      "urls": [
+        "https://www.rcsb.org/structure/5LJY",
+        "https://files.rcsb.org/download/5LJY.cif"
+      ]
+    },
+    {
+      "source_id": "pdb_5ljz",
+      "citation": "Protein Data Bank entry 5LJZ, Structure of hantavirus envelope glycoprotein Gc in postfusion conformation.",
+      "urls": [
+        "https://www.rcsb.org/structure/5LJZ",
+        "https://files.rcsb.org/download/5LJZ.cif"
+      ]
+    },
+    {
+      "source_id": "uniprot_p08668",
+      "citation": "UniProtKB/Swiss-Prot P08668 (GP_HANTV), Envelopment polyprotein, Hantaan virus strain 76-118.",
+      "urls": [
+        "https://www.uniprot.org/uniprotkb/P08668/entry",
+        "https://rest.uniprot.org/uniprotkb/P08668.txt"
+      ]
+    },
+    {
+      "source_id": "serris_2020",
+      "citation": "Serris A, Stass R, Bignon EA, et al. The Hantavirus Surface Glycoprotein Lattice and Its Fusion Control Mechanism. Cell. 2020;183(2):442-456.e16.",
+      "pmid": "32937107",
+      "pmcid": "PMC7572791",
+      "doi": "10.1016/j.cell.2020.08.023",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/32937107/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7572791/",
+        "https://doi.org/10.1016/j.cell.2020.08.023"
+      ],
+      "amass_id": "AMBC_WWi2DiZLpfV7NX7xOqqE45H0Lkx",
+      "retrieved_via": [
+        "Amass BiomedCore lookup and fulltext",
+        "PMC author manuscript"
+      ]
+    }
+  ],
+  "scope_note": "Domain-evidence review only. No site or hotspot was selected, no policy or implementation was changed, and no provider action was taken."
+}

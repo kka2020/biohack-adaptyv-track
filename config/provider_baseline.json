@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "provider": "tamarind",
+  "base_url": "https://app.tamarind.bio/api",
+  "example_provenance": {
+    "kind": "provider_supplied_nonviral_example",
+    "source": "https://app.tamarind.bio/api-docs/validate-job",
+    "note": "The ESMFold example is a dry-run baseline only. It cannot establish RFdiffusion numDesigns, verification, sample, or seed billing semantics."
+  },
+  "request": {
+    "type": "esmfold",
+    "settings": {
+      "sequence": "MKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQ"
+    }
+  },
+  "documentation": [
+    "https://app.tamarind.bio/api-docs/tools",
+    "https://app.tamarind.bio/api-docs/validate-job",
+    "https://app.tamarind.bio/api-docs/jobs",
+    "https://app.tamarind.bio/api-docs/result"
+  ],
+  "live_submission": {
+    "approved": false,
+    "spend_cap": null
+  }
+}

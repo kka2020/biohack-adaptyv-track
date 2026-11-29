@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "requirements": {
+    "path": "ROADMAP.md",
+    "lines": "44-76",
+    "note": "This is the only Stage 1 requirements source. Do not substitute STAGE1_PLAN.md."
+  },
+  "baseline": {
+    "audit_run_id": "audit-e293c149206e3e48",
+    "tests_passed": 25
+  },
+  "root_only": [
+    "real-data artifact generation",
+    "artifacts/stage1/latest.json",
+    "shared CLI and report files",
+    "provider credentials and live submission",
+    "integration and final verification"
+  ],
+  "workers": {
+    "structure": {
+      "owned_paths": ["src/stage1/structure/", "tests/test_structure_*.py"],
+      "run_command": "PYTHONPATH=src .venv/bin/python -m stage1.structure run --root . --audit-dir <audit-dir> --output-dir <output-dir> [--evaluation-target <path>]",
+      "forbidden": ["site selection", "hotspot selection", "target generation", "provider jobs", "shared files"]
+    },
+    "policy": {
+      "owned_paths": ["config/site_decision_policy.json"],
+      "forbidden": ["patch-result review before policy freeze", "implementation edits", "site decision", "hotspot selection"]
+    },
+    "provider": {
+      "owned_paths": ["src/stage1/provider/", "tests/test_provider_*.py", "config/provider_experiments.json"],
+      "run_command": "PYTHONPATH=src .venv/bin/python -m stage1.provider.rfdiffusion_preflight --root . --audit-dir <audit-dir> --output-dir <output-dir>",
+      "forbidden": ["credentials", "live jobs", "Hantaan target upload", "billing claims", "shared files"]
+    }
+  },
+  "completion_protocol": "Return DONE with paths, tests, observed results and limitations. Return NEEDS_ADVISOR with decision ID, question, evidence, recommendation and blocked work when scope or contract clarification is required."
+}

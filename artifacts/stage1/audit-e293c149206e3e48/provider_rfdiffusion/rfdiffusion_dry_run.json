@@ -1,0 +1,789 @@
+{
+  "account_and_live_behavior": {
+    "account_entitlement": "unknown",
+    "account_scoped_routes_called": false,
+    "credentials_read": false,
+    "input_uploaded": false,
+    "job_fan_out": "unknown",
+    "normalized_defaults": "unknown",
+    "output_locations_and_inventory": "unknown_not_observed",
+    "runtime": "unknown_not_observed",
+    "settled_billed_units": "unknown_not_observed",
+    "status": "unknown_not_attempted",
+    "terminal_behavior": "unknown_not_observed",
+    "validate_job_called": false
+  },
+  "approval": {
+    "approval_id": null,
+    "approved_input_sha256": null,
+    "approved_normalized_request_digests": [],
+    "approver": null,
+    "live_submission_approved": false,
+    "total_spend_cap": {
+      "rule": "Use a provider-confirmed estimate and cap in the same units; do not infer currency from WeightedHours or assume that a request-field budget is enforced.",
+      "scope": "All baseline and variant submissions, including design fan-out and verification work",
+      "status": "approval_placeholder_required_before_any_live_request",
+      "units": null,
+      "value": null
+    }
+  },
+  "documented_provider_contracts": [
+    {
+      "contract": "A successful account validation returns normalized settings for submission; this worker did not call it.",
+      "evidence_type": "documented_provider_contract",
+      "id": "account_normalization",
+      "source": "https://app.tamarind.bio/api-docs/validate-job",
+      "status": "documented_not_called"
+    },
+    {
+      "contract": "Stored names, terminal states, batch children, and startKey pagination are provider contracts, not live observations here.",
+      "evidence_type": "documented_provider_contract",
+      "id": "job_reconciliation",
+      "source": "https://app.tamarind.bio/api-docs/jobs",
+      "status": "documented_not_called"
+    },
+    {
+      "contract": "Result URLs are sensitive provider artifacts; no result was requested or downloaded.",
+      "evidence_type": "documented_provider_contract",
+      "id": "result_retrieval",
+      "source": "https://app.tamarind.bio/api-docs/result",
+      "status": "documented_not_called"
+    }
+  ],
+  "evidence_classification": [
+    {
+      "evidence_type": "observed_public_documentation",
+      "id": "public_rfdiffusion_catalog",
+      "status": "observed"
+    },
+    {
+      "evidence_type": "local_validation",
+      "id": "baseline_and_variant_payload_shapes",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "local_mock",
+      "id": "client_recovery_and_redaction",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "documented_provider_contract",
+      "id": "account_normalization",
+      "status": "documented_not_observed_live"
+    },
+    {
+      "evidence_type": "documented_provider_contract",
+      "id": "job_reconciliation",
+      "status": "documented_not_observed_live"
+    },
+    {
+      "evidence_type": "documented_provider_contract",
+      "id": "result_retrieval",
+      "status": "documented_not_observed_live"
+    },
+    {
+      "evidence_type": "unknown_account_live_behavior",
+      "id": "account_validation",
+      "status": "unknown"
+    },
+    {
+      "evidence_type": "unknown_account_live_behavior",
+      "id": "job_lifecycle",
+      "status": "unknown"
+    },
+    {
+      "evidence_type": "unknown_account_live_behavior",
+      "id": "settled_cost",
+      "status": "unknown"
+    },
+    {
+      "evidence_type": "unknown_account_live_behavior",
+      "id": "numDesigns",
+      "status": "unknown"
+    },
+    {
+      "evidence_type": "unknown_account_live_behavior",
+      "id": "verification",
+      "status": "unknown"
+    },
+    {
+      "evidence_type": "unknown_account_live_behavior",
+      "id": "samples_and_seeds",
+      "status": "unknown"
+    },
+    {
+      "evidence_type": "unknown_account_live_behavior",
+      "id": "batch_pricing",
+      "status": "unknown"
+    }
+  ],
+  "execution_mode": "public_documentation_catalog_and_local_mocks_only",
+  "experiment_contract": {
+    "baseline": {
+      "id": "rfdiffusion-insulin-binder-minimal",
+      "planned_counts": {
+        "billed_units": null,
+        "provider_jobs": null,
+        "requests": 1,
+        "returned_artifacts": null
+      },
+      "status": "proposed_local_unnormalized"
+    },
+    "combination_policy": {
+      "rule": "Do not infer interactions or combined cost from independent variants; every combination requires separate review and an explicit experiment.",
+      "status": "unknown_untested",
+      "tested": false,
+      "unknown_combinations": [
+        "numDesigns+verify",
+        "numDesigns+samples",
+        "numDesigns+seeds",
+        "verify+samples",
+        "verify+seeds",
+        "samples+seeds",
+        "numDesigns+verify+samples+seeds"
+      ]
+    },
+    "counting_contract": {
+      "dimensions": {
+        "billed_units": "Settled provider ledger units and per-job WeightedHours as separately recorded observations; never inferred from any other count.",
+        "provider_jobs": "Distinct provider job rows after reconciliation, including any fan-out or verification children; never inferred from requests.",
+        "requests": "Approved normalized request objects for which one submission attempt is intended.",
+        "returned_artifacts": "Distinct files or archives actually returned and inventoried; never inferred from designs, samples, seeds, or jobs."
+      },
+      "dry_run_values": {
+        "billed_units": null,
+        "live_submission_requests": 0,
+        "provider_jobs": 0,
+        "returned_provider_artifacts": 0
+      },
+      "rule": "Record all four counts independently for every baseline and variant; null means unknown, not zero.",
+      "units_are_independent": true
+    },
+    "reconciliation_requirements": [
+      {
+        "id": "normalize_before_approval",
+        "rule": "An authorized later worker must validate the exact request, inspect unrecognized_settings, and use the returned normalized settings; this worker must not call /validate-job."
+      },
+      {
+        "id": "bind_input_and_request",
+        "rule": "Approval must bind the normalized request digest and the SHA-256 of the nonviral input bytes; confirm the uploaded relative name before submission."
+      },
+      {
+        "id": "cap_all_work",
+        "rule": "Approve a positive total cap covering all planned requests and possible fan-out before the first submission; reject missing, nonpositive, or exceeded caps without network activity."
+      },
+      {
+        "id": "persist_single_attempt",
+        "rule": "Persist job name, normalized request, digest, and cap before one submission attempt; never automatically retry a state-changing request."
+      },
+      {
+        "id": "reconcile_timeout_and_5xx",
+        "rule": "After a timeout or 5xx, look up the persisted name before any retry; mark unresolved and forbid retry if reconciliation fails."
+      },
+      {
+        "id": "terminal_and_pagination",
+        "rule": "Poll the stored name through Complete, Stopped, Failed, or legacy Deleted; enumerate batch children with startKey and do not sum page-local statuses."
+      },
+      {
+        "id": "results_without_resubmission",
+        "rule": "Retrieve results only for successful reconciled jobs, handle result preparation without another compute submission, and inspect logs for stopped or failed jobs without inducing failures."
+      },
+      {
+        "id": "redact_provider_secrets",
+        "rule": "Allowlist saved job fields and redact authorization material, API keys, signed URLs, and storage credentials from responses and artifacts."
+      },
+      {
+        "id": "ledger_reconciliation",
+        "rule": "Record the account ledger before and after each independently approved experiment, reconcile provider job rows and returned artifact inventories, and leave unresolved discrepancies open."
+      }
+    ],
+    "validation": {
+      "errors": [],
+      "valid": true,
+      "variant_count": 4
+    },
+    "variants": [
+      {
+        "changed_factor": {
+          "factor": "numDesigns",
+          "from": "1",
+          "provider_setting": "numDesigns",
+          "to": "2"
+        },
+        "combinations": "unknown_untested",
+        "id": "numdesigns-two",
+        "live_submission_ready": false,
+        "local_validation": {
+          "errors": [],
+          "valid": true
+        },
+        "planned_counts": {
+          "billed_units": null,
+          "provider_jobs": null,
+          "requests": 1,
+          "returned_artifacts": null
+        },
+        "question": "Does changing only numDesigns from 1 to 2 change provider job, returned artifact, or billed-unit counts?",
+        "request": {
+          "settings": {
+            "binderLength": "70",
+            "numDesigns": "2",
+            "pdbFile": "insulin_target.pdb",
+            "targetChains": [
+              "A"
+            ],
+            "task": "Binder Design",
+            "verify": false
+          },
+          "type": "rfdiffusion"
+        },
+        "request_digest": "bf1b8fa534c90d6f8b7dd6c346cce4f0d13b2c72231243853eb47602300c5935",
+        "request_kind": "local_unnormalized",
+        "status": "proposed_local_unnormalized"
+      },
+      {
+        "changed_factor": {
+          "factor": "verify",
+          "from": false,
+          "provider_setting": "verify",
+          "to": true
+        },
+        "combinations": "unknown_untested",
+        "id": "verify-true",
+        "live_submission_ready": false,
+        "local_validation": {
+          "errors": [],
+          "valid": true
+        },
+        "planned_counts": {
+          "billed_units": null,
+          "provider_jobs": null,
+          "requests": 1,
+          "returned_artifacts": null
+        },
+        "question": "Does changing only verify from false to true create additional provider jobs, returned artifacts, or billed units?",
+        "request": {
+          "settings": {
+            "binderLength": "70",
+            "numDesigns": "1",
+            "pdbFile": "insulin_target.pdb",
+            "targetChains": [
+              "A"
+            ],
+            "task": "Binder Design",
+            "verify": true
+          },
+          "type": "rfdiffusion"
+        },
+        "request_digest": "d6f6e9744c9e68799336e3273e4fc18cad5eede4e140fe4d12db389e228605cf",
+        "request_kind": "local_unnormalized",
+        "status": "proposed_local_unnormalized"
+      },
+      {
+        "changed_factor": {
+          "factor": "samples",
+          "from": 1,
+          "provider_setting": null,
+          "to": 2
+        },
+        "combinations": "unknown_untested",
+        "id": "samples-two",
+        "live_submission_ready": false,
+        "planned_counts": {
+          "billed_units": null,
+          "provider_jobs": null,
+          "requests": 1,
+          "returned_artifacts": null
+        },
+        "question": "How are two samples, rather than one, counted once the provider-owned sample setting and its scientific stage are known?",
+        "request": null,
+        "request_digest": null,
+        "status": "blocked_unresolved_provider_setting",
+        "unresolved": {
+          "baseline_candidate_count": 1,
+          "provider_setting": null,
+          "required_resolution": "Read the account RFdiffusion schema and normalized response; identify whether samples belongs to generation or verification before creating a request.",
+          "smallest_supported_value": null,
+          "status": "unresolved_public_schema_omits_sample_control"
+        }
+      },
+      {
+        "changed_factor": {
+          "factor": "seeds",
+          "from": 1,
+          "provider_setting": null,
+          "to": 2
+        },
+        "combinations": "unknown_untested",
+        "id": "seeds-two",
+        "live_submission_ready": false,
+        "planned_counts": {
+          "billed_units": null,
+          "provider_jobs": null,
+          "requests": 1,
+          "returned_artifacts": null
+        },
+        "question": "How are two seeds, rather than one, counted once the provider-owned seed setting and its cardinality are known?",
+        "request": null,
+        "request_digest": null,
+        "status": "blocked_unresolved_provider_setting",
+        "unresolved": {
+          "baseline_candidate_count": 1,
+          "provider_setting": null,
+          "required_resolution": "Read the account RFdiffusion schema and normalized response; distinguish a seed value from a count of seeds before creating a request.",
+          "smallest_supported_value": null,
+          "status": "unresolved_public_schema_omits_seed_control"
+        }
+      }
+    ]
+  },
+  "generated_at": "2026-11-29T04:00:33Z",
+  "interpretation_limits": [
+    "No credential, authenticated schema, account validation, upload, live job, result, runtime, or billing observation was used.",
+    "The nonviral insulin example establishes a local RFdiffusion request shape, not scientific utility for the Hantaan program or provider acceptance.",
+    "The public catalog does not expose optional sample or seed controls; no samples, seed, numSamples, randomSeed, or similar request key is invented.",
+    "Requests, provider jobs, returned artifacts, and billed units remain separate counts; null means unknown rather than zero.",
+    "Mock timeout, 5xx, terminal, pagination, validation, approval, and redaction checks do not establish live provider behavior or failure rates."
+  ],
+  "live_job_submitted": false,
+  "live_submitted": false,
+  "local_validation": {
+    "checks": [
+      {
+        "field": "task",
+        "present": true,
+        "required": true,
+        "value": "Binder Design"
+      },
+      {
+        "field": "pdbFile",
+        "present": true,
+        "required": true,
+        "task": "Binder Design"
+      },
+      {
+        "field": "targetChains",
+        "present": true,
+        "required": true,
+        "task": "Binder Design"
+      },
+      {
+        "field": "binderLength",
+        "present": true,
+        "required": true,
+        "task": "Binder Design"
+      },
+      {
+        "documented_optional": true,
+        "field": "numDesigns",
+        "present": true,
+        "required": false
+      },
+      {
+        "documented_optional": true,
+        "field": "verify",
+        "present": true,
+        "required": false
+      }
+    ],
+    "conditional_requirements_not_evaluated": [],
+    "errors": [],
+    "input_file": {
+      "reference": "insulin_target.pdb",
+      "registration_checked": false,
+      "source_sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+      "status": "public_source_recorded_provider_registration_unresolved",
+      "upload_performed": false
+    },
+    "limitations": [
+      "The public catalog omits optional fields and does not check account entitlement, file registration, residue mapping, or normalization.",
+      "A locally valid request is not a normalized or provider-accepted request."
+    ],
+    "scope": "local_public_required_settings_and_documented_optional_types_only",
+    "selected_task": "Binder Design",
+    "settings_not_checkable_from_public_catalog": [],
+    "valid": true
+  },
+  "mock_contract_checks": [
+    {
+      "evidence_type": "mock",
+      "name": "invalid_validation",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "http_failure_status",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "rate_limit_retry",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "terminal_failure",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "terminal_states",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "pagination",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "normalized_settings",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "submission_timeout_reconciliation",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "submission_5xx_reconciliation",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "approval_and_cap_enforcement",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "signed_url_and_key_redaction",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "validation_result_redaction",
+      "status": "pass"
+    }
+  ],
+  "proposed_request": {
+    "blocking_requirements": [
+      "Register the pinned nonviral public input under the proposed relative name in an authorized later workflow.",
+      "Obtain account-scoped normalized settings and inspect all defaults and unrecognized settings.",
+      "Approve the normalized request digest, input digest, and positive total spend cap before any live submission."
+    ],
+    "live_submission_ready": false,
+    "normalization_status": "not_attempted_account_scoped_route_forbidden_in_this_worker",
+    "proposed_job_name": "stage1-rfdiffusion-94e2fcedf9",
+    "request_digest": "94e2fcedf9290e12c733ba9807f1f1331c22791fc5beb4eb7e2320875d05d4ac",
+    "request_kind": "local_unnormalized",
+    "settings": {
+      "binderLength": "70",
+      "numDesigns": "1",
+      "pdbFile": "insulin_target.pdb",
+      "targetChains": [
+        "A"
+      ],
+      "task": "Binder Design",
+      "verify": false
+    },
+    "type": "rfdiffusion"
+  },
+  "provenance": {
+    "audit_run_id_only": true,
+    "audit_target_used_in_request": false,
+    "baseline": {
+      "adaptations": [
+        "Tamarind Binder Design settings replace the upstream Hydra contig representation using the documented task, pdbFile, targetChains, and binderLength fields.",
+        "binderLength uses the fixed lower value 70 from the upstream 70-100 example; Tamarind documents fixed lengths and ranges as strings.",
+        "Optional upstream hotspots are omitted because the public Tamarind guide does not define the binderHotspots JSON representation.",
+        "numDesigns is reduced from the upstream 10 to 1 and uses the string representation in Tamarind's RFdiffusion pipeline example.",
+        "verify is false for the baseline to omit the documented optional ProteinMPNN and AlphaFold verification work."
+      ],
+      "hantaan_target_used": false,
+      "input": {
+        "bytes": 222658,
+        "chains": {
+          "A": {
+            "first_residue": 1,
+            "last_residue": 150,
+            "residue_count": 150
+          }
+        },
+        "nonviral": true,
+        "reference": "insulin_target.pdb",
+        "registration_status": "not_uploaded_not_checked",
+        "sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+        "source_url": "https://raw.githubusercontent.com/RosettaCommons/RFdiffusion/86507b6538f51fce57b5a72477165f03999ed7ae/examples/input_pdbs/insulin_target.pdb",
+        "target": "human insulin receptor"
+      },
+      "kind": "provider_linked_upstream_nonviral_example",
+      "provider_pipeline_example": "https://app.tamarind.bio/api-docs/submit-pipeline",
+      "provider_tool_guide": "https://docs.tamarind.bio/tools/rfdiffusion.md",
+      "upstream_example_sha256": "6b71c8bd7ad99fdb8be3f68ef1f2db59d0fa0a5699318a0ebf94a8a8843925c2",
+      "upstream_example_url": "https://github.com/RosettaCommons/RFdiffusion/blob/86507b6538f51fce57b5a72477165f03999ed7ae/examples/design_ppi.sh",
+      "upstream_repository_revision": "86507b6538f51fce57b5a72477165f03999ed7ae"
+    },
+    "config_digest": "fcfd11b97663ab66641a19b3fc80f255e3b8d9121ed1ea5e20122834014cd097",
+    "config_path": "config/provider_experiments.json",
+    "public_catalog_observed_at": "2026-11-29T04:00:33Z"
+  },
+  "provider": "tamarind",
+  "public_documentation_observation": {
+    "catalog_canonical_digest": "e76a0fcadb216032dfb6c826cd71213bdf2a77bfb5f9bebed390fadc4341479a",
+    "catalog_count": 1,
+    "documentation": [
+      "https://app.tamarind.bio/tools.json?type=rfdiffusion",
+      "https://docs.tamarind.bio/tools/rfdiffusion.md",
+      "https://app.tamarind.bio/api-docs/submit-pipeline",
+      "https://app.tamarind.bio/api-docs/validate-job",
+      "https://app.tamarind.bio/api-docs/jobs",
+      "https://app.tamarind.bio/api-docs/result"
+    ],
+    "error": null,
+    "scope": "unauthenticated_public_catalog",
+    "source_url": "https://app.tamarind.bio/tools.json?type=rfdiffusion",
+    "status": "observed",
+    "tool": {
+      "description": "Design or diversify proteins",
+      "displayName": "RFdiffusion",
+      "finetune": false,
+      "requiredSettings": [
+        {
+          "default": "Motif Scaffolding",
+          "name": "task",
+          "options": [
+            "Custom Contigs",
+            "Binder Design",
+            "Binder Redesign",
+            "Motif Scaffolding",
+            "Partial Diffusion",
+            "Fold Conditioning",
+            "Symmetric Oligomer",
+            "Symmetric Motif Scaffolding"
+          ],
+          "required": false,
+          "type": "task"
+        },
+        {
+          "extension": [
+            "pdb",
+            "cif"
+          ],
+          "name": "pdbFile",
+          "tasks": [
+            "Custom Contigs",
+            "Binder Design",
+            "Binder Redesign",
+            "Motif Scaffolding",
+            "Partial Diffusion",
+            "Symmetric Motif Scaffolding"
+          ],
+          "type": "pdb"
+        },
+        {
+          "name": "contigs",
+          "tasks": [
+            "Custom Contigs"
+          ],
+          "type": "string"
+        },
+        {
+          "example": [
+            "A"
+          ],
+          "list": true,
+          "name": "targetChains",
+          "tasks": [
+            "Binder Design"
+          ],
+          "type": "chains"
+        },
+        {
+          "name": "binderLength",
+          "tasks": [
+            "Binder Design"
+          ],
+          "type": "string"
+        },
+        {
+          "name": "designedChain",
+          "tasks": [
+            "Partial Diffusion"
+          ],
+          "type": "chain"
+        },
+        {
+          "contigsFormat": "ranges",
+          "example": "26-32,52-57,99-110",
+          "name": "designedResidues",
+          "sep": ",",
+          "tasks": [
+            "Binder Redesign"
+          ],
+          "type": "selectResidues"
+        },
+        {
+          "contigsFormat": "ranges",
+          "example": "1-5, 7-10",
+          "name": "diffusedResidues",
+          "sep": ",",
+          "tasks": [
+            "Partial Diffusion"
+          ],
+          "type": "selectResidues"
+        },
+        {
+          "contigsFormat": "ranges",
+          "example": "30-40, 60-70",
+          "name": "interfaceResidues",
+          "sep": ",",
+          "tasks": [
+            "Motif Scaffolding"
+          ],
+          "type": "selectResidues"
+        },
+        {
+          "extension": [
+            "pdb",
+            "cif"
+          ],
+          "name": "foldConditioningTargetFile",
+          "tasks": [
+            "Fold Conditioning"
+          ],
+          "type": "pdb"
+        },
+        {
+          "extension": [
+            "pdb",
+            "cif"
+          ],
+          "name": "foldConditioningBinderFile",
+          "tasks": [
+            "Fold Conditioning"
+          ],
+          "type": "pdb"
+        },
+        {
+          "name": "symmetryType",
+          "options": [
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6",
+            "d2",
+            "d3",
+            "d4",
+            "tetrahedral"
+          ],
+          "tasks": [
+            "Symmetric Oligomer",
+            "Symmetric Motif Scaffolding"
+          ],
+          "type": "dropdown"
+        },
+        {
+          "name": "oligomerLength",
+          "tasks": [
+            "Symmetric Oligomer"
+          ],
+          "type": "number"
+        },
+        {
+          "name": "motifResidues",
+          "tasks": [
+            "Symmetric Motif Scaffolding"
+          ],
+          "type": "string"
+        }
+      ],
+      "taskSetting": "task",
+      "type": "rfdiffusion"
+    }
+  },
+  "questions": [
+    {
+      "id": "account_validation",
+      "question": "Does account-scoped /validate-job accept the normalized request, and which defaults does it add?",
+      "status": "unknown"
+    },
+    {
+      "id": "job_lifecycle",
+      "question": "What queue time, runtime, terminal status, and output inventory are observed for a live baseline?",
+      "status": "unknown"
+    },
+    {
+      "id": "settled_cost",
+      "question": "What settled job-level WeightedHours or account ledger delta is observed for the baseline?",
+      "status": "unknown"
+    },
+    {
+      "id": "numDesigns",
+      "question": "Does RFdiffusion numDesigns expand into one provider job or multiple billed jobs?",
+      "status": "unknown"
+    },
+    {
+      "id": "verification",
+      "question": "Does verify=true create additional billed jobs?",
+      "status": "unknown"
+    },
+    {
+      "id": "samples_and_seeds",
+      "question": "How are samples and seeds counted as requests, provider jobs, outputs, and billed units?",
+      "status": "unknown"
+    },
+    {
+      "id": "batch_pricing",
+      "question": "How does billing change when exactly one design, verification, sample, or seed parameter is varied?",
+      "status": "unknown"
+    },
+    {
+      "id": "sample_seed_provider_schema",
+      "question": "Which account-schema fields control RFdiffusion samples and seeds, at which scientific stage, and with what cardinality and bounds?",
+      "status": "unknown"
+    }
+  ],
+  "request_digest": "94e2fcedf9290e12c733ba9807f1f1331c22791fc5beb4eb7e2320875d05d4ac",
+  "run_id": "audit-e293c149206e3e48",
+  "schema_version": 1,
+  "smallest_supported_settings": {
+    "numDesigns": {
+      "request_value": "1",
+      "source": "https://docs.tamarind.bio/tools/rfdiffusion.md",
+      "status": "documented_default_and_smallest_positive_design_count",
+      "value": 1
+    },
+    "samples": {
+      "provider_setting": null,
+      "required_resolution": "Read the account RFdiffusion schema and normalized response; identify whether samples belongs to generation or verification before creating a request.",
+      "status": "unresolved_public_schema_omits_sample_control",
+      "value": null
+    },
+    "seeds": {
+      "provider_setting": null,
+      "required_resolution": "Read the account RFdiffusion schema and normalized response; distinguish a seed value from a count of seeds before creating a request.",
+      "status": "unresolved_public_schema_omits_seed_control",
+      "value": null
+    },
+    "verify": {
+      "billing_implication": "unknown",
+      "source": "https://docs.tamarind.bio/tools/rfdiffusion.md",
+      "status": "documented_boolean_choice_with_least_optional_verification_work",
+      "value": false
+    }
+  },
+  "status": "dry_run_local_valid",
+  "summary": {
+    "baseline": "local RFdiffusion request only; not normalized, uploaded, submitted, or provider-accepted",
+    "billed_units_this_dry_run": null,
+    "combinations": "unknown_untested",
+    "live_submission_requests_this_dry_run": 0,
+    "numDesigns_and_verify_variants": "independent local one-factor proposals",
+    "provider_jobs_this_dry_run": 0,
+    "returned_provider_artifacts_this_dry_run": 0,
+    "samples_and_seeds_variants": "defined as abstract one-factor contracts but blocked pending provider schema fields"
+  },
+  "tool": "rfdiffusion"
+}

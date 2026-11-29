@@ -1,0 +1,274 @@
+{
+  "account_scoped_routes_called": true,
+  "approval": {
+    "id": "ACCOUNT-VALIDATION-001",
+    "live_submission_authorized": false,
+    "scope": "RFdiffusion schema discovery, no-cost /validate-job, and read-only job/ledger endpoints only",
+    "spend_cap": null,
+    "upload_authorized": true
+  },
+  "credentials_persisted": false,
+  "credentials_read_from_environment": true,
+  "documented_semantics": {
+    "numDesigns": {
+      "status": "documented_not_observed",
+      "value": "Each design runs as its own job, per account schema description."
+    },
+    "verify": {
+      "status": "documented_not_observed",
+      "value": "Verification passes designs into ProteinMPNN and AlphaFold, per account schema description; billing remains unknown."
+    }
+  },
+  "estimate": {
+    "endpoint": "MCP tools/call estimateTime",
+    "job_created": false,
+    "recorded_at": "2026-11-29T04:52:17Z",
+    "response": {
+      "id": 4,
+      "jsonrpc": "2.0",
+      "result": {
+        "content": [
+          {
+            "text": "{\"jobType\": \"rfdiffusion\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 600, \"perJobRuntimeHuman\": \"10 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}",
+            "type": "text"
+          }
+        ],
+        "isError": false,
+        "structuredContent": {
+          "result": "{\"jobType\": \"rfdiffusion\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 600, \"perJobRuntimeHuman\": \"10 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+        }
+      }
+    }
+  },
+  "execution_mode": "account_schema_and_no_cost_validation",
+  "generated_at": "2026-11-29T04:50:44Z",
+  "input": {
+    "bytes": 222658,
+    "nonviral": true,
+    "registered_name": "insulin_target.pdb",
+    "registration_verified": true,
+    "sha256": "b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480",
+    "snapshot_path": "data/snapshots/provider_examples/insulin_target/b5ab52ee165f33b3d467407ecc3607cb5b70fb6c2972cf2d6ed7ff3294153480-insulin_target.pdb",
+    "source_url": "https://raw.githubusercontent.com/RosettaCommons/RFdiffusion/86507b6538f51fce57b5a72477165f03999ed7ae/examples/input_pdbs/insulin_target.pdb",
+    "upload_approved": true,
+    "upload_http_status": 200,
+    "upload_performed": true,
+    "upload_response": {
+      "message": "Upload accepted with provider-contract authentication on redirect; empty response body"
+    }
+  },
+  "ledger": {
+    "jobs": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "user_count": 0
+    },
+    "weighted_hours": {
+      "lastUpdated": null,
+      "metadata": {
+        "monthsProcessed": 0,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "user_count": 0
+    }
+  },
+  "live_job_submitted": false,
+  "live_submitted": false,
+  "next_gate": "Review the normalized request and estimate, then obtain explicit live-submission approval and total spend cap before any job.",
+  "provider_job_ids": [],
+  "request": {
+    "settings": {
+      "binderLength": "70",
+      "numDesigns": "1",
+      "pdbFile": "insulin_target.pdb",
+      "targetChains": [
+        "A"
+      ],
+      "task": "Binder Design",
+      "verify": false
+    },
+    "type": "rfdiffusion"
+  },
+  "request_digest": "94e2fcedf9290e12c733ba9807f1f1331c22791fc5beb4eb7e2320875d05d4ac",
+  "run_id": "audit-e293c149206e3e48",
+  "schema": {
+    "canonical_sha256": "fedd2e2727a71347690b99376eac7a5e584383a090c8258f07381a1d5d0e6c2d",
+    "endpoint": "GET /tools/rfdiffusion/schema",
+    "http_status": 200,
+    "interpretation": "No explicit sample/seed controls were found. verifySequences/verifyTopK are verification controls, not generation sample/seed controls; verifySequences is marked as outside the documented API surface and will not be used.",
+    "relevant_settings": {
+      "numDesigns": [
+        {
+          "definition": {
+            "default": 1,
+            "description": "Number of designs to generate. Each one runs as its own job. A production campaign is ~10,000 designs; ~1,000 can be enough for easier targets. Whole number.",
+            "pattern": "^\\s*[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)([eE][+-]?[0-9]+)?\\s*$",
+            "title": "Number of Designs",
+            "type": [
+              "number",
+              "string"
+            ],
+            "x-tamarind-constraints": {
+              "integer": true
+            }
+          },
+          "path": "$.properties"
+        }
+      ],
+      "verify": [
+        {
+          "definition": {
+            "default": true,
+            "description": "Pass designs into ProteinMPNN and Alphafold to be scored automatically Applies to task(s): Binder Design, Binder Redesign, Motif Scaffolding, Partial Diffusion, Symmetric Oligomer, Symmetric Motif Scaffolding. Only used when task is one of Binder Design, Binder Redesign, Motif Scaffolding, Partial Diffusion, Symmetric Oligomer, Symmetric Motif Scaffolding.",
+            "pattern": "^\\s*(?:[Tt][Rr][Uu][Ee]|[Ff][Aa][Ll][Ss][Ee])\\s*$",
+            "title": "Verify with MPNN and AlphaFold",
+            "type": [
+              "boolean",
+              "string"
+            ],
+            "x-tamarind-constraints": {
+              "activeWhen": {
+                "task": {
+                  "oneOf": [
+                    "Binder Design",
+                    "Binder Redesign",
+                    "Motif Scaffolding",
+                    "Partial Diffusion",
+                    "Symmetric Oligomer",
+                    "Symmetric Motif Scaffolding"
+                  ],
+                  "setting": "task"
+                }
+              }
+            }
+          },
+          "path": "$.properties"
+        }
+      ],
+      "verifySequences": [
+        {
+          "definition": {
+            "default": "verify-none",
+            "description": "Automatically perform full structure prediction with MSA on generated sequences for verification Not part of the documented API surface; accepted by /submit-job but not offered here. Applies to task(s): Custom Contigs, Binder Design, Binder Redesign, Motif Scaffolding, Partial Diffusion, Fold Conditioning, Symmetric Oligomer, Symmetric Motif Scaffolding. One of: verify-none, verify-alphafold, verify-chai, verify-boltz. Only used when task is one of Custom Contigs, Binder Design, Binder Redesign, Motif Scaffolding, Partial Diffusion, Fold Conditioning, Symmetric Oligomer, Symmetric Motif Scaffolding.",
+            "enum": [
+              "verify-none",
+              "verify-alphafold",
+              "verify-chai",
+              "verify-boltz"
+            ],
+            "title": "Verify Sequences",
+            "type": "string",
+            "x-tamarind-constraints": {
+              "activeWhen": {
+                "task": {
+                  "oneOf": [
+                    "Custom Contigs",
+                    "Binder Design",
+                    "Binder Redesign",
+                    "Motif Scaffolding",
+                    "Partial Diffusion",
+                    "Fold Conditioning",
+                    "Symmetric Oligomer",
+                    "Symmetric Motif Scaffolding"
+                  ],
+                  "setting": "task"
+                }
+              },
+              "options": [
+                "verify-none",
+                "verify-alphafold",
+                "verify-chai",
+                "verify-boltz"
+              ]
+            },
+            "x-tamarind-type": "next-steps"
+          },
+          "path": "$.properties"
+        }
+      ],
+      "verifyTopK": [
+        {
+          "definition": {
+            "default": 0,
+            "description": "Selects the top K generated sequences by score for verification. Leave blank to verify all generated sequences (default). Sequences are sorted by score, not sampling order. If sent as a string it is parsed as a number and must still satisfy these bounds. Number, at least 0. Only used when verifySequences is set and verifySequences is not verify-none.",
+            "minimum": 0,
+            "pattern": "^\\s*[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)([eE][+-]?[0-9]+)?\\s*$",
+            "title": "Top K by Score",
+            "type": [
+              "number",
+              "string"
+            ],
+            "x-tamarind-constraints": {
+              "activeWhen": {
+                "conditions": [
+                  {
+                    "check": "notEmpty",
+                    "setting": "verifySequences"
+                  },
+                  {
+                    "check": "not-equals",
+                    "setting": "verifySequences",
+                    "value": "verify-none"
+                  }
+                ]
+              },
+              "minimum": 0
+            }
+          },
+          "path": "$.properties"
+        },
+        {
+          "definition": {
+            "min": 0
+          },
+          "path": "$.pipeline.paramBounds"
+        }
+      ]
+    },
+    "sample_or_seed_property_names": []
+  },
+  "schema_version": 1,
+  "status": "validated_no_live_submission",
+  "unknowns": [
+    "Normalized baseline settings and defaults after input registration",
+    "Provider-confirmed estimate and spend-cap units",
+    "Observed job fan-out and verification child jobs",
+    "Sample/seed controls and their cardinality",
+    "Runtime, outputs, terminal behavior and settled billing"
+  ],
+  "upload_performed": true,
+  "validation": {
+    "account_identifier_redacted": true,
+    "blocking_reason": null,
+    "cost": "no_cost_per_provider_contract",
+    "endpoint": "POST /validate-job",
+    "http_status": 200,
+    "normalized_request_obtained": true,
+    "result": {
+      "job_name": "stage1-rfdiffusion-94e2fcedf9",
+      "normalized": {
+        "binderLength": "70",
+        "claude_inference_optimization": "off",
+        "noiseScaleCa": 1,
+        "noiseScaleFrame": 1,
+        "numDesigns": "1",
+        "pdbFile": "<account>/insulin_target.pdb",
+        "targetChains": [
+          "A"
+        ],
+        "task": "Binder Design",
+        "verify": false,
+        "verifySequences": "verify-none",
+        "verifyTopK": 0
+      },
+      "valid": true
+    }
+  }
+}

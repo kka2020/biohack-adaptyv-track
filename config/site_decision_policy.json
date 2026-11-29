@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "policy_id": "stage1-site-decision-3ff02b71-82ab-49bb-bcd6-b256b9ffacb1",
+  "created_utc": "2026-11-29T03:48:27Z",
+  "status": "frozen",
+  "application_status": "not_run",
+  "author": {
+    "name": "Devin",
+    "role": "Stage 1 structural decision-policy reviewer",
+    "session_context": "fresh Devin session",
+    "independent_scientific_reviewer": null
+  },
+  "provenance": {
+    "requirements": {
+      "path": "ROADMAP.md",
+      "lines": "44-76",
+      "sha256": "fcfc3311efe24ad23fa0531512f17c4d303649518508651ae97dc67f54bd2cc1"
+    },
+    "evidence": {
+      "path": "config/site_evidence.json",
+      "schema_version": 1,
+      "sha256": "468093534894ed9c310e2a8f3c1bdfde6a0de1fa6ee966811e436e660b62404d"
+    },
+    "workstream_contract": {
+      "path": ".devin/orchestration/stage1/workstreams.json",
+      "sha256": "45230c8d0fd24dcb32a482b9bc112ff26d4d6b6adc74c805da799fe0682301fe"
+    },
+    "software_dependencies": {
+      "path": "requirements.lock",
+      "python": "3.9",
+      "biopython": "1.85",
+      "numpy": "1.26.4"
+    },
+    "computed_a5_contacts_reviewed_before_freeze": false,
+    "computed_patch_metrics_reviewed_before_freeze": false,
+    "structure_worker_results_requested": false,
+    "freeze_rule": "This policy must be frozen before inspecting computed A5 contacts or patch metrics. Any change to thresholds, formulas, aggregation, or decision logic after result review requires a new policy_id, a new UTC timestamp, an explicit supersedes field, and a new independent review. Results must not be used to tune this version."
+  },
+  "scope": {
+    "purpose": "Predeclared structural eligibility and site-decision rules for Stage 1 only.",
+    "current_primary": null,
+    "current_secondary": null,
+    "current_hotspots": [],
+    "site_or_hotspot_selected_by_this_document": false,
+    "structural_heuristic_notice": "Every numerical cutoff below is a conservative structural screening heuristic, not an experimentally validated affinity, specificity, developability, antigenicity, or assay-compatibility cutoff.",
+    "not_permitted_inferences": [
+      "Contact distance or solvent accessibility must not be interpreted as binding affinity or epitope importance.",
+      "A mapped peptide or alanine-scanning residue must not be represented as an observed atomic antibody contact.",
+      "Absence of a modeled glycan must not be interpreted as absence of assay glycosylation.",
+      "Observed coordinates in one conformation must not be interpreted as proof of the unknown assay conformation or of conformational stability.",
+      "A suitable outcome is eligibility for subsequent review, not approval of a live provider job or large generation run."
+    ]
+  },
+  "reference_and_structural_context": {
+    "reference_sequence": {
+      "uniprot_id": "P08668",
+      "assay_residue_range_inclusive": [649, 1105],
+      "gc_numbering_offset": "gc_position = uniprot_position - 648",
+      "mapping_rule": "Align every actual Gc chain to the reference and validate a residue-mapping table. Never infer a mapping from PDB author numbering alone."
+    },
+    "structures": {
+      "5LJY": {
+        "role": "primary structural view and source of observed A5 complex contacts",
+        "interpretation": "A5-stabilised extended intermediate; not genuine pre-fusion Gc and not a proven match to the assay conformation."
+      },
+      "5LJZ": {
+        "role": "local comparison in isolated-chain and deposited-trimer views",
+        "interpretation": "W115H acidic-pH post-fusion trimer; not the assay monomer.",
+        "mutation_policy": "W115H and every other mutation must remain explicit in mappings. A mutation inside a candidate region or hotspot prevents reference-equivalent passage and requires separate review."
+      }
+    },
+    "required_risk_register": {
+      "expected_soluble_monomer": "The expected assay construct is a soluble monomer, but its atomic conformation is unknown.",
+      "assay_conformation": "unknown",
+      "N280_glycan": {
+        "reference_uniprot_position": 928,
+        "gc_position": 280,
+        "expected_residue": "N",
+        "assay_occupancy": "unknown",
+        "rule": "Do not infer occupancy, non-occupancy, glycan size, or glycan reach from deposited coordinates alone."
+      },
+      "his_tag_placement": "unconfirmed",
+      "A5_stabilisation": "Ordering or geometry observed in 5LJY may depend on A5; removal of A5 does not prove retention of that geometry.",
+      "3D8_evidence": "Peptide mapping and alanine scanning are not an observed atomic 3D8 contact footprint.",
+      "A5_3G1_evidence": "The declared evidence includes an observed A5 complex in 5LJY. It does not establish an observed 3G1 footprint or equivalence between A5 and 3G1; any such claim requires separate evidence and review."
+    }
+  },
+  "candidate_sites": {
+    "3D8": {
+      "preference_rank": 1,
+      "decision_region": {
+        "id": "3D8_full_mapped_peptide",
+        "evidence_claim_id": "3D8_mapped_peptide",
+        "reference": "P08668",
+        "uniprot_range_inclusive": [882, 896],
+        "gc_range_inclusive": [234, 248],
+        "expected_sequence": "GFLCPEFPGSFRKKC",
+        "rule": "This full region is the decision region. The shorter i-strand and key-residue subsets cannot substitute for missing or failed portions of the full region."
+      },
+      "separate_annotations": [
+        {
+          "id": "3D8_i_strand",
+          "evidence_claim_id": "3D8_i_strand",
+          "uniprot_range_inclusive": [890, 896],
+          "gc_range_inclusive": [242, 248],
+          "expected_sequence": "GSFRKKC",
+          "observed_atomic_contact_map": false
+        },
+        {
+          "id": "3D8_key_residues",
+          "evidence_claim_id": "3D8_key_residues",
+          "evidence_type": "peptide_and_alanine_scanning_not_atomic_contacts",
+          "positions": [
+            {"uniprot_position": 885, "gc_position": 237, "expected_residue": "C"},
+            {"uniprot_position": 893, "gc_position": 245, "expected_residue": "R"},
+            {"uniprot_position": 894, "gc_position": 246, "expected_residue": "K"},
+            {"uniprot_position": 895, "gc_position": 247, "expected_residue": "K"},
+            {"uniprot_position": 896, "gc_position": 248, "expected_residue": "C"}
+          ],
+          "rule": "Report all five separately. They receive no exemption from coordinate, exposure, occlusion, coherence, or cleaned-target checks."
+        }
+      ]
+    },
+    "A5_3G1": {
+      "preference_rank": 2,
+      "decision_region": {
+        "id": "A5_observed_contact_footprint_5LJY",
+        "source_pdb_id": "5LJY",
+        "source_claim_id": "A5_complex",
+        "primary_contact_cutoff_angstrom": 4.5,
+        "required_sensitivity_cutoffs_angstrom": [4.0, 4.5, 5.0],
+        "definition": "For each actual Gc chain and each cutoff independently, include a Gc residue when the minimum Euclidean distance between any of its non-hydrogen atoms and any non-hydrogen A5 antibody atom is less than or equal to the cutoff. Use the 4.5 A footprint as the decision region and retain complete 4.0 and 5.0 A maps as sensitivity evidence.",
+        "primary_cutoff_justification": "4.5 A is the middle of the three roadmap-mandated contact radii and is used only as a reproducible structural footprint convention. The 4.0 and 5.0 A maps prevent reliance on a single arbitrary radius.",
+        "monotonicity_invariant": "The 4.0 A residue set must be a subset of the 4.5 A set, which must be a subset of the 5.0 A set for the same chain, model, and alternate-location selection. A violation is an invalid input and makes the site unresolved.",
+        "multiple_chain_rule": "Compute footprints separately for every actual Gc chain. Do not pool chains or average metrics. A chain-specific decision disagreement makes the site unresolved.",
+        "empty_primary_footprint_outcome": "unresolved",
+        "sensitivity_reporting_rule": "Report each residue's first inclusive contact radius and all additions at larger radii. Contact-set changes are descriptive sensitivity evidence; no unvalidated stability score or affinity weight is permitted.",
+        "a5_removal_rule": "Complete all three A5 contact maps before removing A5. A5-Gc contacts define this site and must not subsequently be counted as target occlusion."
+      },
+      "mandatory_disorder_risk_statement": "A5/3G1 remains secondary with unresolved disorder and conformational risk: 5LJY is A5-stabilised, so antibody-associated ordering, geometry after A5 removal, and correspondence to the unknown assay monomer are not established. This statement records risk and does not assert that the site is disordered in every state."
+    }
+  },
+  "software_and_measurement_parameters": {
+    "implementation": {
+      "language": "Python 3.9",
+      "structure_library": "Biopython 1.85",
+      "numeric_library": "NumPy 1.26.4",
+      "parsers": ["Bio.PDB.PDBParser", "Bio.PDB.MMCIFParser"],
+      "parser_rule": "Use the parser matching the digest-addressed source format, retain parser warnings, record the exact input digest and command, and preserve PDB author chain/residue identifiers in outputs.",
+      "distance_implementation": "Euclidean minimum over explicit atom pairs or Bio.PDB.NeighborSearch using the same explicit atom set.",
+      "sasa_implementation": "Bio.PDB.SASA.ShrakeRupley",
+      "sasa_parameters": {
+        "probe_radius_angstrom": 1.4,
+        "n_points_convergence_series": [100, 400, 960],
+        "decision_n_points": 960,
+        "radii": "Biopython 1.85 default atomic radii; no custom radii",
+        "missing_radius_rule": "unresolved; never silently assign a radius or omit the atom"
+      }
+    },
+    "atom_and_model_rules": {
+      "hydrogens_and_deuterium": "Exclude from distances and SASA. Do not add hydrogens.",
+      "water_ions_and_small_ligands": "Exclude from base protein SASA. Evaluate glycans separately as specified below.",
+      "missing_atoms": "Do not rebuild, energy-minimise, regularise, or impute missing residues or side chains before decision metrics.",
+      "crystallographic_symmetry": "Do not generate symmetry mates for the primary decision. Use explicitly deposited chains. Any biological-assembly expansion is a separately labelled sensitivity analysis and cannot turn a fail or unresolved result into a pass.",
+      "models": "Evaluate every deposited model containing decision residues. Do not select the first model silently. Different check classifications across models make the affected check unresolved.",
+      "alternate_locations": "Evaluate every deposited alternate location affecting a decision residue or its contacts at the largest applicable cutoff; record occupancies. Do not use an occupancy cutoff to discard alternatives. Different pass/fail classifications make the affected check unresolved. For non-decision context that does not change a classification, use highest occupancy with lexical altloc order as the deterministic tie-break.",
+      "numeric_comparison": "Compare unrounded coordinates and metrics. Rounding is for reporting only.",
+      "chain_and_residue_identity": "Use pdb_id, model_id, author_chain_id, author_seq_id, insertion_code, residue_name, UniProt position, and Gc position. A blank insertion code is an explicit value, not a missing identifier."
+    },
+    "cleaned_target_exposure_context": {
+      "definition": "The proposed cleaned target contains exactly one verified actual Gc chain spanning the declared target construct, with A5 and other antibodies removed. Base exposure uses protein atoms from the retained Gc chain only; waters, ions, glycans, small ligands, and non-target chains are removed.",
+      "domain_retention": "Retain all target-construct Gc domains on that chain for base SASA; interdomain contacts are measured separately before deciding eligibility.",
+      "requirement": "The cleaned target used for application must be digest-recorded. Every reported hotspot must be looked up again in this cleaned target after all removals.",
+      "unavailable_target_outcome": "unresolved"
+    }
+  },
+  "check_outcome_vocabulary": {
+    "pass": "All declared data needed for the check are present and the explicit heuristic condition is met.",
+    "fail": "All declared data needed for the check are present and the explicit heuristic condition is not met.",
+    "unresolved": "Evidence is missing, ambiguous, inconsistent across relevant views, or lacks a defensible decision threshold. Unresolved is not a pass and must not be converted into unsuitable merely because data are absent."
+  },
+  "metrics_and_checks": {
+    "ordered_coordinates": {
+      "per_residue_measurements": {
+        "backbone_ordered": "N, CA, C, and O are present with finite coordinates; CB is also required for every residue except glycine.",
+        "fully_modeled": "Every expected non-hydrogen atom for the observed residue chemical component is present with finite coordinates. Unknown or ambiguous modified-residue templates are unresolved.",
+        "reference_identity": "Observed residue name and aligned sequence agree with P08668, except for an explicitly documented mutation. A reference mismatch inside the decision region is a fail for reference-equivalent use, not something to hide by remapping."
+      },
+      "site_pass_condition": "Every residue in the full 3D8 decision region or the A5 4.5 A decision region has a unique validated mapping and backbone_ordered=true in 5LJY and in the cleaned target; all corresponding 5LJZ comparison residues are uniquely mapped. At least three residues must additionally be fully modeled so that a hotspot set remains possible.",
+      "site_fail_condition": "A verified sequence/reference mismatch, non-Gc identity, or duplicate mapping prevents the region from representing the declared reference site.",
+      "site_unresolved_condition": "Any required decision residue lacks backbone coordinates, any mapping is ambiguous, fewer than three residues are fully modeled, alternate locations or models change the classification, or a required comparison mapping is unavailable. Missing coordinates are not affirmative evidence of biological unsuitability.",
+      "hotspot_additional_rule": "A hotspot must be both backbone_ordered and fully modeled in the source decision view and in the cleaned target."
+    },
+    "exposure": {
+      "metric_name": "contextual_accessibility_ratio",
+      "formula": "CAR(r) = ASA_context(r) / ASA_isolated(r), where each ASA is the sum of Shrake-Rupley SASA over all non-hydrogen atoms of residue r. ASA_context uses the cleaned-target exposure context. ASA_isolated uses exactly the same residue atom coordinates and radii after removing every atom not belonging to r.",
+      "interpretation": "CAR measures retention of accessibility relative to the same deposited residue conformation in isolation. It is deliberately not represented as a literature-standard normalized RSA or a maximum-ASA value.",
+      "residue_pass_threshold": {
+        "CAR_minimum_inclusive": 0.20,
+        "justification": "A one-fifth retained-accessibility screen is a deliberately modest structural heuristic for removing substantially buried residues. It is not an affinity or antibody-accessibility validation."
+      },
+      "numerical_convergence_rule": "Classify CAR at 100, 400, and 960 sphere points. Use the 960-point value for reporting only if all three give the same pass/fail classification. A classification change is unresolved rather than a reason to choose a favorable sampling level.",
+      "residue_fail_condition": "CAR < 0.20 with the same classification at all three sampling levels and complete coordinates.",
+      "residue_unresolved_condition": "Non-convergence, missing atoms needed for SASA, zero/undefined ASA_isolated, missing radii, or model/alternate-location disagreement.",
+      "site_pass_condition": "At least three decision-region residues have residue-level exposure passes. Site-level suitability additionally requires those residues to yield one coherent, non-occluded 3-6 residue set under all other checks.",
+      "site_fail_condition": "Fewer than three residues pass exposure and every decision residue has a definitive pass/fail exposure result.",
+      "site_unresolved_condition": "Fewer than three definitive exposure passes remain and any residue that could alter that count is unresolved."
+    },
+    "local_geometry": {
+      "measurements": {
+        "peptide_continuity": "For every sequence-adjacent pair within the full 3D8 region and within each contiguous A5 footprint segment, measure C(i)-N(i+1). A continuous segment requires 1.0-1.8 A inclusive. This broad interval detects gross breaks or coordinate anomalies; it is not a high-resolution stereochemical validation.",
+        "nonbonded_clash_screen": "Within the candidate region, non-adjacent residue pairs must have minimum non-hydrogen interresidue distance >= 2.5 A. Exclude same-residue pairs, sequence-adjacent pairs, and deposited SSBOND/LINK covalent pairs. An unannotated close Cys SG-SG pair is unresolved for review, not automatically a clash or a disulfide.",
+        "secondary_structure": "Measure/report if available, but impose no helix, strand, loop, dihedral-angle, or regular-secondary-structure requirement."
+      },
+      "site_pass_condition": "All required peptide-continuity and clash measurements are available and no threshold is violated. Irregular loops are allowed.",
+      "site_fail_condition": "A complete measurement demonstrates a chain discontinuity or non-excluded interresidue heavy-atom distance < 2.5 A within the candidate region.",
+      "site_unresolved_condition": "Required atoms are missing, covalent annotations are ambiguous, or model/alternate-location choices alter the result. No score of geometric quality or probability of correct folding is permitted."
+    },
+    "surface_coherence": {
+      "graph_definition": {
+        "nodes": "Fully modeled decision-region residues with definitive exposure pass and no observed glycan or non-A5 interchain occlusion in the relevant isolated-target view.",
+        "edges": "Connect two nodes when their minimum side-chain heavy-atom distance is <= 5.0 A. For glycine, use CA as the side-chain representative. Sequence adjacency alone is not an edge if this distance is not met.",
+        "distance_justification": "5.0 A is the roadmap's largest explicit local-contact radius, reused as a conservative adjacency convention for a structural patch. It is not an affinity cutoff."
+      },
+      "site_pass_condition": "One connected component contains at least three nodes, and it can support a connected induced subgraph of 3-6 nodes that satisfies every hotspot rule.",
+      "site_fail_condition": "All node classifications are definitive and no connected component contains three nodes.",
+      "site_unresolved_condition": "An unresolved node or edge could change whether a three-node component exists. Do not average away disconnected residues or combine separate sites to reach three nodes."
+    },
+    "glycan_occlusion": {
+      "measurement": "For each candidate residue, compute minimum non-hydrogen atom distance to every deposited glycan, including any modeled glycan at N280. Also report SASA with and without glycan atoms descriptively, without inventing an occupancy or masking threshold.",
+      "residue_occluded_threshold": {
+        "minimum_distance_angstrom_inclusive": 4.5,
+        "justification": "A direct-contact screen at the primary A5 footprint radius conservatively flags local glycan masking. It is a geometric occlusion heuristic, not a prediction of glycan dynamics or assay binding."
+      },
+      "residue_classification": "A deposited glycan contact <= 4.5 A is occluded in that structural view. No deposited glycan contact is non-occluded only for that view; it is not evidence about unknown assay occupancy.",
+      "site_pass_condition": "At least three otherwise eligible, coherent residues have no deposited glycan contact in the cleaned-target/source decision view.",
+      "site_fail_condition": "Complete deposited glycan records show that direct glycan occlusion prevents any eligible 3-6 residue coherent set in the declared target view.",
+      "site_unresolved_condition": "Glycan identity, linkage, coordinates, or model/alternate-location treatment is ambiguous, or a conformation-specific glycan result changes the site classification.",
+      "unknown_assay_occupancy_rule": "N280 assay occupancy remains an explicit unresolved risk for every outcome. No unmodeled glycan envelope or distance-based probability is permitted. Any claim of assay glycan compatibility requires separate scientific review; structural suitability alone does not make that claim."
+    },
+    "domain_and_chain_dependence": {
+      "contact_measurements": {
+        "interdomain_contact": "Minimum non-hydrogen atom distance <= 4.5 A from a candidate residue to a residue assigned to a different Gc domain.",
+        "non_A5_interchain_contact": "Minimum non-hydrogen atom distance <= 4.5 A from a candidate residue to any deposited protein chain other than its own Gc chain and other than A5.",
+        "A5_contact": "Report separately as epitope-defining evidence and possible A5-stabilisation risk; never count it as non-A5 target occlusion.",
+        "trimer_contact": "Report 5LJZ Gc-Gc interchain contacts separately under conformation_dependent_risk, not as an automatic failure."
+      },
+      "domain_boundary_provenance_rule": "This policy deliberately supplies no guessed Gc domain boundaries. Application must record a cited, independently reviewed domain assignment for every target residue. If that assignment is absent or ambiguous, domain dependence is unresolved.",
+      "independence_interpretation": "A contact does not prove energetic dependence, and absence of a contact does not prove independence. These are conservative structural screens for avoiding composite or partner-formed patches.",
+      "site_pass_condition": "At least three coherent, exposed, non-glycan-occluded residues have neither interdomain nor non-A5 interchain contacts in the relevant monomer view, and all required domain assignments are reviewed.",
+      "site_fail_condition": "The declared cleaned target intentionally omits a partner that is required by the target definition itself, or a verified hotspot identifier would require atoms from more than one chain. A contact alone is not sufficient for this fail.",
+      "site_unresolved_condition": "Fewer than three contact-free candidates remain, domain assignments are unavailable, or dependence differs across chains/models/conformations. This requires separate review rather than an invented stability threshold."
+    },
+    "conformation_dependent_risk": {
+      "required_comparisons": [
+        "5LJY A5-stabilised extended intermediate before A5 removal",
+        "5LJY cleaned monomer after A5 removal",
+        "5LJZ isolated Gc chain for local comparison",
+        "5LJZ deposited trimer for occlusion diagnostics only"
+      ],
+      "comparison_metrics": ["ordered_coordinates", "exposure", "local_geometry", "surface_coherence", "glycan_occlusion", "domain_and_chain_dependence"],
+      "trimer_specific_occlusion_rule": "A 5LJZ candidate-residue contact <= 4.5 A to another Gc chain in the deposited trimer, or burial that appears only when the trimer is assembled, is recorded as trimer-specific conformation-dependent risk. It must not by itself cause check failure, site unsuitability, hotspot rejection, or replacement of the 3D8 preference.",
+      "non_trimer_disagreement_rule": "If a mandatory check's site classification differs between 5LJY and the 5LJZ isolated chain for a reason other than trimer-specific occlusion, record conformation-dependent risk and set conformation_dependent_risk=unresolved. Do not average conformations or choose the more favorable one.",
+      "missing_comparison_rule": "If a corresponding comparison cannot be measured, record it explicitly and set conformation_dependent_risk=unresolved unless the missing view is solely the 5LJZ trimer diagnostic.",
+      "A5_secondary_rule": "Regardless of its numerical metrics, A5/3G1 retains the mandatory disorder risk statement and remains secondary. A5/3G1 cannot be promoted to primary automatically by this policy.",
+      "risk_pass_condition": "All required non-trimer comparisons are available without a site-classification disagreement, and all mandatory risk statements are present. Trimer-specific risks may remain annotated without blocking this pass.",
+      "no_similarity_score_rule": "No RMSD, TM-score, disorder probability, or cross-structure correlation threshold is declared. Where such a threshold would be needed to resolve disagreement, use unresolved and separate review rather than inventing precision."
+    }
+  },
+  "site_outcome_aggregation": {
+    "mandatory_checks": [
+      "ordered_coordinates",
+      "exposure",
+      "local_geometry",
+      "surface_coherence",
+      "glycan_occlusion",
+      "domain_and_chain_dependence",
+      "conformation_dependent_risk"
+    ],
+    "outcomes": {
+      "suitable": "Every mandatory check passes and at least one connected set of 3-6 residues satisfies every hotspot eligibility rule in the digest-recorded cleaned target. Suitable is structural eligibility only and still requires independent scientific review.",
+      "unsuitable": "No mandatory check is unresolved and at least one mandatory check has a complete-data fail. Unsuitable applies only to the declared structural view and target, not to all conformations and not to biological binding.",
+      "unresolved": "Any mandatory check is unresolved, including a fail accompanied by unresolved evidence. Record every fail and unresolved reason; unresolved takes precedence over unsuitable to avoid unsupported certainty."
+    },
+    "precedence_order": ["unresolved", "unsuitable", "suitable"],
+    "aggregation_rule": "Evaluate this precedence per site: unresolved if any mandatory check is unresolved; otherwise unsuitable if any mandatory check fails; otherwise suitable only if the final 3-6 hotspot-set requirement is met. Never average check scores or trade one failed mandatory check against another pass.",
+    "final_hotspot_set_requirement": "If all checks pass but no single connected set of 3-6 fully eligible residues exists, set site outcome to unsuitable when all eligibility evidence is definitive, otherwise unresolved."
+  },
+  "hotspot_eligibility": {
+    "count_per_selected_site": {
+      "minimum": 3,
+      "maximum": 6,
+      "rule": "The primary site's set must stand alone. Do not combine primary and secondary residues to reach three. A secondary set, if requested, must independently contain 3-6 eligible residues. Canary use does not waive these per-residue checks."
+    },
+    "required_fields": ["pdb_id", "model_id", "author_chain_id", "author_seq_id", "insertion_code", "residue_name", "uniprot_position", "gc_position", "site_id", "evidence_claim_ids"],
+    "per_residue_requirements": {
+      "identity": "Verified one-to-one PDB/UniProt/Gc mapping, expected reference residue identity, and membership in the site's declared decision region. A5 residues must belong to the 4.5 A footprint; 3D8 residues must belong to the full mapped peptide.",
+      "presence": "The exact PDB author chain, sequence number, insertion code, and residue name must be present and unique in the cleaned target after A5 and other removals. Presence only in the source complex is insufficient.",
+      "coordinates": "backbone_ordered=true and fully_modeled=true, with no model/alternate-location eligibility disagreement.",
+      "exposure": "Definitive contextual_accessibility_ratio pass under the declared convergence rule.",
+      "glycan_non_occlusion": "No deposited glycan contact <= 4.5 A in the cleaned-target/source decision view; unknown assay N280 occupancy remains annotated.",
+      "chain_and_domain": "On the single retained Gc chain, with no non-A5 interchain contact and no unresolved or unreviewed interdomain dependence in the monomer target view.",
+      "geometry": "No local-geometry fail and no unresolved local geometry that affects the residue or its selected patch edges.",
+      "conformation": "No non-trimer conformational disagreement affecting eligibility. Trimer-specific 5LJZ occlusion must be attached as a risk annotation but is not automatic rejection.",
+      "evidence_annotation": "For 3D8, label full-peptide, i-strand, and alanine-scanning-key membership independently. For A5, label contact membership at 4.0, 4.5, and 5.0 A independently. Neither annotation may override exposure or occlusion requirements."
+    },
+    "set_requirements": {
+      "size_inclusive": [3, 6],
+      "surface_graph": "All selected residues must form one connected induced subgraph under the 5.0 A side-chain adjacency definition.",
+      "non_substitution": "Do not substitute the i-strand for the full 3D8 region, convert peptide/alanine-scanning evidence into atomic contacts, or select A5-only antibody residues as target hotspots.",
+      "ranking_rule": "No numerical ranking by contact distance, SASA, or an invented weighted score is authorized. If more than six residues are eligible, an independent scientific reviewer must document the 3-6 choice using declared biological evidence and structural connectivity without changing this policy post hoc.",
+      "insufficient_set_rule": "Fewer than three eligible residues cannot be padded with exposed residues outside the decision region. The site follows the final_hotspot_set_requirement instead."
+    }
+  },
+  "primary_secondary_and_run_decision": {
+    "mandatory_preference": "3D8 becomes primary if and only if its site outcome is suitable under every declared check. A5/3G1 remains secondary and its disorder/conformational risk statement is mandatory. Failure, unresolved status, or a numerically more favorable A5 metric does not permit automatic promotion of A5/3G1.",
+    "secondary_eligibility": "A5/3G1 may generate a secondary hotspot set only when its own outcome is suitable. If unresolved or unsuitable, it remains recorded as the secondary candidate with its risk and reasons but is not generation-eligible.",
+    "decision_matrix": [
+      {"3D8": "suitable", "A5_3G1": "suitable", "primary": "3D8", "secondary": "A5_3G1", "run_scope": "non_canary_candidate_for_primary_and_secondary", "required_action": "Independent scientific review and all other Stage 1 gates remain mandatory."},
+      {"3D8": "suitable", "A5_3G1": "unresolved", "primary": "3D8", "secondary": "A5_3G1", "run_scope": "non_canary_candidate_for_primary_only", "required_action": "Block secondary generation until resolved; retain A5/3G1 disorder risk."},
+      {"3D8": "suitable", "A5_3G1": "unsuitable", "primary": "3D8", "secondary": "A5_3G1", "run_scope": "non_canary_candidate_for_primary_only", "required_action": "Do not generate against the unsuitable secondary view; retain its risk and fail reasons."},
+      {"3D8": "unresolved", "A5_3G1": "suitable", "primary": null, "secondary": "A5_3G1", "run_scope": "blocked_pending_separate_review", "required_action": "Resolve the preferred 3D8 site first; do not automatically promote A5/3G1."},
+      {"3D8": "unresolved", "A5_3G1": "unresolved", "primary": null, "secondary": "A5_3G1", "run_scope": "canary_only", "required_action": "Present both unresolved outcomes and all risks honestly. Large generation is blocked. A canary still requires 3-6 individually verified exposed non-occluded hotspots in its cleaned target; if no such set exists, no canary is authorized."},
+      {"3D8": "unresolved", "A5_3G1": "unsuitable", "primary": null, "secondary": "A5_3G1", "run_scope": "blocked_pending_separate_review", "required_action": "Do not treat unresolved 3D8 evidence as failure or the unsuitable secondary as a fallback."},
+      {"3D8": "unsuitable", "A5_3G1": "suitable", "primary": null, "secondary": "A5_3G1", "run_scope": "blocked_pending_separate_review", "required_action": "A5/3G1 remains secondary; any change to this hierarchy requires a separately reviewed successor policy."},
+      {"3D8": "unsuitable", "A5_3G1": "unresolved", "primary": null, "secondary": "A5_3G1", "run_scope": "blocked_pending_separate_review", "required_action": "No suitable primary exists under this policy; resolve secondary evidence and review the hierarchy separately."},
+      {"3D8": "unsuitable", "A5_3G1": "unsuitable", "primary": null, "secondary": "A5_3G1", "run_scope": "no_generation", "required_action": "Record complete-data structural failures without claiming universal biological unsuitability."}
+    ],
+    "canary_only_definition": "Canary-only is the run-scope outcome specifically required when both site outcomes are unresolved. It is not a site outcome, not a successful validation, and not evidence that either site is suitable. It does not waive target parsing, mapping validation, hotspot presence, independent review, explicit normalized-request approval, or spend-cap requirements.",
+    "large_generation_rule": "Large generation remains blocked until the selected target parses, mappings validate, a primary/secondary decision is recorded under this matrix, and 3-6 eligible hotspots are verified in the cleaned target, in addition to every external Stage 1 approval gate."
+  },
+  "required_application_record": {
+    "policy_identity": ["policy_id", "policy_file_sha256", "status"],
+    "input_identity": ["snapshot_digests", "source_PDB_ids", "P08668_sequence_digest", "cleaned_target_digest", "residue_mapping_table_digest"],
+    "execution": ["UTC timestamp", "exact command", "Python/Biopython/NumPy versions", "parser warnings", "all software parameters"],
+    "contact_evidence": ["A5 4.0/4.5/5.0 A per-chain residue maps", "monotonicity validation", "3D8 full/i-strand/key-residue maps kept separate"],
+    "per_residue_evidence": ["identifiers", "ordered atoms", "CAR at 100/400/960 points", "geometry measurements", "graph nodes/edges", "glycan contacts", "domain/chain contacts", "all model/altloc classifications"],
+    "risks": ["assay conformation unknown", "A5 stabilisation", "A5/3G1 disorder risk", "5LJZ W115H/post-fusion context", "trimer-specific occlusion", "N280 occupancy unknown", "His-tag placement unconfirmed"],
+    "decision": ["per-check outcomes and reasons", "site outcomes", "decision-matrix branch", "primary/secondary record", "3-6 hotspot records", "cleaned-target lookup proof", "independent reviewer identity/date/disposition"],
+    "prohibition": "Do not overwrite this frozen policy with measured values or results. Store the application record separately."
+  },
+  "deliberately_unresolved_or_separate_review": [
+    "No atomic conformation is asserted for the soluble assay monomer.",
+    "No assay N280 glycan occupancy, glycan size, or unmodeled glycan-reach threshold is asserted.",
+    "No His-tag placement is asserted.",
+    "No Gc domain boundaries are invented; reviewed external domain assignments are required or domain dependence remains unresolved.",
+    "No quantitative disorder probability, cross-conformation similarity cutoff, affinity cutoff, or weighted structural score is defined.",
+    "Non-trimer cross-conformation disagreement remains unresolved for separate scientific review; trimer-specific 5LJZ occlusion is risk-only.",
+    "A5/3G1 is not automatically promoted if 3D8 is unsuitable or unresolved; changing that hierarchy requires a successor policy and independent review.",
+    "Ranking among more than six otherwise eligible hotspots requires documented independent scientific judgment rather than a post hoc numerical score.",
+    "The declared inputs do not establish an observed 3G1 footprint or A5/3G1 equivalence; any such biological claim requires separate evidence and review."
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "account_validation": {
+    "reason": "No credential was read and no account-scoped endpoint was called.",
+    "status": "not_attempted"
+  },
+  "behavior": [
+    {
+      "evidence": "public_catalog.tool",
+      "id": "public_tool_contract",
+      "scope": "public_catalog",
+      "status": "observed"
+    },
+    {
+      "id": "remote_validate_job_contract",
+      "scope": "provider_documentation",
+      "source": "https://app.tamarind.bio/api-docs/validate-job",
+      "status": "documented"
+    },
+    {
+      "id": "account_validation",
+      "scope": "live_account",
+      "status": "unknown"
+    },
+    {
+      "id": "job_lifecycle",
+      "scope": "live_account",
+      "status": "unknown"
+    },
+    {
+      "id": "settled_cost",
+      "scope": "live_account",
+      "status": "unknown"
+    },
+    {
+      "id": "numDesigns",
+      "scope": "live_account",
+      "status": "unknown"
+    },
+    {
+      "id": "verification",
+      "scope": "live_account",
+      "status": "unknown"
+    },
+    {
+      "id": "samples_and_seeds",
+      "scope": "live_account",
+      "status": "unknown"
+    },
+    {
+      "id": "batch_pricing",
+      "scope": "live_account",
+      "status": "unknown"
+    }
+  ],
+  "documentation": [
+    "https://app.tamarind.bio/api-docs/tools",
+    "https://app.tamarind.bio/api-docs/validate-job",
+    "https://app.tamarind.bio/api-docs/jobs",
+    "https://app.tamarind.bio/api-docs/result"
+  ],
+  "example_provenance": {
+    "kind": "provider_supplied_nonviral_example",
+    "note": "The ESMFold example is a dry-run baseline only. It cannot establish RFdiffusion numDesigns, verification, sample, or seed billing semantics.",
+    "source": "https://app.tamarind.bio/api-docs/validate-job"
+  },
+  "execution_mode": "public_catalog_dry_run",
+  "generated_at": "2026-11-29T03:33:10Z",
+  "interpretation_limits": [
+    "Public catalog observation is not account-scoped validation or a live compute result.",
+    "Mock failures test client behavior only and never establish provider failure rates or billing.",
+    "No baseline cost, batch pricing, runtime, output inventory, or ledger delta was observed."
+  ],
+  "live_job_submitted": false,
+  "live_submission": {
+    "approved": false,
+    "spend_cap": null
+  },
+  "local_validation": {
+    "checks": [
+      {
+        "field": "sequence",
+        "present": true,
+        "required": true
+      }
+    ],
+    "conditional_requirements_not_evaluated": [],
+    "errors": [],
+    "limitations": [
+      "Public catalog validation covers documented required settings, not account entitlements or optional-field defaults.",
+      "Account-scoped /validate-job was not called."
+    ],
+    "valid": true
+  },
+  "mock_contract_checks": [
+    {
+      "evidence_type": "mock",
+      "name": "invalid_validation",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "http_failure_status",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "rate_limit_retry",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "terminal_failure",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "pagination",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "submission_timeout_reconciliation",
+      "status": "pass"
+    },
+    {
+      "evidence_type": "mock",
+      "name": "signed_url_and_key_redaction",
+      "status": "pass"
+    }
+  ],
+  "provider": "tamarind",
+  "public_catalog": {
+    "catalog_count": 1,
+    "retrieved_at": "2026-11-29T03:33:10Z",
+    "scope": "unauthenticated_public_documentation",
+    "source_url": "https://app.tamarind.bio/tools.json?type=esmfold",
+    "status": "observed",
+    "tool": {
+      "description": "Predict protein structure given a sequence",
+      "displayName": "ESMFold",
+      "finetune": false,
+      "requiredSettings": [
+        {
+          "alphabet": "ACDEFGHIKLMNPQRSTVWY: ",
+          "maxLength": 2048,
+          "maxLengthNote": "ESMFold runs out of GPU memory above about 2,000 residues. Split a large protein into domains, or fold the chains of a large complex separately.",
+          "name": "sequence",
+          "type": "sequence"
+        }
+      ],
+      "type": "esmfold"
+    }
+  },
+  "questions": [
+    {
+      "id": "account_validation",
+      "question": "Does account-scoped /validate-job accept the normalized request, and which defaults does it add?",
+      "status": "unknown"
+    },
+    {
+      "id": "job_lifecycle",
+      "question": "What queue time, runtime, terminal status, and output inventory are observed for a live baseline?",
+      "status": "unknown"
+    },
+    {
+      "id": "settled_cost",
+      "question": "What settled job-level WeightedHours or account ledger delta is observed for the baseline?",
+      "status": "unknown"
+    },
+    {
+      "id": "numDesigns",
+      "question": "Does RFdiffusion numDesigns expand into one provider job or multiple billed jobs?",
+      "status": "unknown"
+    },
+    {
+      "id": "verification",
+      "question": "Does verify=true create additional billed jobs?",
+      "status": "unknown"
+    },
+    {
+      "id": "samples_and_seeds",
+      "question": "How are samples and seeds counted as requests, provider jobs, outputs, and billed units?",
+      "status": "unknown"
+    },
+    {
+      "id": "batch_pricing",
+      "question": "How does billing change when exactly one design, verification, sample, or seed parameter is varied?",
+      "status": "unknown"
+    }
+  ],
+  "request": {
+    "proposed_job_name": "stage1-esmfold-40144395fc",
+    "request_digest": "40144395fcbd9c36b8af3b9d803ccdda253ed16dcf7a4624f61df69d15ea2a1a",
+    "settings": {
+      "sequence": "MKTAYIAKQRQISFVKSHFSRQLEERLGLIEVQ"
+    },
+    "type": "esmfold"
+  },
+  "run_id": "audit-e293c149206e3e48",
+  "schema_version": 1,
+  "status": "dry_run",
+  "summary": {
+    "live_provider_jobs": 0,
+    "local_payload_validation": "pass; required settings only",
+    "public_catalog_tool": "esmfold observed in the unauthenticated catalog",
+    "rf_diffusion_batch_semantics": "unknown; the nonviral ESMFold example cannot establish them",
+    "settled_cost": "unknown"
+  }
+}

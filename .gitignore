@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+artifacts/stage1/orchestration/*-session.json
+artifacts/stage1/audit-e293c149206e3e48/provider_account/baseline_corrected/

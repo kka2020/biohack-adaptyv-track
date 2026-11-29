@@ -1,0 +1,915 @@
+pdb_id	entity_id	label_asym_id	auth_asym_id	model_id	label_seq_id	auth_seq_id	insertion_code	gc_position	uniprot_position	expected_residue	deposited_residue	coordinate_status	discrepancy
+5LJY	1	A	A		1			1	649	S	S	deposited_without_coordinates	
+5LJY	1	A	A		2			2	650	E	E	deposited_without_coordinates	
+5LJY	1	A	A		3			3	651	T	T	deposited_without_coordinates	
+5LJY	1	A	A		4			4	652	P	P	deposited_without_coordinates	
+5LJY	1	A	A		5			5	653	L	L	deposited_without_coordinates	
+5LJY	1	A	A		6			6	654	T	T	deposited_without_coordinates	
+5LJY	1	A	A		7			7	655	P	P	deposited_without_coordinates	
+5LJY	1	A	A		8			8	656	V	V	deposited_without_coordinates	
+5LJY	1	A	A		9			9	657	W	W	deposited_without_coordinates	
+5LJY	1	A	A		10			10	658	N	N	deposited_without_coordinates	
+5LJY	1	A	A		11			11	659	D	D	deposited_without_coordinates	
+5LJY	1	A	A		12			12	660	N	N	deposited_without_coordinates	
+5LJY	1	A	A		13			13	661	A	A	deposited_without_coordinates	
+5LJY	1	A	A		14			14	662	H	H	deposited_without_coordinates	
+5LJY	1	A	A	1	15	15		15	663	G	G	observed	
+5LJY	1	A	A	1	16	16		16	664	V	V	observed	
+5LJY	1	A	A	1	17	17		17	665	G	G	observed	
+5LJY	1	A	A	1	18	18		18	666	S	S	observed	
+5LJY	1	A	A	1	19	19		19	667	V	V	observed	
+5LJY	1	A	A	1	20	20		20	668	P	P	observed	
+5LJY	1	A	A	1	21	21		21	669	M	M	observed	
+5LJY	1	A	A	1	22	22		22	670	H	H	observed	
+5LJY	1	A	A	1	23	23		23	671	T	T	observed	
+5LJY	1	A	A	1	24	24		24	672	D	D	observed	
+5LJY	1	A	A	1	25	25		25	673	L	L	observed	
+5LJY	1	A	A	1	26	26		26	674	E	E	observed	
+5LJY	1	A	A	1	27	27		27	675	L	L	observed	
+5LJY	1	A	A	1	28	28		28	676	D	D	observed	
+5LJY	1	A	A	1	29	29		29	677	F	F	observed	
+5LJY	1	A	A	1	30	30		30	678	S	S	observed	
+5LJY	1	A	A	1	31	31		31	679	L	L	observed	
+5LJY	1	A	A	1	32	32		32	680	T	T	observed	
+5LJY	1	A	A	1	33	33		33	681	S	S	observed	
+5LJY	1	A	A	1	34	34		34	682	S	S	observed	
+5LJY	1	A	A	1	35	35		35	683	S	S	observed	
+5LJY	1	A	A	1	36	36		36	684	K	K	observed	
+5LJY	1	A	A	1	37	37		37	685	Y	Y	observed	
+5LJY	1	A	A	1	38	38		38	686	T	T	observed	
+5LJY	1	A	A	1	39	39		39	687	Y	Y	observed	
+5LJY	1	A	A	1	40	40		40	688	R	R	observed	
+5LJY	1	A	A	1	41	41		41	689	R	R	observed	
+5LJY	1	A	A	1	42	42		42	690	K	K	observed	
+5LJY	1	A	A	1	43	43		43	691	L	L	observed	
+5LJY	1	A	A	1	44	44		44	692	T	T	observed	
+5LJY	1	A	A	1	45	45		45	693	N	N	observed	
+5LJY	1	A	A	1	46	46		46	694	P	P	observed	
+5LJY	1	A	A	1	47	47		47	695	L	L	observed	
+5LJY	1	A	A	1	48	48		48	696	E	E	observed	
+5LJY	1	A	A	1	49	49		49	697	E	E	observed	
+5LJY	1	A	A	1	50	50		50	698	A	A	observed	
+5LJY	1	A	A	1	51	51		51	699	Q	Q	observed	
+5LJY	1	A	A	1	52	52		52	700	S	S	observed	
+5LJY	1	A	A	1	53	53		53	701	I	I	observed	
+5LJY	1	A	A	1	54	54		54	702	D	D	observed	
+5LJY	1	A	A	1	55	55		55	703	L	L	observed	
+5LJY	1	A	A	1	56	56		56	704	H	H	observed	
+5LJY	1	A	A	1	57	57		57	705	I	I	observed	
+5LJY	1	A	A	1	58	58		58	706	E	E	observed	
+5LJY	1	A	A	1	59	59		59	707	I	I	observed	
+5LJY	1	A	A	1	60	60		60	708	E	E	observed	
+5LJY	1	A	A	1	61	61		61	709	E	E	observed	
+5LJY	1	A	A	1	62	62		62	710	Q	Q	observed	
+5LJY	1	A	A	1	63	63		63	711	T	T	observed	
+5LJY	1	A	A	1	64	64		64	712	I	I	observed	
+5LJY	1	A	A	1	65	65		65	713	G	G	observed	
+5LJY	1	A	A	1	66	66		66	714	V	V	observed	
+5LJY	1	A	A	1	67	67		67	715	D	D	observed	
+5LJY	1	A	A	1	68	68		68	716	V	V	observed	
+5LJY	1	A	A	1	69	69		69	717	H	H	observed	
+5LJY	1	A	A	1	70	70		70	718	A	A	observed	
+5LJY	1	A	A	1	71	71		71	719	L	L	observed	
+5LJY	1	A	A	1	72	72		72	720	G	G	observed	
+5LJY	1	A	A	1	73	73		73	721	H	H	observed	
+5LJY	1	A	A	1	74	74		74	722	W	W	observed	
+5LJY	1	A	A	1	75	75		75	723	F	F	observed	
+5LJY	1	A	A	1	76	76		76	724	D	D	observed	
+5LJY	1	A	A	1	77	77		77	725	G	G	observed	
+5LJY	1	A	A	1	78	78		78	726	R	R	observed	
+5LJY	1	A	A	1	79	79		79	727	L	L	observed	
+5LJY	1	A	A	1	80	80		80	728	N	N	observed	
+5LJY	1	A	A	1	81	81		81	729	L	L	observed	
+5LJY	1	A	A	1	82	82		82	730	K	K	observed	
+5LJY	1	A	A	1	83	83		83	731	T	T	observed	
+5LJY	1	A	A	1	84	84		84	732	S	S	observed	
+5LJY	1	A	A	1	85	85		85	733	F	F	observed	
+5LJY	1	A	A	1	86	86		86	734	H	H	observed	
+5LJY	1	A	A		87			87	735	C	C	deposited_without_coordinates	
+5LJY	1	A	A		88			88	736	Y	Y	deposited_without_coordinates	
+5LJY	1	A	A		89			89	737	G	G	deposited_without_coordinates	
+5LJY	1	A	A	1	90	90		90	738	A	A	observed	
+5LJY	1	A	A	1	91	91		91	739	C	C	observed	
+5LJY	1	A	A	1	92	92		92	740	T	T	observed	
+5LJY	1	A	A	1	93	93		93	741	K	K	observed	
+5LJY	1	A	A	1	94	94		94	742	Y	Y	observed	
+5LJY	1	A	A	1	95	95		95	743	E	E	observed	
+5LJY	1	A	A	1	96	96		96	744	Y	Y	observed	
+5LJY	1	A	A	1	97	97		97	745	P	P	observed	
+5LJY	1	A	A	1	98	98		98	746	W	W	observed	
+5LJY	1	A	A	1	99	99		99	747	H	H	observed	
+5LJY	1	A	A	1	100	100		100	748	T	T	observed	
+5LJY	1	A	A	1	101	101		101	749	A	A	observed	
+5LJY	1	A	A	1	102	102		102	750	K	K	observed	
+5LJY	1	A	A	1	103	103		103	751	C	C	observed	
+5LJY	1	A	A	1	104	104		104	752	H	H	observed	
+5LJY	1	A	A	1	105	105		105	753	Y	Y	observed	
+5LJY	1	A	A	1	106	106		106	754	E	E	observed	
+5LJY	1	A	A	1	107	107		107	755	R	R	observed	
+5LJY	1	A	A		108			108	756	D	D	deposited_without_coordinates	
+5LJY	1	A	A		109			109	757	Y	Y	deposited_without_coordinates	
+5LJY	1	A	A		110			110	758	Q	Q	deposited_without_coordinates	
+5LJY	1	A	A		111			111	759	Y	Y	deposited_without_coordinates	
+5LJY	1	A	A		112			112	760	E	E	deposited_without_coordinates	
+5LJY	1	A	A		113			113	761	T	T	deposited_without_coordinates	
+5LJY	1	A	A		114			114	762	S	S	deposited_without_coordinates	
+5LJY	1	A	A		115			115	763	W	W	deposited_without_coordinates	
+5LJY	1	A	A		116			116	764	G	G	deposited_without_coordinates	
+5LJY	1	A	A		117			117	765	C	C	deposited_without_coordinates	
+5LJY	1	A	A		118			118	766	N	N	deposited_without_coordinates	
+5LJY	1	A	A		119			119	767	P	P	deposited_without_coordinates	
+5LJY	1	A	A		120			120	768	S	S	deposited_without_coordinates	
+5LJY	1	A	A		121			121	769	D	D	deposited_without_coordinates	
+5LJY	1	A	A		122			122	770	C	C	deposited_without_coordinates	
+5LJY	1	A	A		123			123	771	P	P	deposited_without_coordinates	
+5LJY	1	A	A		124			124	772	G	G	deposited_without_coordinates	
+5LJY	1	A	A		125			125	773	V	V	deposited_without_coordinates	
+5LJY	1	A	A		126			126	774	G	G	deposited_without_coordinates	
+5LJY	1	A	A		127			127	775	T	T	deposited_without_coordinates	
+5LJY	1	A	A		128			128	776	G	G	deposited_without_coordinates	
+5LJY	1	A	A	1	129	129		129	777	C	C	observed	
+5LJY	1	A	A	1	130	130		130	778	T	T	observed	
+5LJY	1	A	A	1	131	131		131	779	A	A	observed	
+5LJY	1	A	A	1	132	132		132	780	C	C	observed	
+5LJY	1	A	A	1	133	133		133	781	G	G	observed	
+5LJY	1	A	A	1	134	134		134	782	L	L	observed	
+5LJY	1	A	A	1	135	135		135	783	Y	Y	observed	
+5LJY	1	A	A	1	136	136		136	784	L	L	observed	
+5LJY	1	A	A	1	137	137		137	785	D	D	observed	
+5LJY	1	A	A	1	138	138		138	786	Q	Q	observed	
+5LJY	1	A	A	1	139	139		139	787	L	L	observed	
+5LJY	1	A	A	1	140	140		140	788	K	K	observed	
+5LJY	1	A	A	1	141	141		141	789	P	P	observed	
+5LJY	1	A	A	1	142	142		142	790	V	V	observed	
+5LJY	1	A	A	1	143	143		143	791	G	G	observed	
+5LJY	1	A	A	1	144	144		144	792	S	S	observed	
+5LJY	1	A	A	1	145	145		145	793	A	A	observed	
+5LJY	1	A	A	1	146	146		146	794	Y	Y	observed	
+5LJY	1	A	A	1	147	147		147	795	K	K	observed	
+5LJY	1	A	A	1	148	148		148	796	I	I	observed	
+5LJY	1	A	A	1	149	149		149	797	I	I	observed	
+5LJY	1	A	A	1	150	150		150	798	T	T	observed	
+5LJY	1	A	A	1	151	151		151	799	I	I	observed	
+5LJY	1	A	A	1	152	152		152	800	R	R	observed	
+5LJY	1	A	A	1	153	153		153	801	Y	Y	observed	
+5LJY	1	A	A	1	154	154		154	802	S	S	observed	
+5LJY	1	A	A	1	155	155		155	803	R	R	observed	
+5LJY	1	A	A	1	156	156		156	804	R	R	observed	
+5LJY	1	A	A	1	157	157		157	805	V	V	observed	
+5LJY	1	A	A	1	158	158		158	806	C	C	observed	
+5LJY	1	A	A	1	159	159		159	807	V	V	observed	
+5LJY	1	A	A	1	160	160		160	808	Q	Q	observed	
+5LJY	1	A	A	1	161	161		161	809	F	F	observed	
+5LJY	1	A	A	1	162	162		162	810	G	G	observed	
+5LJY	1	A	A	1	163	163		163	811	E	E	observed	
+5LJY	1	A	A	1	164	164		164	812	E	E	observed	
+5LJY	1	A	A	1	165	165		165	813	N	N	observed	
+5LJY	1	A	A	1	166	166		166	814	L	L	observed	
+5LJY	1	A	A	1	167	167		167	815	C	C	observed	
+5LJY	1	A	A	1	168	168		168	816	K	K	observed	
+5LJY	1	A	A	1	169	169		169	817	I	I	observed	
+5LJY	1	A	A	1	170	170		170	818	I	I	observed	
+5LJY	1	A	A	1	171	171		171	819	D	D	observed	
+5LJY	1	A	A	1	172	172		172	820	M	M	observed	
+5LJY	1	A	A	1	173	173		173	821	N	N	observed	
+5LJY	1	A	A	1	174	174		174	822	D	D	observed	
+5LJY	1	A	A	1	175	175		175	823	C	C	observed	
+5LJY	1	A	A	1	176	176		176	824	F	F	observed	
+5LJY	1	A	A	1	177	177		177	825	V	V	observed	
+5LJY	1	A	A	1	178	178		178	826	S	S	observed	
+5LJY	1	A	A	1	179	179		179	827	R	R	observed	
+5LJY	1	A	A	1	180	180		180	828	H	H	observed	
+5LJY	1	A	A	1	181	181		181	829	V	V	observed	
+5LJY	1	A	A	1	182	182		182	830	K	K	observed	
+5LJY	1	A	A	1	183	183		183	831	V	V	observed	
+5LJY	1	A	A	1	184	184		184	832	C	C	observed	
+5LJY	1	A	A	1	185	185		185	833	I	I	observed	
+5LJY	1	A	A	1	186	186		186	834	I	I	observed	
+5LJY	1	A	A	1	187	187		187	835	G	G	observed	
+5LJY	1	A	A	1	188	188		188	836	T	T	observed	
+5LJY	1	A	A	1	189	189		189	837	V	V	observed	
+5LJY	1	A	A	1	190	190		190	838	S	S	observed	
+5LJY	1	A	A	1	191	191		191	839	K	K	observed	
+5LJY	1	A	A	1	192	192		192	840	F	F	observed	
+5LJY	1	A	A	1	193	193		193	841	S	S	observed	
+5LJY	1	A	A	1	194	194		194	842	Q	Q	observed	
+5LJY	1	A	A	1	195	195		195	843	G	G	observed	
+5LJY	1	A	A	1	196	196		196	844	D	D	observed	
+5LJY	1	A	A	1	197	197		197	845	T	T	observed	
+5LJY	1	A	A	1	198	198		198	846	L	L	observed	
+5LJY	1	A	A	1	199	199		199	847	L	L	observed	
+5LJY	1	A	A	1	200	200		200	848	F	F	observed	
+5LJY	1	A	A	1	201	201		201	849	F	F	observed	
+5LJY	1	A	A	1	202	202		202	850	G	G	observed	
+5LJY	1	A	A	1	203	203		203	851	P	P	observed	
+5LJY	1	A	A	1	204	204		204	852	L	L	observed	
+5LJY	1	A	A		205			205	853	E	E	deposited_without_coordinates	
+5LJY	1	A	A		206			206	854	G	G	deposited_without_coordinates	
+5LJY	1	A	A	1	207	207		207	855	G	G	observed	
+5LJY	1	A	A	1	208	208		208	856	G	G	observed	
+5LJY	1	A	A	1	209	209		209	857	L	L	observed	
+5LJY	1	A	A	1	210	210		210	858	I	I	observed	
+5LJY	1	A	A	1	211	211		211	859	F	F	observed	
+5LJY	1	A	A	1	212	212		212	860	K	K	observed	
+5LJY	1	A	A	1	213	213		213	861	H	H	observed	
+5LJY	1	A	A	1	214	214		214	862	W	W	observed	
+5LJY	1	A	A	1	215	215		215	863	C	C	observed	
+5LJY	1	A	A	1	216	216		216	864	T	T	observed	
+5LJY	1	A	A	1	217	217		217	865	S	S	observed	
+5LJY	1	A	A	1	218	218		218	866	T	T	observed	
+5LJY	1	A	A	1	219	219		219	867	C	C	observed	
+5LJY	1	A	A	1	220	220		220	868	Q	Q	observed	
+5LJY	1	A	A	1	221	221		221	869	F	F	observed	
+5LJY	1	A	A	1	222	222		222	870	G	G	observed	
+5LJY	1	A	A	1	223	223		223	871	D	D	observed	
+5LJY	1	A	A	1	224	224		224	872	P	P	observed	
+5LJY	1	A	A	1	225	225		225	873	G	G	observed	
+5LJY	1	A	A	1	226	226		226	874	D	D	observed	
+5LJY	1	A	A	1	227	227		227	875	I	I	observed	
+5LJY	1	A	A	1	228	228		228	876	M	M	observed	
+5LJY	1	A	A	1	229	229		229	877	S	S	observed	
+5LJY	1	A	A	1	230	230		230	878	P	P	observed	
+5LJY	1	A	A	1	231	231		231	879	R	R	observed	
+5LJY	1	A	A	1	232	232		232	880	D	D	observed	
+5LJY	1	A	A	1	233	233		233	881	K	K	observed	
+5LJY	1	A	A	1	234	234		234	882	G	G	observed	
+5LJY	1	A	A	1	235	235		235	883	F	F	observed	
+5LJY	1	A	A	1	236	236		236	884	L	L	observed	
+5LJY	1	A	A	1	237	237		237	885	C	C	observed	
+5LJY	1	A	A	1	238	238		238	886	P	P	observed	
+5LJY	1	A	A	1	239	239		239	887	E	E	observed	
+5LJY	1	A	A	1	240	240		240	888	F	F	observed	
+5LJY	1	A	A	1	241	241		241	889	P	P	observed	
+5LJY	1	A	A	1	242	242		242	890	G	G	observed	
+5LJY	1	A	A	1	243	243		243	891	S	S	observed	
+5LJY	1	A	A	1	244	244		244	892	F	F	observed	
+5LJY	1	A	A	1	245	245		245	893	R	R	observed	
+5LJY	1	A	A	1	246	246		246	894	K	K	observed	
+5LJY	1	A	A	1	247	247		247	895	K	K	observed	
+5LJY	1	A	A	1	248	248		248	896	C	C	observed	
+5LJY	1	A	A	1	249	249		249	897	N	N	observed	
+5LJY	1	A	A	1	250	250		250	898	F	F	observed	
+5LJY	1	A	A	1	251	251		251	899	A	A	observed	
+5LJY	1	A	A	1	252	252		252	900	T	T	observed	
+5LJY	1	A	A	1	253	253		253	901	T	T	observed	
+5LJY	1	A	A	1	254	254		254	902	P	P	observed	
+5LJY	1	A	A	1	255	255		255	903	I	I	observed	
+5LJY	1	A	A	1	256	256		256	904	C	C	observed	
+5LJY	1	A	A	1	257	257		257	905	E	E	observed	
+5LJY	1	A	A	1	258	258		258	906	Y	Y	observed	
+5LJY	1	A	A	1	259	259		259	907	D	D	observed	
+5LJY	1	A	A	1	260	260		260	908	G	G	observed	
+5LJY	1	A	A	1	261	261		261	909	N	N	observed	
+5LJY	1	A	A	1	262	262		262	910	M	M	observed	
+5LJY	1	A	A	1	263	263		263	911	V	V	observed	
+5LJY	1	A	A	1	264	264		264	912	S	S	observed	
+5LJY	1	A	A	1	265	265		265	913	G	G	observed	
+5LJY	1	A	A	1	266	266		266	914	Y	Y	observed	
+5LJY	1	A	A	1	267	267		267	915	K	K	observed	
+5LJY	1	A	A	1	268	268		268	916	K	K	observed	
+5LJY	1	A	A	1	269	269		269	917	V	V	observed	
+5LJY	1	A	A	1	270	270		270	918	M	M	observed	
+5LJY	1	A	A	1	271	271		271	919	A	A	observed	
+5LJY	1	A	A	1	272	272		272	920	T	T	observed	
+5LJY	1	A	A	1	273	273		273	921	I	I	observed	
+5LJY	1	A	A	1	274	274		274	922	D	D	observed	
+5LJY	1	A	A	1	275	275		275	923	S	S	observed	
+5LJY	1	A	A	1	276	276		276	924	F	F	observed	
+5LJY	1	A	A	1	277	277		277	925	Q	Q	observed	
+5LJY	1	A	A	1	278	278		278	926	S	S	observed	
+5LJY	1	A	A	1	279	279		279	927	F	F	observed	
+5LJY	1	A	A	1	280	280		280	928	N	N	observed	
+5LJY	1	A	A	1	281	281		281	929	T	T	observed	
+5LJY	1	A	A	1	282	282		282	930	S	S	observed	
+5LJY	1	A	A	1	283	283		283	931	T	T	observed	
+5LJY	1	A	A	1	284	284		284	932	M	M	observed	
+5LJY	1	A	A	1	285	285		285	933	H	H	observed	
+5LJY	1	A	A	1	286	286		286	934	F	F	observed	
+5LJY	1	A	A	1	287	287		287	935	T	T	observed	
+5LJY	1	A	A	1	288	288		288	936	D	D	observed	
+5LJY	1	A	A	1	289	289		289	937	E	E	observed	
+5LJY	1	A	A	1	290	290		290	938	R	R	observed	
+5LJY	1	A	A	1	291	291		291	939	I	I	observed	
+5LJY	1	A	A	1	292	292		292	940	E	E	observed	
+5LJY	1	A	A	1	293	293		293	941	W	W	observed	
+5LJY	1	A	A	1	294	294		294	942	K	K	observed	
+5LJY	1	A	A	1	295	295		295	943	D	D	observed	
+5LJY	1	A	A	1	296	296		296	944	P	P	observed	
+5LJY	1	A	A	1	297	297		297	945	D	D	observed	
+5LJY	1	A	A	1	298	298		298	946	G	G	observed	
+5LJY	1	A	A	1	299	299		299	947	M	M	observed	
+5LJY	1	A	A	1	300	300		300	948	L	L	observed	
+5LJY	1	A	A	1	301	301		301	949	R	R	observed	
+5LJY	1	A	A	1	302	302		302	950	D	D	observed	
+5LJY	1	A	A	1	303	303		303	951	H	H	observed	
+5LJY	1	A	A	1	304	304		304	952	I	I	observed	
+5LJY	1	A	A	1	305	305		305	953	N	N	observed	
+5LJY	1	A	A	1	306	306		306	954	I	I	observed	
+5LJY	1	A	A	1	307	307		307	955	L	L	observed	
+5LJY	1	A	A	1	308	308		308	956	V	V	observed	
+5LJY	1	A	A	1	309	309		309	957	T	T	observed	
+5LJY	1	A	A	1	310	310		310	958	K	K	observed	
+5LJY	1	A	A	1	311	311		311	959	D	D	observed	
+5LJY	1	A	A	1	312	312		312	960	I	I	observed	
+5LJY	1	A	A	1	313	313		313	961	D	D	observed	
+5LJY	1	A	A	1	314	314		314	962	F	F	observed	
+5LJY	1	A	A	1	315	315		315	963	D	D	observed	
+5LJY	1	A	A	1	316	316		316	964	N	N	observed	
+5LJY	1	A	A	1	317	317		317	965	L	L	observed	
+5LJY	1	A	A	1	318	318		318	966	G	G	observed	
+5LJY	1	A	A	1	319	319		319	967	E	E	observed	
+5LJY	1	A	A	1	320	320		320	968	N	N	observed	
+5LJY	1	A	A	1	321	321		321	969	P	P	observed	
+5LJY	1	A	A	1	322	322		322	970	C	C	observed	
+5LJY	1	A	A	1	323	323		323	971	K	K	observed	
+5LJY	1	A	A	1	324	324		324	972	I	I	observed	
+5LJY	1	A	A	1	325	325		325	973	G	G	observed	
+5LJY	1	A	A	1	326	326		326	974	L	L	observed	
+5LJY	1	A	A	1	327	327		327	975	Q	Q	observed	
+5LJY	1	A	A	1	328	328		328	976	T	T	observed	
+5LJY	1	A	A	1	329	329		329	977	S	S	observed	
+5LJY	1	A	A	1	330	330		330	978	S	S	observed	
+5LJY	1	A	A	1	331	331		331	979	I	I	observed	
+5LJY	1	A	A	1	332	332		332	980	E	E	observed	
+5LJY	1	A	A	1	333	333		333	981	G	G	observed	
+5LJY	1	A	A	1	334	334		334	982	A	A	observed	
+5LJY	1	A	A	1	335	335		335	983	W	W	observed	
+5LJY	1	A	A	1	336	336		336	984	G	G	observed	
+5LJY	1	A	A	1	337	337		337	985	S	S	observed	
+5LJY	1	A	A	1	338	338		338	986	G	G	observed	
+5LJY	1	A	A	1	339	339		339	987	V	V	observed	
+5LJY	1	A	A	1	340	340		340	988	G	G	observed	
+5LJY	1	A	A	1	341	341		341	989	F	F	observed	
+5LJY	1	A	A	1	342	342		342	990	T	T	observed	
+5LJY	1	A	A	1	343	343		343	991	L	L	observed	
+5LJY	1	A	A	1	344	344		344	992	T	T	observed	
+5LJY	1	A	A	1	345	345		345	993	C	C	observed	
+5LJY	1	A	A	1	346	346		346	994	L	L	observed	
+5LJY	1	A	A	1	347	347		347	995	V	V	observed	
+5LJY	1	A	A	1	348	348		348	996	S	S	observed	
+5LJY	1	A	A	1	349	349		349	997	L	L	observed	
+5LJY	1	A	A	1	350	350		350	998	T	T	observed	
+5LJY	1	A	A	1	351	351		351	999	E	E	observed	
+5LJY	1	A	A	1	352	352		352	1000	C	C	observed	
+5LJY	1	A	A	1	353	353		353	1001	P	P	observed	
+5LJY	1	A	A	1	354	354		354	1002	T	T	observed	
+5LJY	1	A	A	1	355	355		355	1003	F	F	observed	
+5LJY	1	A	A	1	356	356		356	1004	L	L	observed	
+5LJY	1	A	A	1	357	357		357	1005	T	T	observed	
+5LJY	1	A	A	1	358	358		358	1006	S	S	observed	
+5LJY	1	A	A	1	359	359		359	1007	I	I	observed	
+5LJY	1	A	A	1	360	360		360	1008	K	K	observed	
+5LJY	1	A	A	1	361	361		361	1009	A	A	observed	
+5LJY	1	A	A	1	362	362		362	1010	C	C	observed	
+5LJY	1	A	A	1	363	363		363	1011	D	D	observed	
+5LJY	1	A	A	1	364	364		364	1012	K	K	observed	
+5LJY	1	A	A	1	365	365		365	1013	A	A	observed	
+5LJY	1	A	A	1	366	366		366	1014	I	I	observed	
+5LJY	1	A	A	1	367	367		367	1015	C	C	observed	
+5LJY	1	A	A	1	368	368		368	1016	Y	Y	observed	
+5LJY	1	A	A	1	369	369		369	1017	G	G	observed	
+5LJY	1	A	A	1	370	370		370	1018	A	A	observed	
+5LJY	1	A	A	1	371	371		371	1019	E	E	observed	
+5LJY	1	A	A	1	372	372		372	1020	S	S	observed	
+5LJY	1	A	A	1	373	373		373	1021	V	V	observed	
+5LJY	1	A	A	1	374	374		374	1022	T	T	observed	
+5LJY	1	A	A	1	375	375		375	1023	L	L	observed	
+5LJY	1	A	A	1	376	376		376	1024	T	T	observed	
+5LJY	1	A	A	1	377	377		377	1025	R	R	observed	
+5LJY	1	A	A	1	378	378		378	1026	G	G	observed	
+5LJY	1	A	A	1	379	379		379	1027	Q	Q	observed	
+5LJY	1	A	A	1	380	380		380	1028	N	N	observed	
+5LJY	1	A	A	1	381	381		381	1029	T	T	observed	
+5LJY	1	A	A	1	382	382		382	1030	V	V	observed	
+5LJY	1	A	A	1	383	383		383	1031	K	K	observed	
+5LJY	1	A	A	1	384	384		384	1032	V	V	observed	
+5LJY	1	A	A	1	385	385		385	1033	S	S	observed	
+5LJY	1	A	A	1	386	386		386	1034	G	G	observed	
+5LJY	1	A	A	1	387	387		387	1035	K	K	observed	
+5LJY	1	A	A	1	388	388		388	1036	G	G	observed	
+5LJY	1	A	A	1	389	389		389	1037	G	G	observed	
+5LJY	1	A	A	1	390	390		390	1038	H	H	observed	
+5LJY	1	A	A	1	391	391		391	1039	S	S	observed	
+5LJY	1	A	A	1	392	392		392	1040	G	G	observed	
+5LJY	1	A	A	1	393	393		393	1041	S	S	observed	
+5LJY	1	A	A	1	394	394		394	1042	T	T	observed	
+5LJY	1	A	A	1	395	395		395	1043	F	F	observed	
+5LJY	1	A	A	1	396	396		396	1044	R	R	observed	
+5LJY	1	A	A	1	397	397		397	1045	C	C	observed	
+5LJY	1	A	A	1	398	398		398	1046	C	C	observed	
+5LJY	1	A	A	1	399	399		399	1047	H	H	observed	
+5LJY	1	A	A	1	400	400		400	1048	G	G	observed	
+5LJY	1	A	A	1	401	401		401	1049	E	E	observed	
+5LJY	1	A	A	1	402	402		402	1050	D	D	observed	
+5LJY	1	A	A	1	403	403		403	1051	C	C	observed	
+5LJY	1	A	A	1	404	404		404	1052	S	S	observed	
+5LJY	1	A	A	1	405	405		405	1053	Q	Q	observed	
+5LJY	1	A	A	1	406	406		406	1054	I	I	observed	
+5LJY	1	A	A	1	407	407		407	1055	G	G	observed	
+5LJY	1	A	A	1	408	408		408	1056	L	L	observed	
+5LJY	1	A	A	1	409	409		409	1057	H	H	observed	
+5LJY	1	A	A	1	410	410		410	1058	A	A	observed	
+5LJY	1	A	A	1	411	411		411	1059	A	A	observed	
+5LJY	1	A	A	1	412	412		412	1060	A	A	observed	
+5LJY	1	A	A	1	413	413		413	1061	P	P	observed	
+5LJY	1	A	A	1	414	414		414	1062	H	H	observed	
+5LJY	1	A	A		415			415	1063	L	L	deposited_without_coordinates	
+5LJY	1	A	A		416			416	1064	D	D	deposited_without_coordinates	
+5LJY	1	A	A		417			417	1065	K	K	deposited_without_coordinates	
+5LJY	1	A	A		418			418	1066	V	V	deposited_without_coordinates	
+5LJY	1	A	A		419			419	1067	N	N	deposited_without_coordinates	
+5LJY	1	A	A		420			420	1068	G	G	deposited_without_coordinates	
+5LJY	1	A	A		421			421	1069	I	I	deposited_without_coordinates	
+5LJY	1	A	A		422			422	1070	S	S	deposited_without_coordinates	
+5LJY	1	A	A		423			423	1071	E	E	deposited_without_coordinates	
+5LJY	1	A	A		424			424	1072	I	I	deposited_without_coordinates	
+5LJY	1	A	A		425			425	1073	E	E	deposited_without_coordinates	
+5LJY	1	A	A		426			426	1074	N	N	deposited_without_coordinates	
+5LJY	1	A	A		427			427	1075	S	S	deposited_without_coordinates	
+5LJY	1	A	A		428			428	1076	K	K	deposited_without_coordinates	
+5LJY	1	A	A		429			429	1077	V	V	deposited_without_coordinates	
+5LJY	1	A	A		430			430	1078	Y	Y	deposited_without_coordinates	
+5LJY	1	A	A		431			431	1079	D	D	deposited_without_coordinates	
+5LJY	1	A	A		432			432	1080	D	D	deposited_without_coordinates	
+5LJY	1	A	A		433			433	1081	G	G	deposited_without_coordinates	
+5LJY	1	A	A		434			434	1082	A	A	deposited_without_coordinates	
+5LJY	1	A	A		435			435	1083	P	P	deposited_without_coordinates	
+5LJY	1	A	A		436			436	1084	Q	Q	deposited_without_coordinates	
+5LJY	1	A	A		437			437	1085	C	C	deposited_without_coordinates	
+5LJY	1	A	A		438			438	1086	G	G	deposited_without_coordinates	
+5LJY	1	A	A		439			439	1087	I	I	deposited_without_coordinates	
+5LJY	1	A	A		440			440	1088	K	K	deposited_without_coordinates	
+5LJY	1	A	A		441			441	1089	C	C	deposited_without_coordinates	
+5LJY	1	A	A		442			442	1090	W	W	deposited_without_coordinates	
+5LJY	1	A	A		443			443	1091	F	F	deposited_without_coordinates	
+5LJY	1	A	A		444			444	1092	V	V	deposited_without_coordinates	
+5LJY	1	A	A		445			445	1093	K	K	deposited_without_coordinates	
+5LJY	1	A	A		446			446	1094	S	S	deposited_without_coordinates	
+5LJY	1	A	A		447			447	1095	G	G	deposited_without_coordinates	
+5LJY	1	A	A		448			448	1096	E	E	deposited_without_coordinates	
+5LJY	1	A	A		449			449	1097	W	W	deposited_without_coordinates	
+5LJY	1	A	A		450			450	1098	I	I	deposited_without_coordinates	
+5LJY	1	A	A		451			451	1099	S	S	deposited_without_coordinates	
+5LJY	1	A	A		452			452	1100	G	G	deposited_without_coordinates	
+5LJY	1	A	A		453			453	1101	I	I	deposited_without_coordinates	
+5LJY	1	A	A		454			454	1102	F	F	deposited_without_coordinates	
+5LJY	1	A	A		455			455	1103	S	S	deposited_without_coordinates	
+5LJY	1	A	A		456			456	1104	G	G	deposited_without_coordinates	
+5LJY	1	A	A		457			457	1105	N	N	deposited_without_coordinates	
+5LJZ	1	A	A		1			1	649	S	S	deposited_without_coordinates	
+5LJZ	1	A	A		2			2	650	E	E	deposited_without_coordinates	
+5LJZ	1	A	A		3			3	651	T	T	deposited_without_coordinates	
+5LJZ	1	A	A		4			4	652	P	P	deposited_without_coordinates	
+5LJZ	1	A	A		5			5	653	L	L	deposited_without_coordinates	
+5LJZ	1	A	A	1	6	6		6	654	T	T	observed	
+5LJZ	1	A	A	1	7	7		7	655	P	P	observed	
+5LJZ	1	A	A	1	8	8		8	656	V	V	observed	
+5LJZ	1	A	A	1	9	9		9	657	W	W	observed	
+5LJZ	1	A	A	1	10	10		10	658	N	N	observed	
+5LJZ	1	A	A	1	11	11		11	659	D	D	observed	
+5LJZ	1	A	A	1	12	12		12	660	N	N	observed	
+5LJZ	1	A	A	1	13	13		13	661	A	A	observed	
+5LJZ	1	A	A	1	14	14		14	662	H	H	observed	
+5LJZ	1	A	A	1	15	15		15	663	G	G	observed	
+5LJZ	1	A	A	1	16	16		16	664	V	V	observed	
+5LJZ	1	A	A	1	17	17		17	665	G	G	observed	
+5LJZ	1	A	A	1	18	18		18	666	S	S	observed	
+5LJZ	1	A	A	1	19	19		19	667	V	V	observed	
+5LJZ	1	A	A	1	20	20		20	668	P	P	observed	
+5LJZ	1	A	A	1	21	21		21	669	M	M	observed	
+5LJZ	1	A	A	1	22	22		22	670	H	H	observed	
+5LJZ	1	A	A	1	23	23		23	671	T	T	observed	
+5LJZ	1	A	A	1	24	24		24	672	D	D	observed	
+5LJZ	1	A	A	1	25	25		25	673	L	L	observed	
+5LJZ	1	A	A	1	26	26		26	674	E	E	observed	
+5LJZ	1	A	A	1	27	27		27	675	L	L	observed	
+5LJZ	1	A	A	1	28	28		28	676	D	D	observed	
+5LJZ	1	A	A	1	29	29		29	677	F	F	observed	
+5LJZ	1	A	A	1	30	30		30	678	S	S	observed	
+5LJZ	1	A	A	1	31	31		31	679	L	L	observed	
+5LJZ	1	A	A	1	32	32		32	680	T	T	observed	
+5LJZ	1	A	A	1	33	33		33	681	S	S	observed	
+5LJZ	1	A	A	1	34	34		34	682	S	S	observed	
+5LJZ	1	A	A	1	35	35		35	683	S	S	observed	
+5LJZ	1	A	A	1	36	36		36	684	K	K	observed	
+5LJZ	1	A	A	1	37	37		37	685	Y	Y	observed	
+5LJZ	1	A	A	1	38	38		38	686	T	T	observed	
+5LJZ	1	A	A	1	39	39		39	687	Y	Y	observed	
+5LJZ	1	A	A	1	40	40		40	688	R	R	observed	
+5LJZ	1	A	A	1	41	41		41	689	R	R	observed	
+5LJZ	1	A	A	1	42	42		42	690	K	K	observed	
+5LJZ	1	A	A	1	43	43		43	691	L	L	observed	
+5LJZ	1	A	A	1	44	44		44	692	T	T	observed	
+5LJZ	1	A	A	1	45	45		45	693	N	N	observed	
+5LJZ	1	A	A	1	46	46		46	694	P	P	observed	
+5LJZ	1	A	A	1	47	47		47	695	L	L	observed	
+5LJZ	1	A	A	1	48	48		48	696	E	E	observed	
+5LJZ	1	A	A	1	49	49		49	697	E	E	observed	
+5LJZ	1	A	A	1	50	50		50	698	A	A	observed	
+5LJZ	1	A	A	1	51	51		51	699	Q	Q	observed	
+5LJZ	1	A	A	1	52	52		52	700	S	S	observed	
+5LJZ	1	A	A	1	53	53		53	701	I	I	observed	
+5LJZ	1	A	A	1	54	54		54	702	D	D	observed	
+5LJZ	1	A	A	1	55	55		55	703	L	L	observed	
+5LJZ	1	A	A	1	56	56		56	704	H	H	observed	
+5LJZ	1	A	A	1	57	57		57	705	I	I	observed	
+5LJZ	1	A	A	1	58	58		58	706	E	E	observed	
+5LJZ	1	A	A	1	59	59		59	707	I	I	observed	
+5LJZ	1	A	A	1	60	60		60	708	E	E	observed	
+5LJZ	1	A	A	1	61	61		61	709	E	E	observed	
+5LJZ	1	A	A	1	62	62		62	710	Q	Q	observed	
+5LJZ	1	A	A	1	63	63		63	711	T	T	observed	
+5LJZ	1	A	A	1	64	64		64	712	I	I	observed	
+5LJZ	1	A	A	1	65	65		65	713	G	G	observed	
+5LJZ	1	A	A	1	66	66		66	714	V	V	observed	
+5LJZ	1	A	A	1	67	67		67	715	D	D	observed	
+5LJZ	1	A	A	1	68	68		68	716	V	V	observed	
+5LJZ	1	A	A	1	69	69		69	717	H	H	observed	
+5LJZ	1	A	A	1	70	70		70	718	A	A	observed	
+5LJZ	1	A	A	1	71	71		71	719	L	L	observed	
+5LJZ	1	A	A	1	72	72		72	720	G	G	observed	
+5LJZ	1	A	A	1	73	73		73	721	H	H	observed	
+5LJZ	1	A	A	1	74	74		74	722	W	W	observed	
+5LJZ	1	A	A	1	75	75		75	723	F	F	observed	
+5LJZ	1	A	A	1	76	76		76	724	D	D	observed	
+5LJZ	1	A	A	1	77	77		77	725	G	G	observed	
+5LJZ	1	A	A	1	78	78		78	726	R	R	observed	
+5LJZ	1	A	A	1	79	79		79	727	L	L	observed	
+5LJZ	1	A	A	1	80	80		80	728	N	N	observed	
+5LJZ	1	A	A	1	81	81		81	729	L	L	observed	
+5LJZ	1	A	A	1	82	82		82	730	K	K	observed	
+5LJZ	1	A	A	1	83	83		83	731	T	T	observed	
+5LJZ	1	A	A	1	84	84		84	732	S	S	observed	
+5LJZ	1	A	A	1	85	85		85	733	F	F	observed	
+5LJZ	1	A	A	1	86	86		86	734	H	H	observed	
+5LJZ	1	A	A	1	87	87		87	735	C	C	observed	
+5LJZ	1	A	A	1	88	88		88	736	Y	Y	observed	
+5LJZ	1	A	A	1	89	89		89	737	G	G	observed	
+5LJZ	1	A	A	1	90	90		90	738	A	A	observed	
+5LJZ	1	A	A	1	91	91		91	739	C	C	observed	
+5LJZ	1	A	A	1	92	92		92	740	T	T	observed	
+5LJZ	1	A	A	1	93	93		93	741	K	K	observed	
+5LJZ	1	A	A	1	94	94		94	742	Y	Y	observed	
+5LJZ	1	A	A	1	95	95		95	743	E	E	observed	
+5LJZ	1	A	A	1	96	96		96	744	Y	Y	observed	
+5LJZ	1	A	A	1	97	97		97	745	P	P	observed	
+5LJZ	1	A	A	1	98	98		98	746	W	W	observed	
+5LJZ	1	A	A	1	99	99		99	747	H	H	observed	
+5LJZ	1	A	A	1	100	100		100	748	T	T	observed	
+5LJZ	1	A	A	1	101	101		101	749	A	A	observed	
+5LJZ	1	A	A	1	102	102		102	750	K	K	observed	
+5LJZ	1	A	A	1	103	103		103	751	C	C	observed	
+5LJZ	1	A	A	1	104	104		104	752	H	H	observed	
+5LJZ	1	A	A	1	105	105		105	753	Y	Y	observed	
+5LJZ	1	A	A	1	106	106		106	754	E	E	observed	
+5LJZ	1	A	A	1	107	107		107	755	R	R	observed	
+5LJZ	1	A	A	1	108	108		108	756	D	D	observed	
+5LJZ	1	A	A	1	109	109		109	757	Y	Y	observed	
+5LJZ	1	A	A	1	110	110		110	758	Q	Q	observed	
+5LJZ	1	A	A	1	111	111		111	759	Y	Y	observed	
+5LJZ	1	A	A	1	112	112		112	760	E	E	observed	
+5LJZ	1	A	A	1	113	113		113	761	T	T	observed	
+5LJZ	1	A	A	1	114	114		114	762	S	S	observed	
+5LJZ	1	A	A	1	115	115		115	763	W	H	observed	substitution
+5LJZ	1	A	A	1	116	116		116	764	G	G	observed	
+5LJZ	1	A	A	1	117	117		117	765	C	C	observed	
+5LJZ	1	A	A	1	118	118		118	766	N	N	observed	
+5LJZ	1	A	A	1	119	119		119	767	P	P	observed	
+5LJZ	1	A	A	1	120	120		120	768	S	S	observed	
+5LJZ	1	A	A	1	121	121		121	769	D	D	observed	
+5LJZ	1	A	A	1	122	122		122	770	C	C	observed	
+5LJZ	1	A	A	1	123	123		123	771	P	P	observed	
+5LJZ	1	A	A	1	124	124		124	772	G	G	observed	
+5LJZ	1	A	A	1	125	125		125	773	V	V	observed	
+5LJZ	1	A	A	1	126	126		126	774	G	G	observed	
+5LJZ	1	A	A	1	127	127		127	775	T	T	observed	
+5LJZ	1	A	A	1	128	128		128	776	G	G	observed	
+5LJZ	1	A	A	1	129	129		129	777	C	C	observed	
+5LJZ	1	A	A	1	130	130		130	778	T	T	observed	
+5LJZ	1	A	A	1	131	131		131	779	A	A	observed	
+5LJZ	1	A	A	1	132	132		132	780	C	C	observed	
+5LJZ	1	A	A	1	133	133		133	781	G	G	observed	
+5LJZ	1	A	A	1	134	134		134	782	L	L	observed	
+5LJZ	1	A	A	1	135	135		135	783	Y	Y	observed	
+5LJZ	1	A	A	1	136	136		136	784	L	L	observed	
+5LJZ	1	A	A	1	137	137		137	785	D	D	observed	
+5LJZ	1	A	A	1	138	138		138	786	Q	Q	observed	
+5LJZ	1	A	A	1	139	139		139	787	L	L	observed	
+5LJZ	1	A	A	1	140	140		140	788	K	K	observed	
+5LJZ	1	A	A	1	141	141		141	789	P	P	observed	
+5LJZ	1	A	A	1	142	142		142	790	V	V	observed	
+5LJZ	1	A	A	1	143	143		143	791	G	G	observed	
+5LJZ	1	A	A	1	144	144		144	792	S	S	observed	
+5LJZ	1	A	A	1	145	145		145	793	A	A	observed	
+5LJZ	1	A	A	1	146	146		146	794	Y	Y	observed	
+5LJZ	1	A	A	1	147	147		147	795	K	K	observed	
+5LJZ	1	A	A	1	148	148		148	796	I	I	observed	
+5LJZ	1	A	A	1	149	149		149	797	I	I	observed	
+5LJZ	1	A	A	1	150	150		150	798	T	T	observed	
+5LJZ	1	A	A	1	151	151		151	799	I	I	observed	
+5LJZ	1	A	A	1	152	152		152	800	R	R	observed	
+5LJZ	1	A	A	1	153	153		153	801	Y	Y	observed	
+5LJZ	1	A	A	1	154	154		154	802	S	S	observed	
+5LJZ	1	A	A	1	155	155		155	803	R	R	observed	
+5LJZ	1	A	A	1	156	156		156	804	R	R	observed	
+5LJZ	1	A	A	1	157	157		157	805	V	V	observed	
+5LJZ	1	A	A	1	158	158		158	806	C	C	observed	
+5LJZ	1	A	A	1	159	159		159	807	V	V	observed	
+5LJZ	1	A	A	1	160	160		160	808	Q	Q	observed	
+5LJZ	1	A	A	1	161	161		161	809	F	F	observed	
+5LJZ	1	A	A	1	162	162		162	810	G	G	observed	
+5LJZ	1	A	A	1	163	163		163	811	E	E	observed	
+5LJZ	1	A	A	1	164	164		164	812	E	E	observed	
+5LJZ	1	A	A	1	165	165		165	813	N	N	observed	
+5LJZ	1	A	A	1	166	166		166	814	L	L	observed	
+5LJZ	1	A	A	1	167	167		167	815	C	C	observed	
+5LJZ	1	A	A	1	168	168		168	816	K	K	observed	
+5LJZ	1	A	A	1	169	169		169	817	I	I	observed	
+5LJZ	1	A	A	1	170	170		170	818	I	I	observed	
+5LJZ	1	A	A	1	171	171		171	819	D	D	observed	
+5LJZ	1	A	A	1	172	172		172	820	M	M	observed	
+5LJZ	1	A	A	1	173	173		173	821	N	N	observed	
+5LJZ	1	A	A	1	174	174		174	822	D	D	observed	
+5LJZ	1	A	A	1	175	175		175	823	C	C	observed	
+5LJZ	1	A	A	1	176	176		176	824	F	F	observed	
+5LJZ	1	A	A	1	177	177		177	825	V	V	observed	
+5LJZ	1	A	A	1	178	178		178	826	S	S	observed	
+5LJZ	1	A	A	1	179	179		179	827	R	R	observed	
+5LJZ	1	A	A	1	180	180		180	828	H	H	observed	
+5LJZ	1	A	A	1	181	181		181	829	V	V	observed	
+5LJZ	1	A	A	1	182	182		182	830	K	K	observed	
+5LJZ	1	A	A	1	183	183		183	831	V	V	observed	
+5LJZ	1	A	A	1	184	184		184	832	C	C	observed	
+5LJZ	1	A	A	1	185	185		185	833	I	I	observed	
+5LJZ	1	A	A	1	186	186		186	834	I	I	observed	
+5LJZ	1	A	A	1	187	187		187	835	G	G	observed	
+5LJZ	1	A	A	1	188	188		188	836	T	T	observed	
+5LJZ	1	A	A	1	189	189		189	837	V	V	observed	
+5LJZ	1	A	A	1	190	190		190	838	S	S	observed	
+5LJZ	1	A	A	1	191	191		191	839	K	K	observed	
+5LJZ	1	A	A	1	192	192		192	840	F	F	observed	
+5LJZ	1	A	A	1	193	193		193	841	S	S	observed	
+5LJZ	1	A	A	1	194	194		194	842	Q	Q	observed	
+5LJZ	1	A	A	1	195	195		195	843	G	G	observed	
+5LJZ	1	A	A	1	196	196		196	844	D	D	observed	
+5LJZ	1	A	A	1	197	197		197	845	T	T	observed	
+5LJZ	1	A	A	1	198	198		198	846	L	L	observed	
+5LJZ	1	A	A	1	199	199		199	847	L	L	observed	
+5LJZ	1	A	A	1	200	200		200	848	F	F	observed	
+5LJZ	1	A	A	1	201	201		201	849	F	F	observed	
+5LJZ	1	A	A	1	202	202		202	850	G	G	observed	
+5LJZ	1	A	A	1	203	203		203	851	P	P	observed	
+5LJZ	1	A	A	1	204	204		204	852	L	L	observed	
+5LJZ	1	A	A	1	205	205		205	853	E	E	observed	
+5LJZ	1	A	A	1	206	206		206	854	G	G	observed	
+5LJZ	1	A	A	1	207	207		207	855	G	G	observed	
+5LJZ	1	A	A	1	208	208		208	856	G	G	observed	
+5LJZ	1	A	A	1	209	209		209	857	L	L	observed	
+5LJZ	1	A	A	1	210	210		210	858	I	I	observed	
+5LJZ	1	A	A	1	211	211		211	859	F	F	observed	
+5LJZ	1	A	A	1	212	212		212	860	K	K	observed	
+5LJZ	1	A	A	1	213	213		213	861	H	H	observed	
+5LJZ	1	A	A	1	214	214		214	862	W	W	observed	
+5LJZ	1	A	A	1	215	215		215	863	C	C	observed	
+5LJZ	1	A	A	1	216	216		216	864	T	T	observed	
+5LJZ	1	A	A	1	217	217		217	865	S	S	observed	
+5LJZ	1	A	A	1	218	218		218	866	T	T	observed	
+5LJZ	1	A	A	1	219	219		219	867	C	C	observed	
+5LJZ	1	A	A	1	220	220		220	868	Q	Q	observed	
+5LJZ	1	A	A	1	221	221		221	869	F	F	observed	
+5LJZ	1	A	A	1	222	222		222	870	G	G	observed	
+5LJZ	1	A	A	1	223	223		223	871	D	D	observed	
+5LJZ	1	A	A	1	224	224		224	872	P	P	observed	
+5LJZ	1	A	A	1	225	225		225	873	G	G	observed	
+5LJZ	1	A	A	1	226	226		226	874	D	D	observed	
+5LJZ	1	A	A	1	227	227		227	875	I	I	observed	
+5LJZ	1	A	A	1	228	228		228	876	M	M	observed	
+5LJZ	1	A	A	1	229	229		229	877	S	S	observed	
+5LJZ	1	A	A	1	230	230		230	878	P	P	observed	
+5LJZ	1	A	A	1	231	231		231	879	R	R	observed	
+5LJZ	1	A	A	1	232	232		232	880	D	D	observed	
+5LJZ	1	A	A	1	233	233		233	881	K	K	observed	
+5LJZ	1	A	A	1	234	234		234	882	G	G	observed	
+5LJZ	1	A	A	1	235	235		235	883	F	F	observed	
+5LJZ	1	A	A	1	236	236		236	884	L	L	observed	
+5LJZ	1	A	A	1	237	237		237	885	C	C	observed	
+5LJZ	1	A	A	1	238	238		238	886	P	P	observed	
+5LJZ	1	A	A	1	239	239		239	887	E	E	observed	
+5LJZ	1	A	A	1	240	240		240	888	F	F	observed	
+5LJZ	1	A	A	1	241	241		241	889	P	P	observed	
+5LJZ	1	A	A	1	242	242		242	890	G	G	observed	
+5LJZ	1	A	A	1	243	243		243	891	S	S	observed	
+5LJZ	1	A	A	1	244	244		244	892	F	F	observed	
+5LJZ	1	A	A	1	245	245		245	893	R	R	observed	
+5LJZ	1	A	A	1	246	246		246	894	K	K	observed	
+5LJZ	1	A	A	1	247	247		247	895	K	K	observed	
+5LJZ	1	A	A	1	248	248		248	896	C	C	observed	
+5LJZ	1	A	A	1	249	249		249	897	N	N	observed	
+5LJZ	1	A	A	1	250	250		250	898	F	F	observed	
+5LJZ	1	A	A	1	251	251		251	899	A	A	observed	
+5LJZ	1	A	A	1	252	252		252	900	T	T	observed	
+5LJZ	1	A	A	1	253	253		253	901	T	T	observed	
+5LJZ	1	A	A	1	254	254		254	902	P	P	observed	
+5LJZ	1	A	A	1	255	255		255	903	I	I	observed	
+5LJZ	1	A	A	1	256	256		256	904	C	C	observed	
+5LJZ	1	A	A	1	257	257		257	905	E	E	observed	
+5LJZ	1	A	A	1	258	258		258	906	Y	Y	observed	
+5LJZ	1	A	A	1	259	259		259	907	D	D	observed	
+5LJZ	1	A	A	1	260	260		260	908	G	G	observed	
+5LJZ	1	A	A	1	261	261		261	909	N	N	observed	
+5LJZ	1	A	A	1	262	262		262	910	M	M	observed	
+5LJZ	1	A	A	1	263	263		263	911	V	V	observed	
+5LJZ	1	A	A	1	264	264		264	912	S	S	observed	
+5LJZ	1	A	A	1	265	265		265	913	G	G	observed	
+5LJZ	1	A	A	1	266	266		266	914	Y	Y	observed	
+5LJZ	1	A	A	1	267	267		267	915	K	K	observed	
+5LJZ	1	A	A	1	268	268		268	916	K	K	observed	
+5LJZ	1	A	A	1	269	269		269	917	V	V	observed	
+5LJZ	1	A	A	1	270	270		270	918	M	M	observed	
+5LJZ	1	A	A	1	271	271		271	919	A	A	observed	
+5LJZ	1	A	A	1	272	272		272	920	T	T	observed	
+5LJZ	1	A	A	1	273	273		273	921	I	I	observed	
+5LJZ	1	A	A	1	274	274		274	922	D	D	observed	
+5LJZ	1	A	A	1	275	275		275	923	S	S	observed	
+5LJZ	1	A	A	1	276	276		276	924	F	F	observed	
+5LJZ	1	A	A	1	277	277		277	925	Q	Q	observed	
+5LJZ	1	A	A	1	278	278		278	926	S	S	observed	
+5LJZ	1	A	A	1	279	279		279	927	F	F	observed	
+5LJZ	1	A	A	1	280	280		280	928	N	N	observed	
+5LJZ	1	A	A	1	281	281		281	929	T	T	observed	
+5LJZ	1	A	A	1	282	282		282	930	S	S	observed	
+5LJZ	1	A	A	1	283	283		283	931	T	T	observed	
+5LJZ	1	A	A	1	284	284		284	932	M	M	observed	
+5LJZ	1	A	A	1	285	285		285	933	H	H	observed	
+5LJZ	1	A	A	1	286	286		286	934	F	F	observed	
+5LJZ	1	A	A	1	287	287		287	935	T	T	observed	
+5LJZ	1	A	A	1	288	288		288	936	D	D	observed	
+5LJZ	1	A	A	1	289	289		289	937	E	E	observed	
+5LJZ	1	A	A	1	290	290		290	938	R	R	observed	
+5LJZ	1	A	A	1	291	291		291	939	I	I	observed	
+5LJZ	1	A	A	1	292	292		292	940	E	E	observed	
+5LJZ	1	A	A	1	293	293		293	941	W	W	observed	
+5LJZ	1	A	A	1	294	294		294	942	K	K	observed	
+5LJZ	1	A	A	1	295	295		295	943	D	D	observed	
+5LJZ	1	A	A	1	296	296		296	944	P	P	observed	
+5LJZ	1	A	A	1	297	297		297	945	D	D	observed	
+5LJZ	1	A	A	1	298	298		298	946	G	G	observed	
+5LJZ	1	A	A	1	299	299		299	947	M	M	observed	
+5LJZ	1	A	A	1	300	300		300	948	L	L	observed	
+5LJZ	1	A	A	1	301	301		301	949	R	R	observed	
+5LJZ	1	A	A	1	302	302		302	950	D	D	observed	
+5LJZ	1	A	A	1	303	303		303	951	H	H	observed	
+5LJZ	1	A	A	1	304	304		304	952	I	I	observed	
+5LJZ	1	A	A	1	305	305		305	953	N	N	observed	
+5LJZ	1	A	A	1	306	306		306	954	I	I	observed	
+5LJZ	1	A	A	1	307	307		307	955	L	L	observed	
+5LJZ	1	A	A	1	308	308		308	956	V	V	observed	
+5LJZ	1	A	A	1	309	309		309	957	T	T	observed	
+5LJZ	1	A	A	1	310	310		310	958	K	K	observed	
+5LJZ	1	A	A	1	311	311		311	959	D	D	observed	
+5LJZ	1	A	A	1	312	312		312	960	I	I	observed	
+5LJZ	1	A	A	1	313	313		313	961	D	D	observed	
+5LJZ	1	A	A	1	314	314		314	962	F	F	observed	
+5LJZ	1	A	A	1	315	315		315	963	D	D	observed	
+5LJZ	1	A	A	1	316	316		316	964	N	N	observed	
+5LJZ	1	A	A	1	317	317		317	965	L	L	observed	
+5LJZ	1	A	A	1	318	318		318	966	G	G	observed	
+5LJZ	1	A	A	1	319	319		319	967	E	E	observed	
+5LJZ	1	A	A	1	320	320		320	968	N	N	observed	
+5LJZ	1	A	A	1	321	321		321	969	P	P	observed	
+5LJZ	1	A	A	1	322	322		322	970	C	C	observed	
+5LJZ	1	A	A	1	323	323		323	971	K	K	observed	
+5LJZ	1	A	A	1	324	324		324	972	I	I	observed	
+5LJZ	1	A	A	1	325	325		325	973	G	G	observed	
+5LJZ	1	A	A	1	326	326		326	974	L	L	observed	
+5LJZ	1	A	A	1	327	327		327	975	Q	Q	observed	
+5LJZ	1	A	A	1	328	328		328	976	T	T	observed	
+5LJZ	1	A	A	1	329	329		329	977	S	S	observed	
+5LJZ	1	A	A	1	330	330		330	978	S	S	observed	
+5LJZ	1	A	A	1	331	331		331	979	I	I	observed	
+5LJZ	1	A	A	1	332	332		332	980	E	E	observed	
+5LJZ	1	A	A	1	333	333		333	981	G	G	observed	
+5LJZ	1	A	A	1	334	334		334	982	A	A	observed	
+5LJZ	1	A	A	1	335	335		335	983	W	W	observed	
+5LJZ	1	A	A	1	336	336		336	984	G	G	observed	
+5LJZ	1	A	A	1	337	337		337	985	S	S	observed	
+5LJZ	1	A	A	1	338	338		338	986	G	G	observed	
+5LJZ	1	A	A	1	339	339		339	987	V	V	observed	
+5LJZ	1	A	A	1	340	340		340	988	G	G	observed	
+5LJZ	1	A	A	1	341	341		341	989	F	F	observed	
+5LJZ	1	A	A	1	342	342		342	990	T	T	observed	
+5LJZ	1	A	A	1	343	343		343	991	L	L	observed	
+5LJZ	1	A	A	1	344	344		344	992	T	T	observed	
+5LJZ	1	A	A	1	345	345		345	993	C	C	observed	
+5LJZ	1	A	A	1	346	346		346	994	L	L	observed	
+5LJZ	1	A	A	1	347	347		347	995	V	V	observed	
+5LJZ	1	A	A	1	348	348		348	996	S	S	observed	
+5LJZ	1	A	A	1	349	349		349	997	L	L	observed	
+5LJZ	1	A	A	1	350	350		350	998	T	T	observed	
+5LJZ	1	A	A	1	351	351		351	999	E	E	observed	
+5LJZ	1	A	A	1	352	352		352	1000	C	C	observed	
+5LJZ	1	A	A	1	353	353		353	1001	P	P	observed	
+5LJZ	1	A	A	1	354	354		354	1002	T	T	observed	
+5LJZ	1	A	A	1	355	355		355	1003	F	F	observed	
+5LJZ	1	A	A	1	356	356		356	1004	L	L	observed	
+5LJZ	1	A	A	1	357	357		357	1005	T	T	observed	
+5LJZ	1	A	A	1	358	358		358	1006	S	S	observed	
+5LJZ	1	A	A	1	359	359		359	1007	I	I	observed	
+5LJZ	1	A	A	1	360	360		360	1008	K	K	observed	
+5LJZ	1	A	A	1	361	361		361	1009	A	A	observed	
+5LJZ	1	A	A	1	362	362		362	1010	C	C	observed	
+5LJZ	1	A	A	1	363	363		363	1011	D	D	observed	
+5LJZ	1	A	A	1	364	364		364	1012	K	K	observed	
+5LJZ	1	A	A	1	365	365		365	1013	A	A	observed	
+5LJZ	1	A	A	1	366	366		366	1014	I	I	observed	
+5LJZ	1	A	A	1	367	367		367	1015	C	C	observed	
+5LJZ	1	A	A	1	368	368		368	1016	Y	Y	observed	
+5LJZ	1	A	A	1	369	369		369	1017	G	G	observed	
+5LJZ	1	A	A	1	370	370		370	1018	A	A	observed	
+5LJZ	1	A	A	1	371	371		371	1019	E	E	observed	
+5LJZ	1	A	A	1	372	372		372	1020	S	S	observed	
+5LJZ	1	A	A	1	373	373		373	1021	V	V	observed	
+5LJZ	1	A	A	1	374	374		374	1022	T	T	observed	
+5LJZ	1	A	A	1	375	375		375	1023	L	L	observed	
+5LJZ	1	A	A	1	376	376		376	1024	T	T	observed	
+5LJZ	1	A	A	1	377	377		377	1025	R	R	observed	
+5LJZ	1	A	A	1	378	378		378	1026	G	G	observed	
+5LJZ	1	A	A	1	379	379		379	1027	Q	Q	observed	
+5LJZ	1	A	A	1	380	380		380	1028	N	N	observed	
+5LJZ	1	A	A	1	381	381		381	1029	T	T	observed	
+5LJZ	1	A	A	1	382	382		382	1030	V	V	observed	
+5LJZ	1	A	A	1	383	383		383	1031	K	K	observed	
+5LJZ	1	A	A	1	384	384		384	1032	V	V	observed	
+5LJZ	1	A	A	1	385	385		385	1033	S	S	observed	
+5LJZ	1	A	A	1	386	386		386	1034	G	G	observed	
+5LJZ	1	A	A	1	387	387		387	1035	K	K	observed	
+5LJZ	1	A	A	1	388	388		388	1036	G	G	observed	
+5LJZ	1	A	A	1	389	389		389	1037	G	G	observed	
+5LJZ	1	A	A	1	390	390		390	1038	H	H	observed	
+5LJZ	1	A	A	1	391	391		391	1039	S	S	observed	
+5LJZ	1	A	A	1	392	392		392	1040	G	G	observed	
+5LJZ	1	A	A	1	393	393		393	1041	S	S	observed	
+5LJZ	1	A	A	1	394	394		394	1042	T	T	observed	
+5LJZ	1	A	A	1	395	395		395	1043	F	F	observed	
+5LJZ	1	A	A	1	396	396		396	1044	R	R	observed	
+5LJZ	1	A	A	1	397	397		397	1045	C	C	observed	
+5LJZ	1	A	A	1	398	398		398	1046	C	C	observed	
+5LJZ	1	A	A	1	399	399		399	1047	H	H	observed	
+5LJZ	1	A	A	1	400	400		400	1048	G	G	observed	
+5LJZ	1	A	A	1	401	401		401	1049	E	E	observed	
+5LJZ	1	A	A	1	402	402		402	1050	D	D	observed	
+5LJZ	1	A	A	1	403	403		403	1051	C	C	observed	
+5LJZ	1	A	A	1	404	404		404	1052	S	S	observed	
+5LJZ	1	A	A	1	405	405		405	1053	Q	Q	observed	
+5LJZ	1	A	A	1	406	406		406	1054	I	I	observed	
+5LJZ	1	A	A	1	407	407		407	1055	G	G	observed	
+5LJZ	1	A	A	1	408	408		408	1056	L	L	observed	
+5LJZ	1	A	A	1	409	409		409	1057	H	H	observed	
+5LJZ	1	A	A	1	410	410		410	1058	A	A	observed	
+5LJZ	1	A	A	1	411	411		411	1059	A	A	observed	
+5LJZ	1	A	A	1	412	412		412	1060	A	A	observed	
+5LJZ	1	A	A	1	413	413		413	1061	P	P	observed	
+5LJZ	1	A	A	1	414	414		414	1062	H	H	observed	
+5LJZ	1	A	A	1	415	415		415	1063	L	L	observed	
+5LJZ	1	A	A		416			416	1064	D	D	deposited_without_coordinates	
+5LJZ	1	A	A		417			417	1065	K	K	deposited_without_coordinates	
+5LJZ	1	A	A		418			418	1066	V	V	deposited_without_coordinates	
+5LJZ	1	A	A		419			419	1067	N	N	deposited_without_coordinates	
+5LJZ	1	A	A		420			420	1068	G	G	deposited_without_coordinates	
+5LJZ	1	A	A		421			421	1069	I	I	deposited_without_coordinates	
+5LJZ	1	A	A		422			422	1070	S	S	deposited_without_coordinates	
+5LJZ	1	A	A		423			423	1071	E	E	deposited_without_coordinates	
+5LJZ	1	A	A		424			424	1072	I	I	deposited_without_coordinates	
+5LJZ	1	A	A		425			425	1073	E	E	deposited_without_coordinates	
+5LJZ	1	A	A		426			426	1074	N	N	deposited_without_coordinates	
+5LJZ	1	A	A		427			427	1075	S	S	deposited_without_coordinates	
+5LJZ	1	A	A		428			428	1076	K	K	deposited_without_coordinates	
+5LJZ	1	A	A		429			429	1077	V	V	deposited_without_coordinates	
+5LJZ	1	A	A		430			430	1078	Y	Y	deposited_without_coordinates	
+5LJZ	1	A	A		431			431	1079	D	D	deposited_without_coordinates	
+5LJZ	1	A	A		432			432	1080	D	D	deposited_without_coordinates	
+5LJZ	1	A	A		433			433	1081	G	G	deposited_without_coordinates	
+5LJZ	1	A	A		434			434	1082	A	A	deposited_without_coordinates	
+5LJZ	1	A	A		435			435	1083	P	P	deposited_without_coordinates	
+5LJZ	1	A	A		436			436	1084	Q	Q	deposited_without_coordinates	
+5LJZ	1	A	A		437			437	1085	C	C	deposited_without_coordinates	
+5LJZ	1	A	A		438			438	1086	G	G	deposited_without_coordinates	
+5LJZ	1	A	A		439			439	1087	I	I	deposited_without_coordinates	
+5LJZ	1	A	A		440			440	1088	K	K	deposited_without_coordinates	
+5LJZ	1	A	A		441			441	1089	C	C	deposited_without_coordinates	
+5LJZ	1	A	A		442			442	1090	W	W	deposited_without_coordinates	
+5LJZ	1	A	A		443			443	1091	F	F	deposited_without_coordinates	
+5LJZ	1	A	A		444			444	1092	V	V	deposited_without_coordinates	
+5LJZ	1	A	A		445			445	1093	K	K	deposited_without_coordinates	
+5LJZ	1	A	A		446			446	1094	S	S	deposited_without_coordinates	
+5LJZ	1	A	A		447			447	1095	G	G	deposited_without_coordinates	
+5LJZ	1	A	A		448			448	1096	E	E	deposited_without_coordinates	
+5LJZ	1	A	A		449			449	1097	W	W	deposited_without_coordinates	
+5LJZ	1	A	A		450			450	1098	I	I	deposited_without_coordinates	
+5LJZ	1	A	A		451			451	1099	S	S	deposited_without_coordinates	
+5LJZ	1	A	A		452			452	1100	G	G	deposited_without_coordinates	
+5LJZ	1	A	A		453			453	1101	I	I	deposited_without_coordinates	
+5LJZ	1	A	A		454			454	1102	F	F	deposited_without_coordinates	
+5LJZ	1	A	A		455			455	1103	S	S	deposited_without_coordinates	
+5LJZ	1	A	A		456			456	1104	G	G	deposited_without_coordinates	
+5LJZ	1	A	A		457			457	1105	N	N	deposited_without_coordinates	

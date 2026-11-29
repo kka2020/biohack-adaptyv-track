@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "claims": [
+    {
+      "id": "reference_interval",
+      "value": "UniProt P08668 residues 649-1105 inclusive define the 457-residue assay ectodomain reference.",
+      "evidence_status": "organiser_context",
+      "source": {
+        "document": "ADAPTYV_TRACK_CONTEXT.md",
+        "section": "3.1"
+      }
+    },
+    {
+      "id": "expected_soluble_monomer",
+      "value": "The assay target is expected to be a soluble monomer; its domain conformation is unknown.",
+      "evidence_status": "expectation_not_observed_conformation",
+      "source": {
+        "document": "ADAPTYV_TRACK_CONTEXT.md",
+        "section": "3.2"
+      }
+    },
+    {
+      "id": "target_his_tag",
+      "value": "The purified assay target carries a His-tag.",
+      "evidence_status": "organiser_clarification",
+      "source": {
+        "document": "TEAMMATE_HANDOFF.md",
+        "section": "What We Know About the Biology"
+      }
+    },
+    {
+      "id": "target_his_tag_placement",
+      "value": null,
+      "evidence_status": "unresolved",
+      "unresolved_question": "Organiser updates may indicate an N-terminal tag while the older brief says C-terminal; placement requires confirmation.",
+      "source": {
+        "document": "TEAMMATE_HANDOFF.md",
+        "section": "What We Know About the Biology"
+      }
+    }
+  ]
+}

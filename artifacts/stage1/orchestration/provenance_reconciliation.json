@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-11-29T04:12:00Z",
+  "issues": [
+    {
+      "id": "workstream_contract_drift",
+      "earlier_sha256": "45230c8d0fd24dcb32a482b9bc112ff26d4d6b6adc74c805da799fe0682301fe",
+      "current_sha256": "8e40af3459e2efbd16fd1695a94b6fe4f4775fbb3659d08b5bd40459aa6c1e4e",
+      "cause": "Advisor D1 added the optional --evaluation-target argument after the policy had frozen the original contract digest.",
+      "scientific_effect": "No threshold, evidence definition or decision rule changed; the frozen policy and target digest are unchanged.",
+      "resolution": "The independent decision records both digests and uses the current contract only as orchestration provenance, not as scientific evidence."
+    },
+    {
+      "id": "derived_site_evidence_drift",
+      "earlier_sha256": "599994d036cc3818132f27b1c83990efc205f406e2340ba487d3fc49422f35d3",
+      "current_sha256": "94ac30b69f19fd3f8a3f39a016f9f3b394728c9b7bd3b827f56906b7fda85c95",
+      "cause": "The original cached evidence test regenerated the real derived artifact and changed only its generated_at timestamp.",
+      "scientific_effect": "The underlying evidence config digest remains 468093534894ed9c310e2a8f3c1bdfde6a0de1fa6ee966811e436e660b62404d and current mappings are consistent with the unchanged target audit and residue map. The earlier bytes are unavailable, so exact historical byte equivalence is not independently verifiable.",
+      "resolution": "tests/test_evidence.py now writes only to a temporary audit directory. A before/after test-run SHA-256 check confirmed 94ac30b69f19fd3f8a3f39a016f9f3b394728c9b7bd3b827f56906b7fda85c95 remained unchanged. The independent decision records the current digest and both historical values."
+    },
+    {
+      "id": "evaluation_target_sidecar_contract",
+      "cause": "The target builder emitted evaluation_target.json with target_file while the structure loader initially expected a generic sidecar and file/path keys.",
+      "resolution": "Added tests/test_structure_integration.py and loader support for target_file plus evaluation_target.json. The validated target PDB bytes and SHA-256 fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6 were not changed."
+    },
+    {
+      "id": "a5_path_alias",
+      "cause": "evaluation_final was built from structure_final/a5_contacts.json before structure_release was regenerated with that evaluation target, so the contact paths differ while their content is identical.",
+      "resolution": "structure_final/a5_contacts.json and structure_release/a5_contacts.json both have SHA-256 9b6df3ce80babc472f254e57ca8176490da7ed9a4820a4d0acaefe24787f1d89. The evaluation, independent decision and final target validate this digest, so the alias is intentional and does not represent divergent contact data."
+    },
+    {
+      "id": "release_chain_rebuild",
+      "cause": "Historical derived-evidence byte equivalence could not be independently verified, and the final review identified schema and submission-retry defects.",
+      "resolution": "Regenerated the complete downstream chain from stable current evidence, made contact input explicit, commissioned a fresh independent decision and rebuilt the final target schema. Earlier artifacts were preserved separately; the release chain no longer depends on the unavailable historical derived-evidence bytes.",
+      "release_evidence": {
+        "patch_metrics_sha256": "bafa03c955315e1fb2e031fe850c36af3679ceeecd48a118f01de9a4ad2fff87",
+        "a5_contacts_sha256": "9b6df3ce80babc472f254e57ca8176490da7ed9a4820a4d0acaefe24787f1d89",
+        "evaluation_metadata_sha256": "7c4bdab51b7ddba1395cf822756db1da558e61384d782c14e59ccbe7fea0b047",
+        "decision_sha256": "0da3209b33fed11c3dfe1e904397c493a0d3fcbca61c650ad20fcf3c759f831e",
+        "target_config_sha256": "806c7e2f11ab74b1fff64af65a94a06ff81e9991a3c64217044793690dd4163f",
+        "target_pdb_sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6"
+      }
+    }
+  ]
+}

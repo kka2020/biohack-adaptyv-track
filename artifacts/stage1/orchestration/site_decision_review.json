@@ -1,0 +1,547 @@
+{
+  "schema_version": 1,
+  "review_id": "stage1-site-review-2026-11-29T04:30:52Z",
+  "policy_id": "stage1-site-decision-3ff02b71-82ab-49bb-bcd6-b256b9ffacb1",
+  "policy": {
+    "path": "config/site_decision_policy.json",
+    "sha256": "73a1959d459861817fc084bd1ad2ed3e866c9491cc572285d7bf8c1172b239ca",
+    "status": "frozen",
+    "digest_verified": true
+  },
+  "patch_metrics": {
+    "path": "artifacts/stage1/audit-e293c149206e3e48/structure_release/patch_metrics.json",
+    "sha256": "bafa03c955315e1fb2e031fe850c36af3679ceeecd48a118f01de9a4ad2fff87",
+    "digest_verified": true
+  },
+  "evaluation_target": {
+    "path": "artifacts/stage1/audit-e293c149206e3e48/evaluation_final/target_5LJY_gc.pdb",
+    "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+    "descriptor_path": "artifacts/stage1/audit-e293c149206e3e48/evaluation_final/evaluation_target.json",
+    "descriptor_sha256": "7c4bdab51b7ddba1395cf822756db1da558e61384d782c14e59ccbe7fea0b047",
+    "digest_verified": true
+  },
+  "source_digests": {
+    "5LJY": {
+      "path": "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif",
+      "sha256": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9"
+    },
+    "5LJZ": {
+      "path": "data/snapshots/5LJZ/01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595-5LJZ.cif",
+      "sha256": "01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595"
+    },
+    "P08668": {
+      "path": "data/snapshots/P08668/ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980-P08668.fasta",
+      "sha256": "ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980"
+    }
+  },
+  "reviewed_at": "2026-11-29T04:30:52Z",
+  "reviewer": {
+    "name": "Devin (Kimi K3.1 Pro Max)",
+    "role": "fresh independent Stage 1 site reviewer",
+    "session_context": "fresh independent review session; not a structure-metrics or decision-policy implementer",
+    "implemented_metrics": false,
+    "implemented_policy": false,
+    "modified_policy_or_source_files": false,
+    "review_type": "computational structural review, not experimental binding evidence",
+    "human_review": false,
+    "disposition": "completed with both sites unresolved; no hotspot, canary, large-generation, or live-provider authorization"
+  },
+  "provenance": {
+    "policy_id": "stage1-site-decision-3ff02b71-82ab-49bb-bcd6-b256b9ffacb1",
+    "policy": {
+      "path": "config/site_decision_policy.json",
+      "sha256": "73a1959d459861817fc084bd1ad2ed3e866c9491cc572285d7bf8c1172b239ca"
+    },
+    "patch_metrics": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/structure_release/patch_metrics.json",
+      "sha256": "bafa03c955315e1fb2e031fe850c36af3679ceeecd48a118f01de9a4ad2fff87"
+    },
+    "evaluation_target": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/evaluation_final/target_5LJY_gc.pdb",
+      "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+      "descriptor_path": "artifacts/stage1/audit-e293c149206e3e48/evaluation_final/evaluation_target.json",
+      "descriptor_sha256": "7c4bdab51b7ddba1395cf822756db1da558e61384d782c14e59ccbe7fea0b047"
+    },
+    "source_digests": {
+      "5LJY": {
+        "path": "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif",
+        "sha256": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9"
+      },
+      "5LJZ": {
+        "path": "data/snapshots/5LJZ/01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595-5LJZ.cif",
+        "sha256": "01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595"
+      },
+      "P08668": {
+        "path": "data/snapshots/P08668/ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980-P08668.fasta",
+        "sha256": "ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980"
+      }
+    },
+    "a5_contacts": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/structure_release/a5_contacts.json",
+      "sha256": "9b6df3ce80babc472f254e57ca8176490da7ed9a4820a4d0acaefe24787f1d89",
+      "digest_verified_against_evaluation_descriptor": true
+    },
+    "patch_comparison": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/structure_release/patch_comparison.tsv",
+      "sha256": "a52692ccf90821b1b6a860d06eb16c17bd68ad8194f81a9ea78a6843614d025b"
+    },
+    "target_audit": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/target_audit.json",
+      "sha256": "1fedf4303e990e084d9b0bb31403d773144aff292cc77d57c09b89d38340bcbf",
+      "status": "pass",
+      "validation_status": "pass"
+    },
+    "residue_map": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/residue_map.tsv",
+      "sha256": "37290647de5585ec9f513f115be03380eb06875c29113a5c1b7ea764eaaf0d6b"
+    },
+    "site_evidence": {
+      "path": "artifacts/stage1/audit-e293c149206e3e48/site_evidence.json",
+      "sha256": "94ac30b69f19fd3f8a3f39a016f9f3b394728c9b7bd3b827f56906b7fda85c95",
+      "config_provenance_sha256": "468093534894ed9c310e2a8f3c1bdfde6a0de1fa6ee966811e436e660b62404d"
+    },
+    "requirements": {
+      "path": "ROADMAP.md",
+      "lines_reviewed": "56-65",
+      "sha256": "fcfc3311efe24ad23fa0531512f17c4d303649518508651ae97dc67f54bd2cc1"
+    },
+    "workstream_contract": {
+      "path": ".devin/orchestration/stage1/workstreams.json",
+      "sha256": "8e40af3459e2efbd16fd1695a94b6fe4f4775fbb3659d08b5bd40459aa6c1e4e"
+    },
+    "digest_checks": {
+      "policy_matches_root_supplied_digest": true,
+      "cleaned_target_matches_root_supplied_digest": true,
+      "policy_digest_matches_metrics_contacts_and_evaluation": true,
+      "target_audit_and_residue_map_match_metrics_contacts_and_evaluation": true,
+      "source_digests_match_target_audit_metrics_contacts_and_evaluation": true,
+      "a5_contact_release_digest_matches_evaluation_descriptor": true,
+      "evaluation_round_trip_status": "pass",
+      "a5_contact_round_trip_and_nesting_status": "pass"
+    },
+    "ancillary_provenance_notes": [
+      {
+        "field": "workstream_contract",
+        "frozen_policy_recorded_sha256": "45230c8d0fd24dcb32a482b9bc112ff26d4d6b6adc74c805da799fe0682301fe",
+        "current_sha256": "8e40af3459e2efbd16fd1695a94b6fe4f4775fbb3659d08b5bd40459aa6c1e4e",
+        "decision_effect": "No threshold or scientific evidence was taken from the changed contract. The current contract still identifies ROADMAP.md as the Stage 1 requirements source; reconcile this derivative provenance drift for final reproducibility."
+      },
+      {
+        "field": "a5_contacts_path",
+        "note": "The evaluation descriptor declares a structure_final path, while this review was restricted to the root-specified structure_release artifact. The supplied release bytes have the descriptor-declared SHA-256, so the reviewed contact content is digest-identical; no structure_final content was used."
+      }
+    ]
+  },
+  "execution": {
+    "mode": "independent read-only application of the frozen policy to precomputed real artifacts",
+    "exact_command": "not_applicable_manual_independent_review_no_stage1_target_or_provider_command",
+    "python": "3.9.6",
+    "biopython": "1.85",
+    "numpy": "1.26.4",
+    "decision_sasa_parameters": {
+      "probe_radius_angstrom": 1.4,
+      "sphere_points": [100, 400, 960],
+      "decision_sphere_points": 960,
+      "car_pass_minimum_inclusive": 0.2
+    },
+    "parser_warnings": [
+      "Ignoring unrecognized record 'END' at line 3291"
+    ],
+    "new_structure_metrics_computed_by_reviewer": false,
+    "generation_target_created_or_modified": false,
+    "provider_action": "none"
+  },
+  "evidence_interpretation": {
+    "A5_3G1": {
+      "published_observation": "5LJY is an experimentally observed A5 antibody complex (A5_complex; PMID:27783711).",
+      "new_computational_analysis": "The 4.0/4.5/5.0 A residue maps are newly computed non-hydrogen minimum-distance contacts from deposited 5LJY coordinates, not a published contact list or an affinity measurement.",
+      "observed_3G1_contact_map": false,
+      "A5_3G1_equivalence_established": false,
+      "fiveLJZ_maps": "Reference-mapped projections only; 5LJZ contains no deposited A5 entity and provides no observed A5 contact map."
+    },
+    "3D8": {
+      "published_observations": "The full peptide mapping and alanine-scanning annotations are published evidence (PMID:22933664); the shorter i-strand is a separate published structural annotation (PMID:27783711).",
+      "observed_atomic_3D8_contact_map": false,
+      "new_computational_analysis": "Coordinates, CAR, geometry, graph, glycan, and chain measurements describe structural eligibility only and do not convert peptide or alanine-scanning evidence into observed atomic antibody contacts."
+    },
+    "binding_evidence": "No new experimental binding, affinity, specificity, antigenicity, developability, or assay-compatibility evidence was generated."
+  },
+  "conformation_dependent_risks": [
+    "The assay target is expected to be a soluble monomer, but its atomic conformation is unknown.",
+    "5LJY is an A5-stabilised extended intermediate, not genuine pre-fusion Gc or a proven assay conformation; geometry after A5 removal is not established.",
+    "5LJZ is a W115H acidic-pH post-fusion trimer used only for local comparison. W115H is outside both declared decision regions.",
+    "Trimer-specific 5LJZ occlusion is conformation-dependent risk, not automatic rejection. No biological-assembly expansion was performed, and this missing trimer-only diagnostic was not used to reject a site.",
+    "N280 assay glycan occupancy, glycan size, and glycan reach remain unknown; deposited non-occlusion is view-specific.",
+    "His-tag placement remains unconfirmed."
+  ],
+  "site_outcomes": {
+    "3D8": {
+      "outcome": "unresolved",
+      "decision_region": {
+        "id": "3D8_full_mapped_peptide",
+        "evidence_claim_id": "3D8_mapped_peptide",
+        "reference": "P08668",
+        "uniprot_range_inclusive": [882, 896],
+        "gc_range_inclusive": [234, 248],
+        "expected_sequence": "GFLCPEFPGSFRKKC",
+        "observed_atomic_contact_map": false
+      },
+      "identity_rule_for_residue_evidence": {
+        "pdb_id": "5LJY",
+        "model_id": "1",
+        "entity_id": "1",
+        "archive_chain_id": "A",
+        "author_chain_id": "A",
+        "archive_seq_id_rule": "decimal gc_position",
+        "author_seq_id_rule": "decimal gc_position",
+        "insertion_code": "",
+        "uniprot_position_rule": "gc_position + 648",
+        "mapping_status": "unique validated one-to-one mappings in residue_map.tsv",
+        "coordinate_status": "observed"
+      },
+      "checks": {
+        "ordered_coordinates": {
+          "outcome": "pass",
+          "decision_residue_count": 15,
+          "backbone_ordered_in_5LJY_and_cleaned_target": 15,
+          "fully_modeled_in_5LJY_and_cleaned_target": 15,
+          "corresponding_5LJZ_residues_uniquely_mapped": 15,
+          "reference_mismatches": [],
+          "models": ["1"],
+          "model_altloc_variants_per_residue": 1,
+          "model_altloc_classification": "consistent",
+          "cleaned_target_lookup": "all 15 matched by full archive and author identity"
+        },
+        "exposure": {
+          "outcome": "pass",
+          "metric": "contextual_accessibility_ratio",
+          "threshold_inclusive": 0.2,
+          "sphere_points": [100, 400, 960],
+          "convergent_pass_count": 11,
+          "convergent_fail_count": 4,
+          "unresolved_count": 0,
+          "pass_gc_positions": [234, 235, 236, 237, 239, 241, 243, 245, 246, 247, 248],
+          "fail_gc_positions": [238, 240, 242, 244],
+          "context_alternatives_unresolved": false,
+          "reason": "At least three residues pass at all three sampling levels; residue failures do not constitute a site-level exposure fail."
+        },
+        "local_geometry": {
+          "outcome": "pass",
+          "source_5LJY": {
+            "peptide_continuity_measurements": 14,
+            "nonbonded_clash_measurements": 91,
+            "continuity_violations": [],
+            "clash_violations": [],
+            "minimum_nonexcluded_interresidue_distance_angstrom": 3.038908,
+            "model_altloc_classification": "consistent"
+          },
+          "cleaned_target": {
+            "peptide_continuity_measurements": 14,
+            "nonbonded_clash_measurements": 91,
+            "continuity_violations": [],
+            "clash_violations": [],
+            "minimum_nonexcluded_interresidue_distance_angstrom": 3.038911
+          },
+          "comparison_5LJZ": {
+            "continuity_violations": [],
+            "clash_violations": [],
+            "minimum_nonexcluded_interresidue_distance_angstrom": 3.281285
+          },
+          "cysteine_annotation_check": "Gc 237/248 SG-SG is 29.277644 A and is not an unannotated close pair in the deposited source; no close Cys ambiguity affects the decision."
+        },
+        "surface_coherence": {
+          "outcome": "unresolved",
+          "graph_topology_outcome": "a three-node connected component is present",
+          "definition": "5.0 A minimum side-chain heavy-atom adjacency; glycine uses CA; nodes are fully modeled, convergent exposure-pass, glycan-non-occluded, and non-A5-interchain-non-occluded residues.",
+          "eligible_nodes_for_graph_topology_gc": [234, 235, 236, 237, 239, 241, 243, 245, 246, 247, 248],
+          "edges_among_graph_nodes_gc": [[234, 235], [235, 237], [239, 241], [246, 248]],
+          "connected_components_gc": [[234, 235, 237], [236], [239, 241], [243], [245], [246, 248], [247]],
+          "largest_component_size": 3,
+          "unresolved_edges": [],
+          "source_and_cleaned_target_agree": true,
+          "reason": "The topology satisfies the three-node graph screen, but the frozen site-pass condition also requires a 3-6 node induced subgraph satisfying every hotspot rule. Unreviewed domain assignments and unresolved conformation comparisons prevent that certification. These components are not selected hotspots."
+        },
+        "glycan_occlusion": {
+          "outcome": "pass",
+          "deposited_glycan_contact_at_or_below_4_5_gc_positions": [],
+          "minimum_nearest_deposited_glycan_distance_angstrom_5LJY": 28.26234,
+          "minimum_nearest_deposited_glycan_distance_angstrom_5LJZ": 20.455808,
+          "coherent_non_occluded_node_count": 11,
+          "view_limit": "Pass applies only to deposited coordinates in the reviewed views; N280 assay occupancy and unmodeled glycan reach remain unknown."
+        },
+        "domain_and_chain_dependence": {
+          "outcome": "unresolved",
+          "domain_assignment_status": "unknown for every decision residue",
+          "reviewed_domain_boundaries_supplied": false,
+          "same_gc_chain_non_patch_contacts_4_5_count": 59,
+          "same_gc_chain_non_patch_contacts_5_0_count": 73,
+          "non_A5_interchain_contact_at_4_5_gc_positions": [],
+          "reason": "No cited, independently reviewed residue-level domain assignment is available. Same-chain contacts cannot be assigned to invented domains, so the policy's required domain-independence comparison is unresolved.",
+          "trimer_specific_occlusion_used_as_rejection": false
+        },
+        "conformation_dependent_risk": {
+          "outcome": "unresolved",
+          "required_views": {
+            "5LJY_A5_stabilised_extended_intermediate": "available",
+            "5LJY_cleaned_monomer": "available and digest-verified",
+            "5LJZ_isolated_Gc_chain": "coordinates and local metrics available; policy-classified isolated-chain CAR exposure comparison unavailable",
+            "5LJZ_trimer_diagnostic": "not assembly-expanded; missing solely trimer diagnostic does not cause this unresolved outcome"
+          },
+          "missing_required_comparisons": [
+            "Domain-and-chain dependence cannot be compared as required because reviewed domain assignments are unavailable in the relevant views.",
+            "The 5LJZ isolated-chain view reports absolute SASA but relative_exposure_or_burial_classification=not_computed and no 100/400/960-point isolated-chain CAR series; the required exposure classification comparison is therefore unavailable."
+          ],
+          "non_trimer_disagreement_established": false,
+          "local_backbone_rmsd_angstrom_5LJY_vs_5LJZ": 0.981544,
+          "rmsd_interpretation": "Descriptive only; the frozen policy declares no RMSD or similarity threshold and none was invented.",
+          "trimer_specific_occlusion": "risk-only; not a failure, rejection, or reason to replace the 3D8 preference"
+        }
+      },
+      "residue_evidence": [
+        {"gc_position": 234, "uniprot_position": 882, "residue_name": "GLY", "expected_residue": "G", "deposited_residue": "G", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.213991, 0.208371, 0.208565], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 30.320629, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 235, "uniprot_position": 883, "residue_name": "PHE", "expected_residue": "F", "deposited_residue": "F", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.215701, 0.209156, 0.21328], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 28.26234, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 236, "uniprot_position": 884, "residue_name": "LEU", "expected_residue": "L", "deposited_residue": "L", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.313819, 0.323242, 0.317339], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 28.607824, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 237, "uniprot_position": 885, "residue_name": "CYS", "expected_residue": "C", "deposited_residue": "C", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.212234, 0.212153, 0.214941], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 30.450104, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 238, "uniprot_position": 886, "residue_name": "PRO", "expected_residue": "P", "deposited_residue": "P", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.036446, 0.034818, 0.035176], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 28.447941, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 239, "uniprot_position": 887, "residue_name": "GLU", "expected_residue": "E", "deposited_residue": "E", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.33167, 0.336149, 0.333594], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 30.990049, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 240, "uniprot_position": 888, "residue_name": "PHE", "expected_residue": "F", "deposited_residue": "F", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.09134, 0.082246, 0.083113], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 31.364353, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 241, "uniprot_position": 889, "residue_name": "PRO", "expected_residue": "P", "deposited_residue": "P", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.34349, 0.36059, 0.35192], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 32.307428, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 242, "uniprot_position": 890, "residue_name": "GLY", "expected_residue": "G", "deposited_residue": "G", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.095033, 0.102689, 0.098479], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 34.975524, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 243, "uniprot_position": 891, "residue_name": "SER", "expected_residue": "S", "deposited_residue": "S", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.302657, 0.28621, 0.290015], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 37.899611, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 244, "uniprot_position": 892, "residue_name": "PHE", "expected_residue": "F", "deposited_residue": "F", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.126971, 0.129536, 0.126509], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 39.220444, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 245, "uniprot_position": 893, "residue_name": "ARG", "expected_residue": "R", "deposited_residue": "R", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.383835, 0.385465, 0.389917], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 40.926176, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 246, "uniprot_position": 894, "residue_name": "LYS", "expected_residue": "K", "deposited_residue": "K", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.375631, 0.367574, 0.362085], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 45.404524, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 247, "uniprot_position": 895, "residue_name": "LYS", "expected_residue": "K", "deposited_residue": "K", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.316749, 0.329317, 0.335191], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 44.627927, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 248, "uniprot_position": 896, "residue_name": "CYS", "expected_residue": "C", "deposited_residue": "C", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.356043, 0.334512, 0.331444], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 50.094645, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"}
+      ],
+      "separate_annotations": {
+        "full_mapped_peptide_gc": [234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248],
+        "i_strand": {
+          "evidence_claim_id": "3D8_i_strand",
+          "gc_positions": [242, 243, 244, 245, 246, 247, 248],
+          "observed_atomic_contact_map": false,
+          "substitute_for_full_decision_region": false
+        },
+        "alanine_scanning_key_residues": [
+          {"gc_position": 237, "uniprot_position": 885, "residue": "C"},
+          {"gc_position": 245, "uniprot_position": 893, "residue": "R"},
+          {"gc_position": 246, "uniprot_position": 894, "residue": "K"},
+          {"gc_position": 247, "uniprot_position": 895, "residue": "K"},
+          {"gc_position": 248, "uniprot_position": 896, "residue": "C"}
+        ],
+        "evidence_claim_id_for_key_residues": "3D8_key_residues",
+        "observed_atomic_contact_map_for_key_residues": false
+      },
+      "hotspots": [],
+      "hotspot_review": {
+        "status": "no_eligible_reviewed_set",
+        "selected_count": 0,
+        "reason": "The site is unresolved; graph components were not promoted to hotspots and no residue set was padded or invented."
+      }
+    },
+    "A5_3G1": {
+      "outcome": "unresolved",
+      "decision_region": {
+        "id": "A5_observed_contact_footprint_5LJY",
+        "source_pdb_id": "5LJY",
+        "source_claim_id": "A5_complex",
+        "primary_contact_cutoff_angstrom": 4.5,
+        "required_sensitivity_cutoffs_angstrom": [4.0, 4.5, 5.0],
+        "observed_A5_complex": true,
+        "newly_computed_contact_map": true,
+        "observed_3G1_contact_map": false
+      },
+      "contact_sensitivity": {
+        "gc_chain": "A",
+        "per_chain_not_pooled": true,
+        "monotonicity_validation": "pass",
+        "model_altloc_classification": "consistent",
+        "4_0_gc_positions": [78, 82, 83, 84, 85, 86, 94, 95, 97, 98, 100, 101, 102, 135, 137, 138, 139, 232, 234],
+        "4_5_gc_positions": [78, 82, 83, 84, 85, 86, 93, 94, 95, 96, 97, 98, 100, 101, 102, 135, 136, 137, 138, 139, 141, 232, 234, 235],
+        "5_0_gc_positions": [78, 82, 83, 84, 85, 86, 93, 94, 95, 96, 97, 98, 100, 101, 102, 135, 136, 137, 138, 139, 141, 232, 233, 234, 235],
+        "added_at_4_5_gc_positions": [93, 96, 136, 141, 235],
+        "added_at_5_0_gc_positions": [233],
+        "decision_region_residue_count": 24,
+        "contact_distances_are_not_affinity_weights": true
+      },
+      "identity_rule_for_residue_evidence": {
+        "pdb_id": "5LJY",
+        "model_id": "1",
+        "entity_id": "1",
+        "archive_chain_id": "A",
+        "author_chain_id": "A",
+        "archive_seq_id_rule": "decimal gc_position",
+        "author_seq_id_rule": "decimal gc_position",
+        "insertion_code": "",
+        "uniprot_position_rule": "gc_position + 648",
+        "mapping_status": "unique validated one-to-one mappings in residue_map.tsv",
+        "coordinate_status": "observed"
+      },
+      "checks": {
+        "ordered_coordinates": {
+          "outcome": "pass",
+          "decision_residue_count": 24,
+          "backbone_ordered_in_5LJY_and_cleaned_target": 24,
+          "fully_modeled_in_5LJY_and_cleaned_target": 24,
+          "corresponding_5LJZ_residues_uniquely_mapped": 24,
+          "reference_mismatches": [],
+          "models": ["1"],
+          "model_altloc_variants_per_residue": 1,
+          "model_altloc_classification": "consistent",
+          "cleaned_target_lookup": "all 24 matched by full archive and author identity"
+        },
+        "exposure": {
+          "outcome": "pass",
+          "metric": "contextual_accessibility_ratio",
+          "threshold_inclusive": 0.2,
+          "sphere_points": [100, 400, 960],
+          "convergent_pass_count": 18,
+          "convergent_fail_count": 6,
+          "unresolved_count": 0,
+          "pass_gc_positions": [78, 82, 83, 85, 86, 93, 94, 95, 97, 100, 102, 137, 138, 139, 141, 232, 234, 235],
+          "fail_gc_positions": [84, 96, 98, 101, 135, 136],
+          "context_alternatives_unresolved": false,
+          "reason": "At least three residues pass at all three sampling levels; residue failures do not constitute a site-level exposure fail."
+        },
+        "local_geometry": {
+          "outcome": "pass",
+          "source_5LJY": {
+            "peptide_continuity_measurements_within_contiguous_segments": 16,
+            "nonbonded_clash_measurements": 260,
+            "continuity_violations": [],
+            "clash_violations": [],
+            "minimum_nonexcluded_interresidue_distance_angstrom": 2.669636,
+            "model_altloc_classification": "consistent"
+          },
+          "cleaned_target": {
+            "peptide_continuity_measurements_within_contiguous_segments": 16,
+            "nonbonded_clash_measurements": 260,
+            "continuity_violations": [],
+            "clash_violations": [],
+            "minimum_nonexcluded_interresidue_distance_angstrom": 2.669637
+          },
+          "comparison_5LJZ": {
+            "continuity_violations": [],
+            "clash_violations": [],
+            "minimum_nonexcluded_interresidue_distance_angstrom": 2.788609
+          }
+        },
+        "surface_coherence": {
+          "outcome": "unresolved",
+          "graph_topology_outcome": "connected components of three and four nodes are present",
+          "definition": "5.0 A minimum side-chain heavy-atom adjacency; glycine uses CA; nodes are fully modeled, convergent exposure-pass, glycan-non-occluded, and non-A5-interchain-non-occluded residues.",
+          "eligible_nodes_for_graph_topology_gc": [78, 82, 83, 85, 86, 93, 94, 95, 97, 100, 102, 137, 138, 139, 141, 232, 234, 235],
+          "edges_among_graph_nodes_gc": [[78, 137], [78, 138], [83, 85], [86, 94], [93, 95], [102, 235], [137, 138], [139, 235], [234, 235]],
+          "connected_components_gc": [[78, 137, 138], [82], [83, 85], [86, 94], [93, 95], [97], [100], [102, 139, 234, 235], [141], [232]],
+          "largest_component_size": 4,
+          "unresolved_edges": [],
+          "source_and_cleaned_target_agree": true,
+          "reason": "The topology contains 3-6 node candidates, but the frozen site-pass condition also requires an induced subgraph satisfying every hotspot rule. Unreviewed domain assignments and unresolved conformation comparisons prevent that certification. These components are not selected hotspots."
+        },
+        "glycan_occlusion": {
+          "outcome": "pass",
+          "deposited_glycan_contact_at_or_below_4_5_gc_positions": [],
+          "minimum_nearest_deposited_glycan_distance_angstrom_5LJY": 19.538588,
+          "minimum_nearest_deposited_glycan_distance_angstrom_5LJZ": 11.599631,
+          "coherent_non_occluded_node_count": 18,
+          "view_limit": "Pass applies only to deposited coordinates in the reviewed views; N280 assay occupancy and unmodeled glycan reach remain unknown."
+        },
+        "domain_and_chain_dependence": {
+          "outcome": "unresolved",
+          "domain_assignment_status": "unknown for every decision residue",
+          "reviewed_domain_boundaries_supplied": false,
+          "same_gc_chain_non_patch_contacts_4_5_count": 82,
+          "same_gc_chain_non_patch_contacts_5_0_count": 98,
+          "non_A5_interchain_contact_at_4_5_gc_positions": [],
+          "A5_contacts_excluded_from_target_occlusion": true,
+          "reason": "No cited, independently reviewed residue-level domain assignment is available. Same-chain contacts cannot be assigned to invented domains, so the policy's required domain-independence comparison is unresolved.",
+          "trimer_specific_occlusion_used_as_rejection": false
+        },
+        "conformation_dependent_risk": {
+          "outcome": "unresolved",
+          "required_views": {
+            "5LJY_A5_stabilised_extended_intermediate": "available before A5 removal",
+            "5LJY_cleaned_monomer": "available and digest-verified after A5 removal",
+            "5LJZ_isolated_Gc_chain": "reference-mapped local projection with coordinates and local metrics; policy-classified isolated-chain CAR exposure comparison unavailable and not an observed A5 complex",
+            "5LJZ_trimer_diagnostic": "not assembly-expanded; missing solely trimer diagnostic does not cause this unresolved outcome"
+          },
+          "missing_required_comparisons": [
+            "Domain-and-chain dependence cannot be compared as required because reviewed domain assignments are unavailable in the relevant views.",
+            "The 5LJZ isolated-chain view reports absolute SASA but relative_exposure_or_burial_classification=not_computed and no 100/400/960-point isolated-chain CAR series; the required exposure classification comparison is therefore unavailable."
+          ],
+          "non_trimer_disagreement_established": false,
+          "local_backbone_rmsd_angstrom_5LJY_vs_5LJZ": 1.320034,
+          "rmsd_interpretation": "Descriptive only; the frozen policy declares no RMSD or similarity threshold and none was invented.",
+          "trimer_specific_occlusion": "risk-only; not a failure, rejection, or promotion of A5/3G1",
+          "mandatory_disorder_risk_statement": "A5/3G1 remains secondary with unresolved disorder and conformational risk: 5LJY is A5-stabilised, so antibody-associated ordering, geometry after A5 removal, and correspondence to the unknown assay monomer are not established. This statement records risk and does not assert that the site is disordered in every state."
+        }
+      },
+      "residue_evidence": [
+        {"gc_position": 78, "uniprot_position": 726, "residue_name": "ARG", "expected_residue": "R", "deposited_residue": "R", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.300788, 0.288186, 0.289122], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 27.274652, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 82, "uniprot_position": 730, "residue_name": "LYS", "expected_residue": "K", "deposited_residue": "K", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.310127, 0.297509, 0.300548], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 39.30125, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 83, "uniprot_position": 731, "residue_name": "THR", "expected_residue": "T", "deposited_residue": "T", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.247919, 0.243546, 0.24779], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 42.670908, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 84, "uniprot_position": 732, "residue_name": "SER", "expected_residue": "S", "deposited_residue": "S", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.094155, 0.085362, 0.095316], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 45.949246, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 85, "uniprot_position": 733, "residue_name": "PHE", "expected_residue": "F", "deposited_residue": "F", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.374624, 0.359852, 0.358491], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 49.498711, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 86, "uniprot_position": 734, "residue_name": "HIS", "expected_residue": "H", "deposited_residue": "H", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.38836, 0.399271, 0.40081], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 50.660165, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 93, "uniprot_position": 741, "residue_name": "LYS", "expected_residue": "K", "deposited_residue": "K", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.47187, 0.46503, 0.470708], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 49.818005, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 94, "uniprot_position": 742, "residue_name": "TYR", "expected_residue": "Y", "deposited_residue": "Y", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.284742, 0.273626, 0.281063], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 48.372495, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 95, "uniprot_position": 743, "residue_name": "GLU", "expected_residue": "E", "deposited_residue": "E", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.476981, 0.511502, 0.500741], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 47.640634, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 96, "uniprot_position": 744, "residue_name": "TYR", "expected_residue": "Y", "deposited_residue": "Y", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.067161, 0.066044, 0.068866], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 44.341098, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 97, "uniprot_position": 745, "residue_name": "PRO", "expected_residue": "P", "deposited_residue": "P", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.497327, 0.491346, 0.48872], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 41.812996, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 98, "uniprot_position": 746, "residue_name": "TRP", "expected_residue": "W", "deposited_residue": "W", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.107305, 0.108034, 0.107336], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 39.455944, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 100, "uniprot_position": 748, "residue_name": "THR", "expected_residue": "T", "deposited_residue": "T", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.51497, 0.512886, 0.513563], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 37.92368, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 101, "uniprot_position": 749, "residue_name": "ALA", "expected_residue": "A", "deposited_residue": "A", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.113721, 0.119931, 0.118103], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 36.307223, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 102, "uniprot_position": 750, "residue_name": "LYS", "expected_residue": "K", "deposited_residue": "K", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.470728, 0.473743, 0.47262], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 32.642705, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 135, "uniprot_position": 783, "residue_name": "TYR", "expected_residue": "Y", "deposited_residue": "Y", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.095247, 0.093134, 0.095013], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 33.305305, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 136, "uniprot_position": 784, "residue_name": "LEU", "expected_residue": "L", "deposited_residue": "L", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.034631, 0.039539, 0.038587], "exposure": "fail", "nearest_deposited_glycan_distance_angstrom": 29.455422, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 137, "uniprot_position": 785, "residue_name": "ASP", "expected_residue": "D", "deposited_residue": "D", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.24036, 0.232417, 0.233751], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 28.65253, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 138, "uniprot_position": 786, "residue_name": "GLN", "expected_residue": "Q", "deposited_residue": "Q", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.389121, 0.392655, 0.397877], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 25.986364, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 139, "uniprot_position": 787, "residue_name": "LEU", "expected_residue": "L", "deposited_residue": "L", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.202389, 0.202807, 0.207373], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 25.797939, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 141, "uniprot_position": 789, "residue_name": "PRO", "expected_residue": "P", "deposited_residue": "P", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.299288, 0.317672, 0.315884], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 19.538588, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 232, "uniprot_position": 880, "residue_name": "ASP", "expected_residue": "D", "deposited_residue": "D", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.460077, 0.469053, 0.47075], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 28.362289, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 234, "uniprot_position": 882, "residue_name": "GLY", "expected_residue": "G", "deposited_residue": "G", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.213991, 0.208371, 0.208565], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 30.320629, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"},
+        {"gc_position": 235, "uniprot_position": 883, "residue_name": "PHE", "expected_residue": "F", "deposited_residue": "F", "backbone_ordered_source_and_target": true, "fully_modeled_source_and_target": true, "car_100_400_960": [0.215701, 0.209156, 0.21328], "exposure": "pass", "nearest_deposited_glycan_distance_angstrom": 28.26234, "glycan_occluded_4_5": false, "non_A5_interchain_contact_4_5": false, "domain_assignment": "unknown"}
+      ],
+      "hotspots": [],
+      "hotspot_review": {
+        "status": "no_eligible_reviewed_set",
+        "selected_count": 0,
+        "reason": "The site is unresolved and remains secondary; graph components were not promoted to hotspots and no residue set was padded or invented."
+      }
+    }
+  },
+  "decision": {
+    "primary": null,
+    "secondary": "A5_3G1",
+    "run_scope": "canary_only",
+    "canary_only": true,
+    "canary_authorized": false,
+    "hotspots": [],
+    "matrix_row": {
+      "3D8": "unresolved",
+      "A5_3G1": "unresolved",
+      "primary": null,
+      "secondary": "A5_3G1",
+      "run_scope": "canary_only",
+      "required_action": "Present both unresolved outcomes and all risks honestly. Large generation is blocked. A canary still requires 3-6 individually verified exposed non-occluded hotspots in its cleaned target; if no such set exists, no canary is authorized."
+    },
+    "required_action": "Present both unresolved outcomes and all risks honestly. Large generation is blocked. A canary still requires 3-6 individually verified exposed non-occluded hotspots in its cleaned target; if no such set exists, no canary is authorized.",
+    "large_generation_blocked": true,
+    "generation_authorized": false,
+    "live_provider_authorized": false,
+    "hotspot_selection_rationale": "Neither site is suitable under the frozen aggregation rule. No fully eligible 3-6 residue set was certified, so no hotspots were invented and canary_only is not canary authorization."
+  },
+  "unresolved_questions": [
+    "What cited, independently reviewed residue-level Gc domain assignment should be applied to every 3D8 and A5 4.5 A decision residue and to its same-chain non-patch contacts?",
+    "Can a complete policy-comparable 5LJZ isolated-chain exposure analysis be supplied at 100, 400, and 960 points, together with the required domain/chain comparisons, without inventing a new threshold or changing the frozen policy?",
+    "Does the unknown soluble assay monomer retain the reviewed geometry after A5 removal, and how does A5-associated ordering affect the secondary site's disorder and conformational risk?",
+    "What are the assay N280 glycan occupancy, glycan size/reach, and His-tag placement? Deposited coordinates do not answer these questions.",
+    "What separate evidence establishes an observed 3G1 footprint or A5/3G1 equivalence? The reviewed artifacts do not establish either claim.",
+    "Can the workstream-contract digest drift and the evaluation descriptor's A5 path alias be reconciled in the final reproducibility record without changing the reviewed bytes?"
+  ],
+  "review_limitations": [
+    "Unresolved is not affirmative biological unsuitability and does not convert missing evidence into a complete-data failure.",
+    "Structural contact distance, CAR, graph coherence, and deposited non-occlusion are not experimental binding, affinity, specificity, or assay-compatibility evidence.",
+    "No generation target, provider file, shared report, live job, or large-generation authorization was created by this review."
+  ]
+}

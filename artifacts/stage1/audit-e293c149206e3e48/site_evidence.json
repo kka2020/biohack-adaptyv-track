@@ -1,0 +1,1084 @@
+{
+  "assay_claims": [
+    {
+      "evidence_status": "organiser_context",
+      "id": "reference_interval",
+      "source": {
+        "document": "ADAPTYV_TRACK_CONTEXT.md",
+        "section": "3.1"
+      },
+      "value": "UniProt P08668 residues 649-1105 inclusive define the 457-residue assay ectodomain reference."
+    },
+    {
+      "evidence_status": "expectation_not_observed_conformation",
+      "id": "expected_soluble_monomer",
+      "source": {
+        "document": "ADAPTYV_TRACK_CONTEXT.md",
+        "section": "3.2"
+      },
+      "value": "The assay target is expected to be a soluble monomer; its domain conformation is unknown."
+    },
+    {
+      "evidence_status": "organiser_clarification",
+      "id": "target_his_tag",
+      "source": {
+        "document": "TEAMMATE_HANDOFF.md",
+        "section": "What We Know About the Biology"
+      },
+      "value": "The purified assay target carries a His-tag."
+    },
+    {
+      "evidence_status": "unresolved",
+      "id": "target_his_tag_placement",
+      "source": {
+        "document": "TEAMMATE_HANDOFF.md",
+        "section": "What We Know About the Biology"
+      },
+      "unresolved_question": "Organiser updates may indicate an N-terminal tag while the older brief says C-terminal; placement requires confirmation.",
+      "value": null
+    }
+  ],
+  "claims": [
+    {
+      "evidence_type": "published_structural_interpretation",
+      "id": "5LJY_interpretation",
+      "pdb_ids": [
+        "5LJY"
+      ],
+      "sources": [
+        "PMID:27783711",
+        "PMID:32937107"
+      ],
+      "statement": "5LJY is an A5-stabilised extended intermediate, not genuine pre-fusion Gc or a proven match to the assay conformation."
+    },
+    {
+      "evidence_type": "published_structural_interpretation",
+      "id": "5LJZ_interpretation",
+      "pdb_ids": [
+        "5LJZ"
+      ],
+      "sources": [
+        "PMID:27783711"
+      ],
+      "statement": "5LJZ is a W115H mutant acidic-pH post-fusion trimer used only for local comparison."
+    },
+    {
+      "evidence_type": "experimentally_observed_antibody_complex",
+      "id": "A5_complex",
+      "observed_atomic_contact_map": true,
+      "pdb_ids": [
+        "5LJY"
+      ],
+      "sources": [
+        "PMID:27783711"
+      ],
+      "statement": "The 5LJY complex provides experimentally observed A5 binding geometry; it is distinct from peptide mapping."
+    },
+    {
+      "evidence_type": "peptide_mapping",
+      "id": "3D8_mapped_peptide",
+      "observed_atomic_contact_map": false,
+      "ranges": [
+        {
+          "end": 896,
+          "expected_sequence": "GFLCPEFPGSFRKKC",
+          "gc_end": 248,
+          "gc_start": 234,
+          "reference": "P08668",
+          "reference_sequence_observed": "GFLCPEFPGSFRKKC",
+          "start": 882,
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "234",
+              "coordinate_status": "observed",
+              "deposited_residue": "G",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "G",
+              "gc_position": "234",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "234",
+              "pdb_id": "5LJY",
+              "uniprot_position": "882"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "235",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "235",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "235",
+              "pdb_id": "5LJY",
+              "uniprot_position": "883"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "236",
+              "coordinate_status": "observed",
+              "deposited_residue": "L",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "L",
+              "gc_position": "236",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "236",
+              "pdb_id": "5LJY",
+              "uniprot_position": "884"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "237",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "237",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "237",
+              "pdb_id": "5LJY",
+              "uniprot_position": "885"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "238",
+              "coordinate_status": "observed",
+              "deposited_residue": "P",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "P",
+              "gc_position": "238",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "238",
+              "pdb_id": "5LJY",
+              "uniprot_position": "886"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "239",
+              "coordinate_status": "observed",
+              "deposited_residue": "E",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "E",
+              "gc_position": "239",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "239",
+              "pdb_id": "5LJY",
+              "uniprot_position": "887"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "240",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "240",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "240",
+              "pdb_id": "5LJY",
+              "uniprot_position": "888"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "241",
+              "coordinate_status": "observed",
+              "deposited_residue": "P",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "P",
+              "gc_position": "241",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "241",
+              "pdb_id": "5LJY",
+              "uniprot_position": "889"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "242",
+              "coordinate_status": "observed",
+              "deposited_residue": "G",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "G",
+              "gc_position": "242",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "242",
+              "pdb_id": "5LJY",
+              "uniprot_position": "890"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "243",
+              "coordinate_status": "observed",
+              "deposited_residue": "S",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "S",
+              "gc_position": "243",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "243",
+              "pdb_id": "5LJY",
+              "uniprot_position": "891"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "244",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "244",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "244",
+              "pdb_id": "5LJY",
+              "uniprot_position": "892"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "245",
+              "coordinate_status": "observed",
+              "deposited_residue": "R",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "R",
+              "gc_position": "245",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "245",
+              "pdb_id": "5LJY",
+              "uniprot_position": "893"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "246",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "246",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "246",
+              "pdb_id": "5LJY",
+              "uniprot_position": "894"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "247",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "247",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "247",
+              "pdb_id": "5LJY",
+              "uniprot_position": "895"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "248",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "248",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "248",
+              "pdb_id": "5LJY",
+              "uniprot_position": "896"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "234",
+              "coordinate_status": "observed",
+              "deposited_residue": "G",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "G",
+              "gc_position": "234",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "234",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "882"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "235",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "235",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "235",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "883"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "236",
+              "coordinate_status": "observed",
+              "deposited_residue": "L",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "L",
+              "gc_position": "236",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "236",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "884"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "237",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "237",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "237",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "885"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "238",
+              "coordinate_status": "observed",
+              "deposited_residue": "P",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "P",
+              "gc_position": "238",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "238",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "886"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "239",
+              "coordinate_status": "observed",
+              "deposited_residue": "E",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "E",
+              "gc_position": "239",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "239",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "887"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "240",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "240",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "240",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "888"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "241",
+              "coordinate_status": "observed",
+              "deposited_residue": "P",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "P",
+              "gc_position": "241",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "241",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "889"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "242",
+              "coordinate_status": "observed",
+              "deposited_residue": "G",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "G",
+              "gc_position": "242",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "242",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "890"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "243",
+              "coordinate_status": "observed",
+              "deposited_residue": "S",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "S",
+              "gc_position": "243",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "243",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "891"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "244",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "244",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "244",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "892"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "245",
+              "coordinate_status": "observed",
+              "deposited_residue": "R",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "R",
+              "gc_position": "245",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "245",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "893"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "246",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "246",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "246",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "894"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "247",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "247",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "247",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "895"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "248",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "248",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "248",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "896"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "PMID:22933664"
+      ],
+      "statement": "The mapped 3D8 peptide is not an observed atomic antibody contact footprint."
+    },
+    {
+      "evidence_type": "published_structural_review",
+      "id": "3D8_i_strand",
+      "observed_atomic_contact_map": false,
+      "ranges": [
+        {
+          "end": 896,
+          "expected_sequence": "GSFRKKC",
+          "gc_end": 248,
+          "gc_start": 242,
+          "reference": "P08668",
+          "reference_sequence_observed": "GSFRKKC",
+          "start": 890,
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "242",
+              "coordinate_status": "observed",
+              "deposited_residue": "G",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "G",
+              "gc_position": "242",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "242",
+              "pdb_id": "5LJY",
+              "uniprot_position": "890"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "243",
+              "coordinate_status": "observed",
+              "deposited_residue": "S",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "S",
+              "gc_position": "243",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "243",
+              "pdb_id": "5LJY",
+              "uniprot_position": "891"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "244",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "244",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "244",
+              "pdb_id": "5LJY",
+              "uniprot_position": "892"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "245",
+              "coordinate_status": "observed",
+              "deposited_residue": "R",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "R",
+              "gc_position": "245",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "245",
+              "pdb_id": "5LJY",
+              "uniprot_position": "893"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "246",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "246",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "246",
+              "pdb_id": "5LJY",
+              "uniprot_position": "894"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "247",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "247",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "247",
+              "pdb_id": "5LJY",
+              "uniprot_position": "895"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "248",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "248",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "248",
+              "pdb_id": "5LJY",
+              "uniprot_position": "896"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "242",
+              "coordinate_status": "observed",
+              "deposited_residue": "G",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "G",
+              "gc_position": "242",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "242",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "890"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "243",
+              "coordinate_status": "observed",
+              "deposited_residue": "S",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "S",
+              "gc_position": "243",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "243",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "891"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "244",
+              "coordinate_status": "observed",
+              "deposited_residue": "F",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "F",
+              "gc_position": "244",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "244",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "892"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "245",
+              "coordinate_status": "observed",
+              "deposited_residue": "R",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "R",
+              "gc_position": "245",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "245",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "893"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "246",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "246",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "246",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "894"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "247",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "247",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "247",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "895"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "248",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "248",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "248",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "896"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "PMID:27783711"
+      ],
+      "statement": "The shorter i-strand region is related to, but not interchangeable with, the full mapped peptide."
+    },
+    {
+      "evidence_type": "alanine_scanning",
+      "id": "3D8_key_residues",
+      "observed_atomic_contact_map": false,
+      "positions": [
+        {
+          "expected_residue": "C",
+          "gc_position": 237,
+          "reference": "P08668",
+          "reference_residue_observed": "C",
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "237",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "237",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "237",
+              "pdb_id": "5LJY",
+              "uniprot_position": "885"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "237",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "237",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "237",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "885"
+            }
+          ],
+          "uniprot_position": 885
+        },
+        {
+          "expected_residue": "R",
+          "gc_position": 245,
+          "reference": "P08668",
+          "reference_residue_observed": "R",
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "245",
+              "coordinate_status": "observed",
+              "deposited_residue": "R",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "R",
+              "gc_position": "245",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "245",
+              "pdb_id": "5LJY",
+              "uniprot_position": "893"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "245",
+              "coordinate_status": "observed",
+              "deposited_residue": "R",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "R",
+              "gc_position": "245",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "245",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "893"
+            }
+          ],
+          "uniprot_position": 893
+        },
+        {
+          "expected_residue": "K",
+          "gc_position": 246,
+          "reference": "P08668",
+          "reference_residue_observed": "K",
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "246",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "246",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "246",
+              "pdb_id": "5LJY",
+              "uniprot_position": "894"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "246",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "246",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "246",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "894"
+            }
+          ],
+          "uniprot_position": 894
+        },
+        {
+          "expected_residue": "K",
+          "gc_position": 247,
+          "reference": "P08668",
+          "reference_residue_observed": "K",
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "247",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "247",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "247",
+              "pdb_id": "5LJY",
+              "uniprot_position": "895"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "247",
+              "coordinate_status": "observed",
+              "deposited_residue": "K",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "K",
+              "gc_position": "247",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "247",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "895"
+            }
+          ],
+          "uniprot_position": 895
+        },
+        {
+          "expected_residue": "C",
+          "gc_position": 248,
+          "reference": "P08668",
+          "reference_residue_observed": "C",
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "248",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "248",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "248",
+              "pdb_id": "5LJY",
+              "uniprot_position": "896"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "248",
+              "coordinate_status": "observed",
+              "deposited_residue": "C",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "C",
+              "gc_position": "248",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "248",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "896"
+            }
+          ],
+          "uniprot_position": 896
+        }
+      ],
+      "sources": [
+        "PMID:22933664"
+      ],
+      "statement": "Reported important residues are evidence from peptide/alanine scanning, not an observed contact map."
+    },
+    {
+      "assay_occupancy": "unknown",
+      "evidence_type": "published_glycosylation_site",
+      "id": "N280_glycosylation",
+      "positions": [
+        {
+          "expected_residue": "N",
+          "gc_position": 280,
+          "reference": "P08668",
+          "reference_residue_observed": "N",
+          "structural_mappings": [
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "280",
+              "coordinate_status": "observed",
+              "deposited_residue": "N",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "N",
+              "gc_position": "280",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "280",
+              "pdb_id": "5LJY",
+              "uniprot_position": "928"
+            },
+            {
+              "auth_asym_id": "A",
+              "auth_seq_id": "280",
+              "coordinate_status": "observed",
+              "deposited_residue": "N",
+              "discrepancy": "",
+              "entity_id": "1",
+              "expected_residue": "N",
+              "gc_position": "280",
+              "insertion_code": "",
+              "label_asym_id": "A",
+              "label_seq_id": "280",
+              "pdb_id": "5LJZ",
+              "uniprot_position": "928"
+            }
+          ],
+          "uniprot_position": 928
+        }
+      ],
+      "sources": [
+        "PMID:27783711"
+      ],
+      "statement": "Gc N280 is a published N-linked glycosylation site; neither deposited records nor this claim establish assay glycan occupancy."
+    }
+  ],
+  "config_provenance": {
+    "assay_claims_sha256": "460ad3ebc9497423d97c53bb8fe30d07df3df0be41a0aab1ef5265d233572661",
+    "claims_digest": "e44221889e77cb335681a75f082808678e2d98d495f674ff4c224a3588fdfba7",
+    "site_evidence_sha256": "468093534894ed9c310e2a8f3c1bdfde6a0de1fa6ee966811e436e660b62404d"
+  },
+  "generated_at": "2026-11-29T04:05:07Z",
+  "interpretation_limits": [
+    "Computed mappings are not a site suitability decision.",
+    "A5 complex evidence and 3D8 peptide mapping are different evidence types.",
+    "Deposited glycan records do not establish assay glycan occupancy.",
+    "No residue-level hotspots were selected."
+  ],
+  "mapping_validation": {
+    "errors": []
+  },
+  "run_id": "audit-e293c149206e3e48",
+  "schema_version": 1,
+  "site_review": {
+    "decision": null,
+    "reason": "No separate scientific site review has been recorded; Stage 1 does not select hotspots.",
+    "status": "open"
+  },
+  "source_references": {
+    "5LJY": {
+      "path": "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif",
+      "retrieved_at": "2026-11-29T03:24:11Z",
+      "revision_or_release": "W/\"1cba10353010e952126618bd44b9b441-identity\"",
+      "sha256": "27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9",
+      "source_url": "https://files.rcsb.org/download/5LJY.cif"
+    },
+    "5LJZ": {
+      "path": "data/snapshots/5LJZ/01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595-5LJZ.cif",
+      "retrieved_at": "2026-11-29T03:24:11Z",
+      "revision_or_release": "W/\"ce6a5e83b5cd74675a4a5395e679bfef-identity\"",
+      "sha256": "01d782fbf1369b1770c01997e0b7c9f5471e8ca34ca947982e0c8494b1886595",
+      "source_url": "https://files.rcsb.org/download/5LJZ.cif"
+    },
+    "P08668": {
+      "path": "data/snapshots/P08668/ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980-P08668.fasta",
+      "retrieved_at": "2026-11-29T03:24:10Z",
+      "revision_or_release": "2026_04",
+      "sha256": "ead3931af5147eaf987e8e5646e7a082429af2445ca252546b4aad26253a6980",
+      "source_url": "https://rest.uniprot.org/uniprotkb/P08668.fasta"
+    }
+  },
+  "status": "recorded"
+}
