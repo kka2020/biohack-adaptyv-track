@@ -1,0 +1,45 @@
+{
+  "active_jobs": [],
+  "approval_ready": false,
+  "candidate_submission_recommended": false,
+  "created_at": "2026-11-29T06:12:29Z",
+  "current_action": "Pause provider submission. Do not retry or switch tools to bypass the monthly limit. Resume validation only after quota is available, or choose an offline alternative.",
+  "latest_pointer_updated": false,
+  "new_provider_jobs_created": 0,
+  "normalized_request_digest": null,
+  "proposed_cap": {
+    "scope": "One MSA-enabled A5 positive-control prediction; one seed, one sample, no variants and no candidate jobs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "request_draft": {
+    "path": "artifacts/stage2/a5-msa-control/request_draft.json",
+    "proposed_request_digest": "5e3220e3c396d972a2129f512d6f3ccaed7d6c4af74a3589010784bec93c28d1",
+    "sha256": "f428075285f28df5fe2c3c850662daa1b45dd13f7e7cfc8ec5d5fd96f0efd0a7"
+  },
+  "resume": {
+    "before_any_submission": "After quota is available, obtain a valid normalized request, then request explicit user approval of that request, its normalized digest, and the one-job cap.",
+    "entrypoints": [
+      "artifacts/stage2/a5-msa-control/handoff.json",
+      "artifacts/stage2/a5-msa-control/validation.json",
+      "artifacts/stage2/a5-msa-control/request_draft.json",
+      "artifacts/stage2/a5-confidence-review/handoff.json"
+    ],
+    "no_resubmission_of_completed_jobs": true
+  },
+  "run_id": "gc-canary-fa020360",
+  "schema_version": 1,
+  "source_digests": {
+    "artifacts/stage2/a5-confidence-review/confidence_review.json": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_request_draft.json": "f25d82d1e2101182a9b1c84bb48dccb7ab11527b9b32d8399164ea5120afc092"
+  },
+  "source_unchanged": true,
+  "status": "msa_control_blocked_monthly_quota_no_job_created",
+  "submission_attempts": 0,
+  "validation": {
+    "code": "monthly_limit_exceeded",
+    "path": "artifacts/stage2/a5-msa-control/validation.json",
+    "sha256": "4de75b6d7491532d4d4e6841f783a93d20eaf3d0cefe5af02e7decb2a8d20db3",
+    "valid": false
+  }
+}

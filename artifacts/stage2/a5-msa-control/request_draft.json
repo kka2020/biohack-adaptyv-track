@@ -1,0 +1,66 @@
+{
+  "approval_status": "not_requested_no_normalized_request",
+  "cap": {
+    "scope": "One MSA-enabled A5 positive-control prediction; one seed, one sample, no variants and no candidate jobs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "caveats": [
+    "The full deposited 281-residue A5 construct, including cloning and tag residues, is a pipeline control and not a candidate submission sequence.",
+    "No known A5 pose or template is supplied. pdb100Templates remains at the provider default proposed for normalization.",
+    "One seed and one sample would remain a limited computational control, not independent experimental validation.",
+    "The current account schema calls msaDatabase retired and states that MSAs are always built against UniRef30 plus the ColabFold environmental database.",
+    "Monthly quota exhaustion prevented normalization, so normalized defaults, final request digest, runtime estimate, and settled cost remain unknown.",
+    "No candidate ranking, promotion, or submission decision changes."
+  ],
+  "change_from_previous_control": {
+    "all_other_proposed_settings_unchanged": true,
+    "field": "useMSA",
+    "from": false,
+    "to": true
+  },
+  "control": "A5_positive_control_with_msa_without_known_pose_template",
+  "created_at": "2026-11-29T06:12:29Z",
+  "extends": {
+    "confidence_review": {
+      "path": "artifacts/stage2/a5-confidence-review/confidence_review.json",
+      "sha256": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741"
+    },
+    "previous_a5_request": {
+      "path": "artifacts/stage2/gc-canary-fa020360/a5_control_request_draft.json",
+      "sha256": "f25d82d1e2101182a9b1c84bb48dccb7ab11527b9b32d8399164ea5120afc092"
+    }
+  },
+  "job_name": "stage2-gc-chai-a5-msa-control-fa020360",
+  "live_submitted": false,
+  "normalized_request_digest": null,
+  "proposed_request_digest": "5e3220e3c396d972a2129f512d6f3ccaed7d6c4af74a3589010784bec93c28d1",
+  "provider_compute_jobs_created": 0,
+  "request_digest_kind": "canonical_unnormalized_type_and_settings",
+  "schema_version": 1,
+  "scientific_rationale": "The completed offline review found that zero A5 ipSAE follows from high inter-chain PAE. This single-factor control would test whether supplying evolutionary alignments changes that model uncertainty; success is not guaranteed.",
+  "sequence_sha256": {
+    "a5_chain_b_ascii": "9da4bccb86933f45fc13587eda2ee46417625c977de282a8014d70cc88a93c72",
+    "chain_lengths": [
+      457,
+      281
+    ],
+    "colon_joined_ascii": "12f0ad41b6845fc522897c6fdafd437e983e59703f391e410dd659915a948fed",
+    "target_chain_a_ascii": "827536b585ac97134e1b894704f3677839e92a9cec542fd3ac2f8d62c0239456"
+  },
+  "settings": {
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVLGAAADDDDKAGWSHPQFEKGGGSGGGSGGGSWSHPQFEK",
+    "targetChains": "A",
+    "useMSA": true
+  },
+  "status": "quota_blocked_unnormalized_no_submission",
+  "submission_attempts": 0,
+  "type": "chai"
+}

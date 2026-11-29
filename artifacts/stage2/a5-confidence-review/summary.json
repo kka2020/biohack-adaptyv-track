@@ -1,0 +1,14 @@
+{
+  "candidate_submission_recommended": false,
+  "created_utc": "2026-11-29T06:08:53Z",
+  "handoff_path": "artifacts/stage2/a5-confidence-review/handoff.json",
+  "handoff_sha256": "6fd41e1d067b35862f9063df62187c4138a534b36df783fcd61ddf3da0d188f9",
+  "new_provider_jobs_requested": false,
+  "original_control_review_unchanged": true,
+  "pipeline_usable_for_candidate_ranking": false,
+  "review_path": "artifacts/stage2/a5-confidence-review/confidence_review.json",
+  "review_sha256": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741",
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "a5_zero_explained_by_high_pae_control_still_failed"
+}

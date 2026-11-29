@@ -1,0 +1,12 @@
+{
+  "candidate_submission_recommended": false,
+  "created_utc": "2026-11-29T06:15:46Z",
+  "handoff_path": "artifacts/stage2/a5-pose-review/handoff.json",
+  "handoff_sha256": "ee59da1775574cd28781db9d9b8b890b2accefee4bdd3def500d77fc52337bdf",
+  "new_provider_jobs_requested": false,
+  "review_path": "artifacts/stage2/a5-pose-review/pose_review.json",
+  "review_sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28",
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "a5_known_pose_not_recovered_prior_footprint_not_pose_specific"
+}

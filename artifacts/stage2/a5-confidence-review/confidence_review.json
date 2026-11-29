@@ -1,0 +1,436 @@
+{
+  "a5_discrepancy": {
+    "immediate_cause": "No A5 inter-chain residue pair has PAE below the requested ipSAE cutoff.",
+    "interpretation": "The predicted A5 coordinates contain substantial physical contact, but Chai assigns high error to the relative chain placement. Zero ipSAE follows from the model's PAE matrix and is not a contact-parser artifact. This neither proves nor disproves binding.",
+    "physical_pose_present_by_prior_provisional_rule": true,
+    "prior_analysis_path": "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json",
+    "prior_footprint_coverage_within_10_angstrom": 0.7917,
+    "scoring_adapter_mismatch_detected": false,
+    "sequence_chain_or_pae_alignment_mismatch_detected": false,
+    "underlying_cause": "unresolved_model_uncertainty"
+  },
+  "candidate_submission_recommended": false,
+  "candidate_tiers_changed": false,
+  "cases": {
+    "a5_control": {
+      "archive_and_member_digests_verified": true,
+      "archive_path": "artifacts/stage2/gc-canary-fa020360/a5_control_results.zip",
+      "archive_sha256": "791b5178e4ff4c63b63323534a78bc5d5ebeb85aa071bb2fafca595ec2efccea",
+      "case_id": "a5_control",
+      "chain_residue_counts": {
+        "A": 457,
+        "B": 281
+      },
+      "evidence_status": "computed_provisional",
+      "fasta_pdb_normalized_sequences_exact": true,
+      "independent_iptm_orientation_check": {
+        "absolute_errors": {
+          "A_B": 0.0,
+          "B_A": 0.0
+        },
+        "calculated": {
+          "A_B": 0.103964,
+          "B_A": 0.102202
+        },
+        "d0_chain_angstrom": 9.329298,
+        "matches_to_1e-6": true,
+        "reported": {
+          "A_B": 0.103964,
+          "B_A": 0.102202
+        }
+      },
+      "interchain_pae": {
+        "A_to_B": {
+          "mean_angstrom": 28.81121,
+          "minimum_angstrom": 24.914684,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        },
+        "B_to_A": {
+          "mean_angstrom": 28.730307,
+          "minimum_angstrom": 25.141457,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        }
+      },
+      "job_name": "stage2-gc-chai-a5-control-fa020360",
+      "model_protocol": {
+        "inputFormat": "sequence",
+        "numRecycles": 3,
+        "numSamples": 1,
+        "numSeeds": 1,
+        "seed": 1,
+        "useMSA": false
+      },
+      "normalized_request_digest": "c19c9cddaaa745e8da9219c2c2ea5b4b9daccbe500c69ed3af31550852225e71",
+      "pae_cutoff_angstrom": 10.0,
+      "pae_matrix_and_plddt_chain_boundaries_exact": true,
+      "physical_contacts": {
+        "c_alpha": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 30.10565,
+          "mean_plddt_chain_a": 0.457533,
+          "mean_plddt_chain_b": 0.439031,
+          "mean_symmetric_pae_angstrom": 28.4201,
+          "median_symmetric_pae_angstrom": 28.83303,
+          "minimum_symmetric_pae_angstrom": 25.941278,
+          "residue_pair_count": 313,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "heavy_atom": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 30.10565,
+          "mean_plddt_chain_a": 0.470065,
+          "mean_plddt_chain_b": 0.481621,
+          "mean_symmetric_pae_angstrom": 28.454655,
+          "median_symmetric_pae_angstrom": 28.92172,
+          "minimum_symmetric_pae_angstrom": 25.657883,
+          "residue_pair_count": 919,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "minimum_heavy_atom_pair": {
+          "chain_a_author_residue_id": "81",
+          "chain_a_sequential_position": 81,
+          "chain_b_author_residue_id": "254",
+          "chain_b_sequential_position": 254,
+          "distance_angstrom": 0.919571
+        }
+      },
+      "raw_ipsae_consistency": {
+        "all_reported_ipsae_variants_zero": true,
+        "all_reported_qualifying_residue_counts_zero": true,
+        "no_matrix_pairs_below_pae_cutoff": true,
+        "raw_cutoffs_match_request": true,
+        "zero_explained_by_pae_threshold": true
+      },
+      "schema_version": 1,
+      "status": "zero_ipsae_explained_by_high_interchain_pae"
+    },
+    "chai_001": {
+      "archive_and_member_digests_verified": true,
+      "archive_path": "artifacts/stage2/gc-canary-fa020360/chai_001_results.zip",
+      "archive_sha256": "b59104539060032281f659f362a1f58370bf3d26c34892f3a124554356c98ebd",
+      "case_id": "chai_001",
+      "chain_residue_counts": {
+        "A": 457,
+        "B": 70
+      },
+      "evidence_status": "computed_provisional",
+      "fasta_pdb_normalized_sequences_exact": true,
+      "independent_iptm_orientation_check": {
+        "absolute_errors": {
+          "A_B": 0.0,
+          "B_A": 0.0
+        },
+        "calculated": {
+          "A_B": 0.086013,
+          "B_A": 0.080104
+        },
+        "d0_chain_angstrom": 8.12,
+        "matches_to_1e-6": true,
+        "reported": {
+          "A_B": 0.086013,
+          "B_A": 0.080104
+        }
+      },
+      "interchain_pae": {
+        "A_to_B": {
+          "mean_angstrom": 28.385645,
+          "minimum_angstrom": 24.799128,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        },
+        "B_to_A": {
+          "mean_angstrom": 28.568817,
+          "minimum_angstrom": 25.226957,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        }
+      },
+      "job_name": "stage2-gc-chai-001-fa020360",
+      "model_protocol": {
+        "inputFormat": "sequence",
+        "numRecycles": 3,
+        "numSamples": 1,
+        "numSeeds": 1,
+        "seed": 1,
+        "useMSA": false
+      },
+      "normalized_request_digest": "324c1516c6c70d148f8db63fa0beb093b239e4cfe2b24161736aab8b5ce9162c",
+      "pae_cutoff_angstrom": 10.0,
+      "pae_matrix_and_plddt_chain_boundaries_exact": true,
+      "physical_contacts": {
+        "c_alpha": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 29.298041,
+          "mean_plddt_chain_a": 0.467694,
+          "mean_plddt_chain_b": 0.627638,
+          "mean_symmetric_pae_angstrom": 27.185827,
+          "median_symmetric_pae_angstrom": 26.903341,
+          "minimum_symmetric_pae_angstrom": 25.835917,
+          "residue_pair_count": 85,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "heavy_atom": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 29.514747,
+          "mean_plddt_chain_a": 0.458887,
+          "mean_plddt_chain_b": 0.627367,
+          "mean_symmetric_pae_angstrom": 27.234845,
+          "median_symmetric_pae_angstrom": 27.121248,
+          "minimum_symmetric_pae_angstrom": 25.761209,
+          "residue_pair_count": 300,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "minimum_heavy_atom_pair": {
+          "chain_a_author_residue_id": "450",
+          "chain_a_sequential_position": 450,
+          "chain_b_author_residue_id": "26",
+          "chain_b_sequential_position": 26,
+          "distance_angstrom": 2.432981
+        }
+      },
+      "raw_ipsae_consistency": {
+        "all_reported_ipsae_variants_zero": true,
+        "all_reported_qualifying_residue_counts_zero": true,
+        "no_matrix_pairs_below_pae_cutoff": true,
+        "raw_cutoffs_match_request": true,
+        "zero_explained_by_pae_threshold": true
+      },
+      "schema_version": 1,
+      "status": "zero_ipsae_explained_by_high_interchain_pae"
+    },
+    "chai_002": {
+      "archive_and_member_digests_verified": true,
+      "archive_path": "artifacts/stage2/gc-canary-fa020360/chai_002_results.zip",
+      "archive_sha256": "7523c28944181d1c34b8061dad8e4b1f73eb2810dfe400f961b082ef01717967",
+      "case_id": "chai_002",
+      "chain_residue_counts": {
+        "A": 457,
+        "B": 70
+      },
+      "evidence_status": "computed_provisional",
+      "fasta_pdb_normalized_sequences_exact": true,
+      "independent_iptm_orientation_check": {
+        "absolute_errors": {
+          "A_B": 0.0,
+          "B_A": 1e-06
+        },
+        "calculated": {
+          "A_B": 0.082077,
+          "B_A": 0.080803
+        },
+        "d0_chain_angstrom": 8.12,
+        "matches_to_1e-6": true,
+        "reported": {
+          "A_B": 0.082077,
+          "B_A": 0.080802
+        }
+      },
+      "interchain_pae": {
+        "A_to_B": {
+          "mean_angstrom": 28.785859,
+          "minimum_angstrom": 24.89049,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        },
+        "B_to_A": {
+          "mean_angstrom": 28.508891,
+          "minimum_angstrom": 24.077726,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        }
+      },
+      "job_name": "stage2-gc-chai-002-fa020360",
+      "model_protocol": {
+        "inputFormat": "sequence",
+        "numRecycles": 3,
+        "numSamples": 1,
+        "numSeeds": 1,
+        "seed": 1,
+        "useMSA": false
+      },
+      "normalized_request_digest": "2ab8cd86bb55c5efb458859e5c345a5d24b5ed2fff886a2f48a8da76d998e99e",
+      "pae_cutoff_angstrom": 10.0,
+      "pae_matrix_and_plddt_chain_boundaries_exact": true,
+      "physical_contacts": {
+        "c_alpha": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 29.798791,
+          "mean_plddt_chain_a": 0.491564,
+          "mean_plddt_chain_b": 0.614195,
+          "mean_symmetric_pae_angstrom": 28.155436,
+          "median_symmetric_pae_angstrom": 28.012722,
+          "minimum_symmetric_pae_angstrom": 26.112253,
+          "residue_pair_count": 246,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "heavy_atom": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 29.798791,
+          "mean_plddt_chain_a": 0.478676,
+          "mean_plddt_chain_b": 0.620424,
+          "mean_symmetric_pae_angstrom": 28.217017,
+          "median_symmetric_pae_angstrom": 28.146156,
+          "minimum_symmetric_pae_angstrom": 25.25667,
+          "residue_pair_count": 909,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "minimum_heavy_atom_pair": {
+          "chain_a_author_residue_id": "125",
+          "chain_a_sequential_position": 125,
+          "chain_b_author_residue_id": "57",
+          "chain_b_sequential_position": 57,
+          "distance_angstrom": 0.736944
+        }
+      },
+      "raw_ipsae_consistency": {
+        "all_reported_ipsae_variants_zero": true,
+        "all_reported_qualifying_residue_counts_zero": true,
+        "no_matrix_pairs_below_pae_cutoff": true,
+        "raw_cutoffs_match_request": true,
+        "zero_explained_by_pae_threshold": true
+      },
+      "schema_version": 1,
+      "status": "zero_ipsae_explained_by_high_interchain_pae"
+    },
+    "decoy_001": {
+      "archive_and_member_digests_verified": true,
+      "archive_path": "artifacts/stage2/gc-canary-fa020360/decoy_001_results.zip",
+      "archive_sha256": "51d1024e5bf0d10a75d627a019c2f7a3defcb08df8cb5f7ed79e76538dde369e",
+      "case_id": "decoy_001",
+      "chain_residue_counts": {
+        "A": 457,
+        "B": 70
+      },
+      "evidence_status": "computed_provisional",
+      "fasta_pdb_normalized_sequences_exact": true,
+      "independent_iptm_orientation_check": {
+        "absolute_errors": {
+          "A_B": 0.0,
+          "B_A": 0.0
+        },
+        "calculated": {
+          "A_B": 0.080947,
+          "B_A": 0.075344
+        },
+        "d0_chain_angstrom": 8.12,
+        "matches_to_1e-6": true,
+        "reported": {
+          "A_B": 0.080947,
+          "B_A": 0.075344
+        }
+      },
+      "interchain_pae": {
+        "A_to_B": {
+          "mean_angstrom": 28.988917,
+          "minimum_angstrom": 25.653435,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        },
+        "B_to_A": {
+          "mean_angstrom": 28.985953,
+          "minimum_angstrom": 26.196369,
+          "pairs_at_or_below_cutoff": 0,
+          "pairs_below_cutoff": 0
+        }
+      },
+      "job_name": "stage2-gc-chai-decoy-001-fa020360",
+      "model_protocol": {
+        "inputFormat": "sequence",
+        "numRecycles": 3,
+        "numSamples": 1,
+        "numSeeds": 1,
+        "seed": 1,
+        "useMSA": false
+      },
+      "normalized_request_digest": "e389c394cf6724f93a6badf5ea229c049ddbc8d2aa878a25ef8c05e8d55abf8a",
+      "pae_cutoff_angstrom": 10.0,
+      "pae_matrix_and_plddt_chain_boundaries_exact": true,
+      "physical_contacts": {
+        "c_alpha": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 29.970994,
+          "mean_plddt_chain_a": 0.479538,
+          "mean_plddt_chain_b": 0.597761,
+          "mean_symmetric_pae_angstrom": 27.94289,
+          "median_symmetric_pae_angstrom": 27.91048,
+          "minimum_symmetric_pae_angstrom": 26.499596,
+          "residue_pair_count": 79,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "heavy_atom": {
+          "distance_cutoff_angstrom": 10.0,
+          "maximum_symmetric_pae_angstrom": 30.251757,
+          "mean_plddt_chain_a": 0.469395,
+          "mean_plddt_chain_b": 0.629337,
+          "mean_symmetric_pae_angstrom": 28.087625,
+          "median_symmetric_pae_angstrom": 27.861383,
+          "minimum_symmetric_pae_angstrom": 26.426627,
+          "residue_pair_count": 312,
+          "symmetric_pairs_at_or_below_pae_cutoff": 0
+        },
+        "minimum_heavy_atom_pair": {
+          "chain_a_author_residue_id": "251",
+          "chain_a_sequential_position": 251,
+          "chain_b_author_residue_id": "1",
+          "chain_b_sequential_position": 1,
+          "distance_angstrom": 2.505046
+        }
+      },
+      "raw_ipsae_consistency": {
+        "all_reported_ipsae_variants_zero": true,
+        "all_reported_qualifying_residue_counts_zero": true,
+        "no_matrix_pairs_below_pae_cutoff": true,
+        "raw_cutoffs_match_request": true,
+        "zero_explained_by_pae_threshold": true
+      },
+      "schema_version": 1,
+      "status": "zero_ipsae_explained_by_high_interchain_pae"
+    }
+  },
+  "caveat_ledger": {
+    "actually_done": "Verified four downloaded Chai archives and every member digest; matched FASTA, PDB, normalized sequences, PAE dimensions, and pLDDT lengths; independently reproduced ipTM_d0chn orientation; recomputed inter-chain distances and PAE summaries.",
+    "evidence_type": "Offline recomputation from real downloaded model outputs. These are computational predictions, not experimental observations.",
+    "interpretation_effect": "The review resolves the immediate scoring discrepancy but does not validate the prediction pipeline, rescue either candidate, or authorize more provider spend.",
+    "missing_checks": [
+      "No MSA-enabled A5 control has been run.",
+      "No alternative predictor, additional seed, or additional sample has been tested.",
+      "No multi-model or experimental validation has been performed."
+    ],
+    "source_input_digests": "All source file and archive digests are recorded in source_digests; archive member digests were checked against each live record.",
+    "unknowns": [
+      "Why Chai produced high inter-chain PAE despite an A5-like physical footprint remains unknown.",
+      "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+      "The candidates' zeros remain weak negative computational evidence, not clean experimental rejection."
+    ]
+  },
+  "created_utc": "2026-11-29T06:08:53Z",
+  "evidence_status": "computed_provisional",
+  "new_provider_jobs_requested": false,
+  "next_action": "Keep both candidates unpromoted. If another control is worth the spend, seek separate explicit approval for one MSA-enabled A5 control or a different predictor; the present review cannot predict that it will pass.",
+  "pipeline_usable_for_candidate_ranking": false,
+  "previous_decision_preserved": true,
+  "review_id": "stage2-a5-confidence-2026-11-29T06:08:53Z",
+  "schema_version": 1,
+  "source_digests": {
+    "artifacts/stage2/control-review/control_results.json": "efe5fc3b1ef97452e62726f984d3e602c97f7e380488dcd2ca84edc093238cce",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json": "7e4a4406a6e84b9577cf09975566d7039e3e43b6912d037c31d0c63c248453fb",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_live_record.json": "6cb039982bd74c194d26880c294445b68b262034a5080819ab9107bb2de887d5",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_results.zip": "791b5178e4ff4c63b63323534a78bc5d5ebeb85aa071bb2fafca595ec2efccea",
+    "artifacts/stage2/gc-canary-fa020360/chai_001_live_record.json": "d80700afb5a0aa4f5f496ba57d9a6757790f26a97ba4a89da6d99570aa7d1ed6",
+    "artifacts/stage2/gc-canary-fa020360/chai_001_results.zip": "b59104539060032281f659f362a1f58370bf3d26c34892f3a124554356c98ebd",
+    "artifacts/stage2/gc-canary-fa020360/chai_002_live_record.json": "2858a72a1f9c36143a475c63b62f9ee6f34c3e284127ce367b3292562456b800",
+    "artifacts/stage2/gc-canary-fa020360/chai_002_results.zip": "7523c28944181d1c34b8061dad8e4b1f73eb2810dfe400f961b082ef01717967",
+    "artifacts/stage2/gc-canary-fa020360/decoy_001_live_record.json": "9e83caa357c0dfa24faf7fdf497cd98adbe6fcbdbf9b5e2afd19e6d2c835171e",
+    "artifacts/stage2/gc-canary-fa020360/decoy_001_results.zip": "51d1024e5bf0d10a75d627a019c2f7a3defcb08df8cb5f7ed79e76538dde369e",
+    "artifacts/stage2/gc-canary-fa020360/handoff.json": "e51eeb4fd98179d31ef6f086462d8abc92042516939426d117732bc39262c79e"
+  },
+  "source_unchanged": true,
+  "status": "a5_zero_explained_by_high_pae_control_still_failed",
+  "supersedes": {
+    "path": "artifacts/stage2/control-review/control_results.json",
+    "scope": "Resolves the immediate cause of zero ipSAE; preserves the failed-control and no-submission decisions.",
+    "sha256": "efe5fc3b1ef97452e62726f984d3e602c97f7e380488dcd2ca84edc093238cce"
+  }
+}

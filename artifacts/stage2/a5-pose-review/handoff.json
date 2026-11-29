@@ -1,0 +1,29 @@
+{
+  "active_jobs": [],
+  "approval_ready": false,
+  "candidate_submission_recommended": false,
+  "created_utc": "2026-11-29T06:15:46Z",
+  "current_action": "Keep both candidates unpromoted. Provider work remains paused at the monthly quota; if quota becomes available, validate and seek explicit approval for the already drafted one-job MSA-enabled A5 control.",
+  "latest_pointer_updated": false,
+  "new_provider_jobs_requested": false,
+  "pipeline_usable_for_candidate_ranking": false,
+  "pose_review": {
+    "path": "artifacts/stage2/a5-pose-review/pose_review.json",
+    "sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28"
+  },
+  "provider_quota_blocked": true,
+  "resume": {
+    "candidate_submission": "Do not submit gc_mpnn_001 or gc_mpnn_002 from the current evidence.",
+    "entrypoints": [
+      "artifacts/stage2/a5-pose-review/handoff.json",
+      "artifacts/stage2/a5-pose-review/pose_review.json",
+      "artifacts/stage2/a5-confidence-review/confidence_review.json",
+      "artifacts/stage2/a5-msa-control/handoff.json"
+    ],
+    "provider_submission": "No normalized MSA request or approval exists; do not submit any provider job."
+  },
+  "run_id": "gc-canary-fa020360",
+  "schema_version": 1,
+  "source_unchanged": true,
+  "status": "a5_known_pose_not_recovered_prior_footprint_not_pose_specific"
+}

@@ -1,0 +1,40 @@
+{
+  "active_jobs": [],
+  "all_stage2_jobs_terminal": true,
+  "candidate_ids": [
+    "gc_mpnn_001",
+    "gc_mpnn_002"
+  ],
+  "candidate_submission_recommended": false,
+  "checkpoint": "a5_confidence_review_complete_control_failed_no_candidate_submission",
+  "confidence_review": {
+    "immediate_cause": "No A5 inter-chain residue pair has PAE below the requested ipSAE cutoff.",
+    "path": "artifacts/stage2/a5-confidence-review/confidence_review.json",
+    "sha256": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741",
+    "underlying_cause": "unresolved_model_uncertainty"
+  },
+  "created_utc": "2026-11-29T06:08:53Z",
+  "current_action": "Keep both candidates unpromoted. If another control is worth the spend, seek separate explicit approval for one MSA-enabled A5 control or a different predictor; the present review cannot predict that it will pass.",
+  "extends_source_handoff": {
+    "path": "artifacts/stage2/gc-canary-fa020360/handoff.json",
+    "sha256": "e51eeb4fd98179d31ef6f086462d8abc92042516939426d117732bc39262c79e"
+  },
+  "latest_pointer_updated": false,
+  "new_provider_jobs_requested": false,
+  "no_resubmission_of_completed_jobs": true,
+  "pipeline_usable_for_candidate_ranking": false,
+  "resume": {
+    "candidate_submission": "Do not submit gc_mpnn_001 or gc_mpnn_002 from the current evidence.",
+    "entrypoints": [
+      "artifacts/stage2/a5-confidence-review/handoff.json",
+      "artifacts/stage2/a5-confidence-review/confidence_review.json",
+      "artifacts/stage2/gc-canary-fa020360/handoff.json"
+    ],
+    "next_step": "Decide whether another control is worth a separately approved provider job; no new job is required by this offline review."
+  },
+  "run_id": "gc-canary-fa020360",
+  "schema_version": 1,
+  "source_handoff_unchanged": true,
+  "source_unchanged": true,
+  "status": "a5_zero_explained_by_high_pae_control_still_failed"
+}

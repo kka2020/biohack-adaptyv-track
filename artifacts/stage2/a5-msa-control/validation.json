@@ -1,0 +1,116 @@
+{
+  "created_at": "2026-11-29T06:12:29Z",
+  "job_name": "stage2-gc-chai-a5-msa-control-fa020360",
+  "job_name_lookup": {
+    "code": "bad_request",
+    "detail": "Job stage2-gc-chai-a5-msa-control-fa020360 not found",
+    "http_status": 400,
+    "interpretation": "No existing job with this exact new name was returned before validation."
+  },
+  "ledger": {
+    "jobs": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "jobs"
+      },
+      "reported_total": 10,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 5,
+            "proteinmpnn": 1,
+            "rfdiffusion": 4
+          },
+          "total": 10
+        }
+      ]
+    },
+    "weighted_hours": {
+      "lastUpdated": "2026-11-29 06:10:48.134732Z#665a708d1da4",
+      "metadata": {
+        "monthsProcessed": 1,
+        "organizationMembers": 1,
+        "scope": "user",
+        "statistic": "weighted_hours"
+      },
+      "reported_total": 0.99,
+      "user_count": 1,
+      "users": [
+        {
+          "tools": {
+            "chai": 0.7,
+            "proteinmpnn": 0,
+            "rfdiffusion": 0.29
+          },
+          "total": 0.99
+        }
+      ]
+    }
+  },
+  "live_submitted": false,
+  "normalized": null,
+  "normalized_request_digest": null,
+  "proposed_request_digest": "5e3220e3c396d972a2129f512d6f3ccaed7d6c4af74a3589010784bec93c28d1",
+  "provider_compute_jobs_created": 0,
+  "retry_or_tool_switch_to_bypass_quota": false,
+  "schema_evidence": {
+    "dist_cutoff": {
+      "default": 10
+    },
+    "endpoint": "GET /tools/chai/schema",
+    "msaDatabase": {
+      "default": "uniref",
+      "description": "MSAs are always built against UniRef30 plus the ColabFold environmental database; this field is not part of the documented API surface.",
+      "retired": true
+    },
+    "numRecycles": {
+      "default": 3
+    },
+    "numSamples": {
+      "default": 5,
+      "maximum": 5,
+      "minimum": 1,
+      "proposed": 1
+    },
+    "numSeeds": {
+      "default": 1,
+      "maximum": 40,
+      "minimum": 1,
+      "proposed": 1
+    },
+    "numTrunkSamples": {
+      "default": 1,
+      "maximum": 20,
+      "proposed": 1
+    },
+    "pae_cutoff": {
+      "default": 10
+    },
+    "pdb100Templates": {
+      "active_when": "useMSA=true",
+      "default": false
+    },
+    "useMSA": {
+      "default": true,
+      "description": "When disabled, Chai-1 uses a language model for evolutionary statistics. The hosted MSA step uses ColabFold/MMseqs2."
+    }
+  },
+  "schema_version": 1,
+  "status": "validation_rejected_monthly_limit_exceeded",
+  "submission_attempts": 0,
+  "validation": {
+    "code": "monthly_limit_exceeded",
+    "error": "Monthly job limit exceeded. You have 10 jobs this month and are trying to submit 1 more, but your limit is 10.",
+    "quota": {
+      "limit": 10,
+      "remaining": 0,
+      "requested": 1,
+      "used": 10
+    },
+    "valid": false
+  }
+}
