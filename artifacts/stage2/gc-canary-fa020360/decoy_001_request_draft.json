@@ -1,0 +1,28 @@
+{
+  "cap": {
+    "scope": "One computational decoy prediction; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "control": "reversed_sequence_computational_decoy_not_experimental_negative",
+  "created_at": "2026-11-29T05:47:05Z",
+  "job_name": "stage2-gc-chai-decoy-001-fa020360",
+  "live_submitted": false,
+  "proposed_request_digest": "5466c7570339ce05d75fd1f6923ae658906e12ebeaeac0ad6a597c56fda98e47",
+  "schema_version": 1,
+  "settings": {
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:EELYKKVAILNEIRQWTAEDHEKLIAKRREEESPSLSEYEEALKELEEKEKEEAEKKEKEELLKKLEELS",
+    "targetChains": "A",
+    "useMSA": false
+  },
+  "source_candidate": "gc_mpnn_001",
+  "status": "pending_normalized_approval",
+  "type": "chai"
+}

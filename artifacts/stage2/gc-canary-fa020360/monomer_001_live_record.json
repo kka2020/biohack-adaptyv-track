@@ -1,0 +1,132 @@
+{
+  "approval_id": "STAGE2-GC-MONOMER-001-CORRECTED-V2",
+  "cap": {
+    "scope": "One binder-alone prediction for gc_mpnn_001; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "generated_at": "2026-11-29T05:57:56Z",
+  "live_submitted": true,
+  "normalized_settings_redacted": {
+    "claude_inference_optimization": "off",
+    "inputFormat": "sequence",
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": false,
+    "seed": 1,
+    "sequence": "SLEELKKLLEEKEKKEAEEKEKEELEKLAEEYESLSPSEEERRKAILKEHDEATWQRIENLIAVKKYLEE",
+    "useMSA": false
+  },
+  "output_inventory": {
+    "analysis_path": "artifacts/stage2/gc-canary-fa020360/monomer_001_analysis.json",
+    "archive_bytes": 189043,
+    "archive_path": "artifacts/stage2/gc-canary-fa020360/monomer_001_results.zip",
+    "archive_sha256": "70ab713de408151c7cdcbedef26d2965fb97752d5ed09d3d8bdfca7bfe4a19bb",
+    "files": [
+      {
+        "bytes": 51472,
+        "compressed_bytes": 15062,
+        "name": "pred.model_idx_1.cif",
+        "sha256": "54516663a1a209798a46563bccbb70e953892aff350f4977dcc08a5f3cb0a508"
+      },
+      {
+        "bytes": 1863,
+        "compressed_bytes": 406,
+        "name": "scores.model_idx_1.npz",
+        "sha256": "182a5df844676290264f7e3c831e47ee5f7e27117ab40e83b81400383425ade7"
+      },
+      {
+        "bytes": 80,
+        "compressed_bytes": 57,
+        "name": "sampling.json",
+        "sha256": "aa83490925a336e262d77c8505e03eba7ab9bfc9daef93d5dbb0e4c4fc51abe6"
+      },
+      {
+        "bytes": 314216,
+        "compressed_bytes": 87988,
+        "name": "scores.model_idx_1.json",
+        "sha256": "d497a3daa5f6ba1486e093b50c4093b4cc454ef536d55a71eceb9dcf250a0b28"
+      },
+      {
+        "bytes": 87,
+        "compressed_bytes": 78,
+        "name": "input.fasta",
+        "sha256": "890f98b1789aff189354b808837e04d13e0fe7c6f561d19e4fa62a79cbed518a"
+      },
+      {
+        "bytes": 7814,
+        "compressed_bytes": 2057,
+        "name": "output.log",
+        "sha256": "237577856506847a6ecb705230936ae468254e57419ba738e3f505da5e5e5ecf"
+      },
+      {
+        "bytes": 68600,
+        "compressed_bytes": 55180,
+        "name": "pae_heatmap_1.png",
+        "sha256": "0f9ded28ab5299904fedef23ae9bee36316aeba20e828e8462e3155e55fe1e99"
+      },
+      {
+        "bytes": 48206,
+        "compressed_bytes": 12183,
+        "name": "pred.model_idx_1.pdb",
+        "sha256": "3c855c15b71813f703f9d3e0b9169368193206dd6f0dfa5d7826e63543af76a9"
+      },
+      {
+        "bytes": 248,
+        "compressed_bytes": 175,
+        "name": "metrics.csv",
+        "sha256": "82c596c0805b7310991098a3e89bb21f51dcdc10d7383a9cf059d5422a8d95b8"
+      },
+      {
+        "bytes": 48206,
+        "compressed_bytes": 12183,
+        "name": "best.pdb",
+        "sha256": "3c855c15b71813f703f9d3e0b9169368193206dd6f0dfa5d7826e63543af76a9"
+      },
+      {
+        "bytes": 559,
+        "compressed_bytes": 297,
+        "name": "settings.json",
+        "sha256": "dc4c76b4d9eafd7b649b89a058727931cca2789b74a89fcd3ee4c3213c68cdcd"
+      },
+      {
+        "bytes": 7318,
+        "compressed_bytes": 2077,
+        "name": "metrics.parquet",
+        "sha256": "212731b1192191851878bfaa1bb58ee0f0e383744f0a61a786ff6fdc0a184385"
+      }
+    ],
+    "signed_url_persisted": false
+  },
+  "request_digest": "67503000328c502a44c5a6d18da61fed9dbb92907536efae48370847068642a4",
+  "schema_version": 1,
+  "submission": {
+    "automatic_retries": 0,
+    "job_name": "stage2-gc-chai-monomer-001-fa020360",
+    "live_submitted": true,
+    "status": "submitted",
+    "stored_job_name": "stage2-gc-chai-monomer-001-fa020360",
+    "submission_attempts": 1
+  },
+  "terminal_job": {
+    "Completed": "2026-11-29 05:57:47",
+    "Created": "2026-11-29 05:56:11",
+    "JobName": "stage2-gc-chai-monomer-001-fa020360",
+    "JobStatus": "Complete",
+    "Started": "2026-11-29 05:56:33",
+    "Type": "chai"
+  },
+  "timing": {
+    "completed": "2026-11-29 05:57:47",
+    "created": "2026-11-29 05:56:11",
+    "queue_seconds": 22,
+    "runtime_seconds": 74,
+    "started": "2026-11-29 05:56:33"
+  },
+  "variants_submitted": 0
+}

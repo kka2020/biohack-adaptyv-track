@@ -1,0 +1,306 @@
+{
+  "artifacts": {
+    "a5_control_analysis": "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json",
+    "a5_control_request": "artifacts/stage2/gc-canary-fa020360/a5_control_normalized_approval.json",
+    "a5_control_results": "artifacts/stage2/gc-canary-fa020360/a5_control_results.zip",
+    "a5_control_validation": "artifacts/stage2/gc-canary-fa020360/a5_control_validation.json",
+    "approval": "artifacts/stage2/gc-canary-fa020360/normalized_approval.json",
+    "backbone_analysis": "artifacts/stage2/gc-canary-fa020360/backbone_analysis.json",
+    "backbone_pdb": "artifacts/stage2/gc-canary-fa020360/backbone.pdb",
+    "candidates": "artifacts/stage2/gc-canary-fa020360/candidates.json",
+    "candidates_fasta": "artifacts/stage2/gc-canary-fa020360/candidates.fa",
+    "chai_analysis_summary": "artifacts/stage2/gc-canary-fa020360/chai_analysis_summary.json",
+    "chai_corrected_requests": [
+      {
+        "approval_artifact": "artifacts/stage2/gc-canary-fa020360/chai_001_corrected_approval.json",
+        "candidate_id": "gc_mpnn_001",
+        "job_name": "stage2-gc-chai-001-fa020360",
+        "normalized_request_digest": "324c1516c6c70d148f8db63fa0beb093b239e4cfe2b24161736aab8b5ce9162c"
+      },
+      {
+        "approval_artifact": "artifacts/stage2/gc-canary-fa020360/chai_002_corrected_approval.json",
+        "candidate_id": "gc_mpnn_002",
+        "job_name": "stage2-gc-chai-002-fa020360",
+        "normalized_request_digest": "2ab8cd86bb55c5efb458859e5c345a5d24b5ed2fff886a2f48a8da76d998e99e"
+      }
+    ],
+    "chai_first_rejection": "artifacts/stage2/gc-canary-fa020360/chai_001_rejected_original.json",
+    "chai_live_records": [
+      "artifacts/stage2/gc-canary-fa020360/chai_001_live_record.json",
+      "artifacts/stage2/gc-canary-fa020360/chai_002_live_record.json"
+    ],
+    "chai_requests": [
+      {
+        "candidate_id": "gc_mpnn_001",
+        "job_name": "stage2-gc-chai-001-fa020360",
+        "normalized_request_digest": "16bccbed5097719eae6a5d299e77742ef020ffe09c8acfa0d7cc9d110ab9a533"
+      },
+      {
+        "candidate_id": "gc_mpnn_002",
+        "job_name": "stage2-gc-chai-002-fa020360",
+        "normalized_request_digest": "786099bb7696a373f9a9d7fafc0be751938918f17f7bc42d5c9bfa834a2780a6"
+      }
+    ],
+    "control_live_records": [
+      "artifacts/stage2/gc-canary-fa020360/a5_control_live_record.json",
+      "artifacts/stage2/gc-canary-fa020360/decoy_001_live_record.json"
+    ],
+    "decoy_analysis": "artifacts/stage2/gc-canary-fa020360/decoy_001_analysis.json",
+    "decoy_request": "artifacts/stage2/gc-canary-fa020360/decoy_001_normalized_approval.json",
+    "decoy_results": "artifacts/stage2/gc-canary-fa020360/decoy_001_results.zip",
+    "decoy_validation": "artifacts/stage2/gc-canary-fa020360/decoy_001_validation.json",
+    "live_record": "artifacts/stage2/gc-canary-fa020360/live_record.json",
+    "monomer_analysis": "artifacts/stage2/gc-canary-fa020360/monomer_001_analysis.json",
+    "monomer_corrected_request": "artifacts/stage2/gc-canary-fa020360/monomer_001_corrected_approval.json",
+    "monomer_corrected_v2_request": "artifacts/stage2/gc-canary-fa020360/monomer_001_corrected_v2_approval.json",
+    "monomer_rejections": [
+      "artifacts/stage2/gc-canary-fa020360/monomer_001_rejected_original.json",
+      "artifacts/stage2/gc-canary-fa020360/monomer_001_rejected_v1_corrected.json"
+    ],
+    "monomer_request": "artifacts/stage2/gc-canary-fa020360/monomer_001_normalized_approval.json",
+    "monomer_results": "artifacts/stage2/gc-canary-fa020360/monomer_001_results.zip",
+    "monomer_validation": "artifacts/stage2/gc-canary-fa020360/monomer_001_validation.json",
+    "proteinmpnn_live_record": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_live_record.json",
+    "proteinmpnn_normalized_approval": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_normalized_approval.json",
+    "proteinmpnn_request_draft": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_request_draft.json",
+    "proteinmpnn_results": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_results.zip",
+    "proteinmpnn_submission_intent": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_submission_intent.json",
+    "proteinmpnn_validation": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_validation.json",
+    "result_archive": "artifacts/stage2/gc-canary-fa020360/results.zip",
+    "submission_intent": "artifacts/stage2/gc-canary-fa020360/submission_intent.json"
+  },
+  "caveats": [
+    "The three hotspots are a provisional 3D8 design hypothesis, not a validated epitope.",
+    "The provisional-use review was not independent scientific certification.",
+    "The nonviral baseline does not establish Gc runtime, output validity, or billing.",
+    "No additional design, verification, sample, seed, or large-generation work is authorized."
+  ],
+  "checkpoint": {
+    "accepted_stage2_jobs": {
+      "count": 7,
+      "names": [
+        "stage2-gc-rfdiffusion-fa020360",
+        "stage2-gc-mpnn-fa020360",
+        "stage2-gc-chai-001-fa020360",
+        "stage2-gc-chai-002-fa020360",
+        "stage2-gc-chai-a5-control-fa020360",
+        "stage2-gc-chai-decoy-001-fa020360",
+        "stage2-gc-chai-monomer-001-fa020360"
+      ]
+    },
+    "active_jobs": [],
+    "all_stage2_jobs_terminal": true,
+    "candidate_submission_recommended": false,
+    "checkpoint_id": "stage2-minimal-pilot-2026-11-29T05:59:25Z",
+    "fresh_session_entrypoint": "Read this handoff and artifacts/stage2/latest.json, then review the A5 calibration discrepancy. No provider job needs to be resubmitted.",
+    "pipeline_validated_for_candidate_ranking": false,
+    "rejected_submissions_without_job_creation": {
+      "artifacts": [
+        "artifacts/stage2/gc-canary-fa020360/chai_001_rejected_original.json",
+        "artifacts/stage2/gc-canary-fa020360/monomer_001_rejected_original.json",
+        "artifacts/stage2/gc-canary-fa020360/monomer_001_rejected_v1_corrected.json"
+      ],
+      "count": 3
+    },
+    "scope": "Reduced one-backbone end-to-end pilot, not the original 5-10-backbone campaign and not large generation",
+    "stoppable": true
+  },
+  "current_action": "Stop and review the A5 confidence/calibration discrepancy before any new designs or candidate submission. Do not resubmit completed jobs.",
+  "job": {
+    "cap": {
+      "scope": "One Gc canary only; no variants, no additional designs, and no verification fan-out",
+      "units": "provider_jobs",
+      "value": 1
+    },
+    "chai_terminal_statuses": {
+      "gc_mpnn_001": "Complete",
+      "gc_mpnn_002": "Complete"
+    },
+    "chai_timings": {
+      "gc_mpnn_001": {
+        "completed": "2026-11-29 05:47:07",
+        "created": "2026-11-29 05:41:21",
+        "queue_seconds": 186,
+        "runtime_seconds": 160,
+        "started": "2026-11-29 05:44:27"
+      },
+      "gc_mpnn_002": {
+        "completed": "2026-11-29 05:50:20",
+        "created": "2026-11-29 05:41:24",
+        "queue_seconds": 373,
+        "runtime_seconds": 163,
+        "started": "2026-11-29 05:47:37"
+      }
+    },
+    "control_terminal_statuses": {
+      "a5_control": "Complete",
+      "decoy_001": "Complete",
+      "monomer_001": "Complete"
+    },
+    "control_timings": {
+      "a5_control": {
+        "completed": "2026-11-29 05:55:39",
+        "created": "2026-11-29 05:52:34",
+        "queue_seconds": 23,
+        "runtime_seconds": 162,
+        "started": "2026-11-29 05:52:57"
+      },
+      "decoy_001": {
+        "completed": "2026-11-29 05:58:42",
+        "created": "2026-11-29 05:52:39",
+        "queue_seconds": 206,
+        "runtime_seconds": 157,
+        "started": "2026-11-29 05:56:05"
+      },
+      "monomer_001": {
+        "completed": "2026-11-29 05:57:47",
+        "created": "2026-11-29 05:56:11",
+        "queue_seconds": 22,
+        "runtime_seconds": 74,
+        "started": "2026-11-29 05:56:33"
+      }
+    },
+    "job_name": "stage2-gc-rfdiffusion-fa020360",
+    "monomer_terminal_status": "Complete",
+    "monomer_timing": {
+      "completed": "2026-11-29 05:57:47",
+      "created": "2026-11-29 05:56:11",
+      "queue_seconds": 22,
+      "runtime_seconds": 74,
+      "started": "2026-11-29 05:56:33"
+    },
+    "mpnn_terminal_status": "Complete",
+    "mpnn_timing": {
+      "completed": "2026-11-29 05:38:28",
+      "created": "2026-11-29 05:37:13",
+      "queue_seconds": 68,
+      "runtime_seconds": 7,
+      "started": "2026-11-29 05:38:21"
+    },
+    "submission_accepted": true,
+    "terminal_status": "Complete",
+    "timing": {
+      "completed": "2026-11-29 05:34:34",
+      "created": "2026-11-29 05:26:46",
+      "queue_seconds": 343,
+      "runtime_seconds": 125,
+      "started": "2026-11-29 05:32:29"
+    },
+    "type": "rfdiffusion"
+  },
+  "request": {
+    "normalized_request_digest": "3298e222fdf6a42892a1e9bfa5dcf2c8de8842c92e7c690bcec00410dee11643",
+    "settings_redacted": {
+      "binderHotspots": {
+        "A": "234 235 237"
+      },
+      "binderLength": "70",
+      "claude_inference_optimization": "off",
+      "noiseScaleCa": 1,
+      "noiseScaleFrame": 1,
+      "numDesigns": "1",
+      "pdbFile": "<account>/target_5LJY_gc.pdb",
+      "targetChains": [
+        "A"
+      ],
+      "task": "Binder Design",
+      "verify": false,
+      "verifySequences": "verify-none"
+    }
+  },
+  "resume": {
+    "active_jobs": [],
+    "candidate_submission": "Do not submit gc_mpnn_001 or gc_mpnn_002 from the current evidence",
+    "entrypoints": [
+      "artifacts/stage2/gc-canary-fa020360/handoff.json",
+      "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json",
+      "artifacts/stage2/gc-canary-fa020360/chai_analysis_summary.json",
+      "artifacts/stage2/gc-canary-fa020360/monomer_001_analysis.json"
+    ],
+    "next_step": "Review why A5 has substantial physical epitope contact but zero Chai/ipSAE confidence. Only after that review, consider a separately approved MSA-enabled A5 control or a different predictor.",
+    "no_new_design_jobs_without_control_review_and_explicit_approval": true,
+    "no_resubmission_of_completed_jobs": true
+  },
+  "run_id": "gc-canary-fa020360",
+  "schema_version": 1,
+  "scientific_state": {
+    "a5_control": {
+      "interpretation": "The known A5 interface does not pass the current Chai/ipSAE control. Candidate failures cannot be interpreted as evidence against binding. Physical proximity is checked separately to distinguish pose failure from scoring-adapter failure.",
+      "ipSAE": 0.0,
+      "physical_footprint_coverage_within_10_angstrom": 0.7916666666666666,
+      "status": "physical_pose_present_but_ipsae_zero"
+    },
+    "backbone_usable_for_proteinmpnn": true,
+    "backbone_verified": true,
+    "binder_chain": "B",
+    "binder_residue_count": 70,
+    "binding_results": "Both candidates have ipSAE zero and are excluded from submission",
+    "candidate_ids": [
+      "gc_mpnn_001",
+      "gc_mpnn_002"
+    ],
+    "candidate_promotion_blocked_by_failed_control": true,
+    "candidate_sequences": 2,
+    "candidate_submission_recommended": false,
+    "complex_predictions_completed": 2,
+    "decoy": {
+      "interpretation": "The reversed sequence scores zero as expected, but this does not validate the pipeline because the known A5 binder also scores zero despite substantial physical contact with its known site.",
+      "ipSAE": 0.0
+    },
+    "hotspot_nearest_distances_angstrom": {
+      "234": 8.582,
+      "235": 6.987,
+      "237": 6.104
+    },
+    "interpretation": "The reduced pilot completed all planned steps, but the positive-control confidence check failed. No candidate can be recommended for submission from this evidence.",
+    "monomer_fold_check": {
+      "avg_plddt": 0.7787035592964717,
+      "ca_rmsd_angstrom": 2.477,
+      "candidate_id": "gc_mpnn_001",
+      "interpretation": "Plausible fold, but binding remains unsupported"
+    },
+    "monomer_self_consistency": {
+      "avg_pae": 7.0359977230064725,
+      "avg_plddt": 0.7787035592964717,
+      "ca_rmsd_angstrom": 2.477,
+      "interpretation": "The sequence shows some ability to fold by itself, but this does not rescue its failed target-interface prediction and is not evidence of binding."
+    },
+    "positive_control": {
+      "interpretation": "A5 is physically near its known site, but confidence is near zero; this is a calibration/scoring discrepancy, not proof of a wrong pose or a broken ipSAE implementation",
+      "ipSAE": 0.0,
+      "physical_footprint_coverage_within_10_angstrom": 0.7917
+    },
+    "promoted_candidates": [],
+    "sequence_validation": "Both are distinct 70-residue, standard-alphabet, cysteine-free, bare single-chain sequences"
+  },
+  "stage": 2,
+  "status": "minimal_pilot_complete_control_failed_no_candidate_submission",
+  "target": {
+    "chain": "A",
+    "evidence_status": "computed_provisional",
+    "hotspot_identities": [
+      {
+        "author_seq_id": "234",
+        "chain": "A",
+        "residue_name": "GLY"
+      },
+      {
+        "author_seq_id": "235",
+        "chain": "A",
+        "residue_name": "PHE"
+      },
+      {
+        "author_seq_id": "237",
+        "chain": "A",
+        "residue_name": "CYS"
+      }
+    ],
+    "hotspots": {
+      "A": "234 235 237"
+    },
+    "path": "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_5LJY_gc.pdb",
+    "registered_name": "target_5LJY_gc.pdb",
+    "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6"
+  },
+  "updated_at": "2026-11-29T05:59:25Z"
+}

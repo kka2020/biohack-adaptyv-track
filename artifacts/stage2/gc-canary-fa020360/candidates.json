@@ -1,0 +1,75 @@
+{
+  "candidates": [
+    {
+      "bare_sequence": true,
+      "candidate_id": "gc_mpnn_001",
+      "charged_fraction": 0.5571,
+      "cysteine_free": true,
+      "evidence_status": "real_observed_sequence_design_unvalidated_binding",
+      "hydrophobic_fraction": 0.3143,
+      "length": 70,
+      "liability_flags": [
+        "High charged-residue fraction; assess solubility and non-specific binding risk",
+        "One amino acid is strongly overrepresented; assess sequence complexity"
+      ],
+      "longest_homopolymer": 3,
+      "maximum_single_residue_fraction": 0.3286,
+      "nll_loss": 1.4032370818502027,
+      "overall_confidence": 0.2458,
+      "sequence": "SLEELKKLLEEKEKKEAEEKEKEELEKLAEEYESLSPSEEERRKAILKEHDEATWQRIENLIAVKKYLEE",
+      "sequence_recovery": 0.0,
+      "sha256": "98f7bfab9a5a82ec6068a3668f18b77912771176a007ac1ac10c5fa2f5cfaf30",
+      "single_chain": true,
+      "source_backbone_sha256": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+      "source_header": "stage2-gc-mpnn-fa020360,id=1, T=0.1, seed=1, overall_confidence=0.2458, ligand_confidence=0.2458, seq_rec=0.0000",
+      "source_job": "stage2-gc-mpnn-fa020360",
+      "standard_alphabet": true
+    },
+    {
+      "bare_sequence": true,
+      "candidate_id": "gc_mpnn_002",
+      "charged_fraction": 0.5857,
+      "cysteine_free": true,
+      "evidence_status": "real_observed_sequence_design_unvalidated_binding",
+      "hydrophobic_fraction": 0.2857,
+      "length": 70,
+      "liability_flags": [
+        "High charged-residue fraction; assess solubility and non-specific binding risk",
+        "One amino acid is strongly overrepresented; assess sequence complexity"
+      ],
+      "longest_homopolymer": 4,
+      "maximum_single_residue_fraction": 0.3,
+      "nll_loss": 1.4237885655474711,
+      "overall_confidence": 0.2408,
+      "sequence": "SLEEILKELEKKKKEEEKKKEEEELKKLVEEMLALSPSKEERRKKILEKHNESYAKRLENRAAVEEFEKG",
+      "sequence_recovery": 0.0143,
+      "sha256": "f704a199100dbf598d1bd0cd03002b2636e786f7a660260e30ef360d33bb3951",
+      "single_chain": true,
+      "source_backbone_sha256": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+      "source_header": "stage2-gc-mpnn-fa020360,id=2, T=0.1, seed=1, overall_confidence=0.2408, ligand_confidence=0.2408, seq_rec=0.0143",
+      "source_job": "stage2-gc-mpnn-fa020360",
+      "standard_alphabet": true
+    }
+  ],
+  "caveats": [
+    "These are real generated sequences, not experimental binders or measured affinity predictions.",
+    "ProteinMPNN confidence is a sequence-design score, not binding confidence; no threshold is calibrated for this assay.",
+    "The backbone has no hotspot contact within 5 angstrom; tight interface packing remains unproven.",
+    "Both sequences have charged-residue features that require developability and non-specific-binding caveats.",
+    "No complex or binder-alone structure prediction has been run yet."
+  ],
+  "created_at": "2026-11-29T05:39:32Z",
+  "next_action": "Prepare one Chai complex-prediction request per candidate, with separately approved total cap before submission.",
+  "schema_version": 1,
+  "source": {
+    "archive_and_all_ten_member_digests_verified": true,
+    "archive_sha256": "f2603936e88deddce73861a9cd6b99fec56148687332bd198f98e6cb567d32aa",
+    "fasta": "artifacts/stage2/gc-canary-fa020360/filtered_sequences.fa",
+    "job_name": "stage2-gc-mpnn-fa020360",
+    "note": "Complex prediction will use the full 457-residue audited Gc reference, not only the observed target residues in the ProteinMPNN FASTA.",
+    "result_archive": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_results.zip",
+    "target_reference_length": 457,
+    "target_reference_sequence_sha256": "827536b585ac97134e1b894704f3677839e92a9cec542fd3ac2f8d62c0239456"
+  },
+  "status": "sequences_ready_for_complex_prediction"
+}

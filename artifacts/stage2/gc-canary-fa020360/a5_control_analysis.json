@@ -1,0 +1,146 @@
+{
+  "archive_and_member_digests_verified": true,
+  "control_passed": false,
+  "created_at": "2026-11-29T05:57:59Z",
+  "footprint_coverage_within_10_angstrom": 0.7917,
+  "footprint_residues_within_10_angstrom": 19,
+  "footprint_residues_within_5_angstrom": 14,
+  "interpretation": "The known A5 interface does not pass the current Chai/ipSAE control. Candidate failures cannot be interpreted as evidence against binding. Physical proximity is checked separately to distinguish pose failure from scoring-adapter failure.",
+  "metrics": {
+    "aggregate_score": 0.1648809015750885,
+    "avg_pae": 23.352669197157798,
+    "avg_plddt": 0.6683316395130907,
+    "ipSAE_AB": 0.0,
+    "ipSAE_interface": 0.0,
+    "iptm": 0.10790693014860153,
+    "ptm": 0.3927767872810364
+  },
+  "nearest_distance_details": [
+    {
+      "nearest_a5_distance_angstrom": 9.545,
+      "nearest_a5_residue": 254,
+      "position": 78
+    },
+    {
+      "nearest_a5_distance_angstrom": 1.849,
+      "nearest_a5_residue": 254,
+      "position": 82
+    },
+    {
+      "nearest_a5_distance_angstrom": 2.821,
+      "nearest_a5_residue": 254,
+      "position": 83
+    },
+    {
+      "nearest_a5_distance_angstrom": 3.945,
+      "nearest_a5_residue": 255,
+      "position": 84
+    },
+    {
+      "nearest_a5_distance_angstrom": 2.92,
+      "nearest_a5_residue": 257,
+      "position": 85
+    },
+    {
+      "nearest_a5_distance_angstrom": 4.991,
+      "nearest_a5_residue": 258,
+      "position": 86
+    },
+    {
+      "nearest_a5_distance_angstrom": 4.321,
+      "nearest_a5_residue": 38,
+      "position": 93
+    },
+    {
+      "nearest_a5_distance_angstrom": 1.219,
+      "nearest_a5_residue": 59,
+      "position": 94
+    },
+    {
+      "nearest_a5_distance_angstrom": 2.971,
+      "nearest_a5_residue": 265,
+      "position": 95
+    },
+    {
+      "nearest_a5_distance_angstrom": 3.162,
+      "nearest_a5_residue": 38,
+      "position": 96
+    },
+    {
+      "nearest_a5_distance_angstrom": 2.405,
+      "nearest_a5_residue": 38,
+      "position": 97
+    },
+    {
+      "nearest_a5_distance_angstrom": 2.551,
+      "nearest_a5_residue": 259,
+      "position": 98
+    },
+    {
+      "nearest_a5_distance_angstrom": 3.593,
+      "nearest_a5_residue": 38,
+      "position": 100
+    },
+    {
+      "nearest_a5_distance_angstrom": 4.399,
+      "nearest_a5_residue": 37,
+      "position": 101
+    },
+    {
+      "nearest_a5_distance_angstrom": 5.37,
+      "nearest_a5_residue": 4,
+      "position": 102
+    },
+    {
+      "nearest_a5_distance_angstrom": 3.317,
+      "nearest_a5_residue": 253,
+      "position": 135
+    },
+    {
+      "nearest_a5_distance_angstrom": 8.244,
+      "nearest_a5_residue": 253,
+      "position": 136
+    },
+    {
+      "nearest_a5_distance_angstrom": 6.223,
+      "nearest_a5_residue": 253,
+      "position": 137
+    },
+    {
+      "nearest_a5_distance_angstrom": 8.042,
+      "nearest_a5_residue": 193,
+      "position": 138
+    },
+    {
+      "nearest_a5_distance_angstrom": 12.344,
+      "nearest_a5_residue": 251,
+      "position": 139
+    },
+    {
+      "nearest_a5_distance_angstrom": 16.431,
+      "nearest_a5_residue": 251,
+      "position": 141
+    },
+    {
+      "nearest_a5_distance_angstrom": 28.56,
+      "nearest_a5_residue": 254,
+      "position": 232
+    },
+    {
+      "nearest_a5_distance_angstrom": 27.689,
+      "nearest_a5_residue": 254,
+      "position": 234
+    },
+    {
+      "nearest_a5_distance_angstrom": 25.688,
+      "nearest_a5_residue": 254,
+      "position": 235
+    }
+  ],
+  "observed_a5_footprint_residue_count": 24,
+  "physical_pose_present_by_provisional_50_percent_rule": true,
+  "pipeline_usable_for_candidate_ranking": false,
+  "schema_version": 1,
+  "single_seed_single_sample_not_independent_validation": true,
+  "status": "physical_pose_present_but_ipsae_zero"
+}

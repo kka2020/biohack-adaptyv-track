@@ -1,0 +1,107 @@
+{
+  "analyses": {
+    "gc_mpnn_001": {
+      "archive_and_member_digests_verified": true,
+      "binder_residue_count": 70,
+      "binder_target_pairs_below_2_angstrom": 0,
+      "candidate_id": "gc_mpnn_001",
+      "hotspots": [
+        {
+          "binder_residues_within_10_angstrom": [],
+          "binder_residues_within_5_angstrom": [],
+          "nearest_binder_distance_angstrom": 46.897,
+          "nearest_binder_residue": 12,
+          "position": 234
+        },
+        {
+          "binder_residues_within_10_angstrom": [],
+          "binder_residues_within_5_angstrom": [],
+          "nearest_binder_distance_angstrom": 43.611,
+          "nearest_binder_residue": 12,
+          "position": 235
+        },
+        {
+          "binder_residues_within_10_angstrom": [],
+          "binder_residues_within_5_angstrom": [],
+          "nearest_binder_distance_angstrom": 38.336,
+          "nearest_binder_residue": 12,
+          "position": 237
+        }
+      ],
+      "interpretation": "Zero ipSAE means no residue pairs passed the interface-confidence cutoffs. Physical proximity alone would not rescue a candidate without a confident intended interface.",
+      "metrics": {
+        "aggregate_score": 0.17602403461933136,
+        "avg_pae": 21.96574754676447,
+        "avg_pde": 9.320660814989456,
+        "avg_plddt": 0.6369217645511229,
+        "ipSAE_AB": 0.0,
+        "ipSAE_AB_min": 0.0,
+        "ipSAE_interface": 0.0,
+        "iptm": 0.10570650547742844,
+        "pDockQ2_interface": 0.0087,
+        "ptm": 0.45729413628578186
+      },
+      "minimum_binder_target_distance_angstrom": 2.433,
+      "promote_for_binder_alone": false,
+      "schema_version": 1,
+      "single_seed_single_sample_not_independent_validation": true,
+      "status": "do_not_promote_interface_evidence_insufficient"
+    },
+    "gc_mpnn_002": {
+      "archive_and_member_digests_verified": true,
+      "binder_residue_count": 70,
+      "binder_target_pairs_below_2_angstrom": 7,
+      "candidate_id": "gc_mpnn_002",
+      "hotspots": [
+        {
+          "binder_residues_within_10_angstrom": [],
+          "binder_residues_within_5_angstrom": [],
+          "nearest_binder_distance_angstrom": 16.877,
+          "nearest_binder_residue": 5,
+          "position": 234
+        },
+        {
+          "binder_residues_within_10_angstrom": [],
+          "binder_residues_within_5_angstrom": [],
+          "nearest_binder_distance_angstrom": 13.35,
+          "nearest_binder_residue": 5,
+          "position": 235
+        },
+        {
+          "binder_residues_within_10_angstrom": [
+            5,
+            9
+          ],
+          "binder_residues_within_5_angstrom": [],
+          "nearest_binder_distance_angstrom": 8.451,
+          "nearest_binder_residue": 5,
+          "position": 237
+        }
+      ],
+      "interpretation": "Zero ipSAE means no residue pairs passed the interface-confidence cutoffs. Physical proximity alone would not rescue a candidate without a confident intended interface.",
+      "metrics": {
+        "aggregate_score": 0.17654946446418762,
+        "avg_pae": 22.429172010908697,
+        "avg_pde": 9.893666061963533,
+        "avg_plddt": 0.6219091997879506,
+        "ipSAE_AB": 0.0,
+        "ipSAE_AB_min": 0.0,
+        "ipSAE_interface": 0.0,
+        "iptm": 0.10960659384727478,
+        "pDockQ2_interface": 0.0086,
+        "ptm": 0.4443208873271942
+      },
+      "minimum_binder_target_distance_angstrom": 0.737,
+      "promote_for_binder_alone": false,
+      "schema_version": 1,
+      "single_seed_single_sample_not_independent_validation": true,
+      "status": "do_not_promote_interface_evidence_insufficient"
+    }
+  },
+  "created_at": "2026-11-29T05:50:43Z",
+  "next_action": "Run the A5 positive control, reversed-sequence decoy, and one binder-alone prediction to test whether the pipeline can recover a known interface and whether a designed binder folds alone.",
+  "plain_language": "Neither candidate has a confident predicted interface. Both have ipSAE zero, so neither should be submitted as a supported binder without contrary evidence.",
+  "promoted_candidates": [],
+  "schema_version": 1,
+  "status": "no_candidates_promoted"
+}

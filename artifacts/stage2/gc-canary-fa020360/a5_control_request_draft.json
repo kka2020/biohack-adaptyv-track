@@ -1,0 +1,33 @@
+{
+  "a5_construct": {
+    "contains_cloning_and_tag_residues": true,
+    "deposited_sequence_length": 281,
+    "note": "The full deposited scFv construct is used as a pipeline control, not a bare submission sequence. No known A5 pose or template is supplied.",
+    "source": "data/snapshots/5LJY/27fb2599c3cf2959e180b9ebcb727a06a69c6de84e74b6936f06c2aff5ee62c9-5LJY.cif"
+  },
+  "cap": {
+    "scope": "One A5 positive-control prediction; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "control": "A5_positive_control_without_known_pose_template",
+  "created_at": "2026-11-29T05:46:55Z",
+  "job_name": "stage2-gc-chai-a5-control-fa020360",
+  "live_submitted": false,
+  "proposed_request_digest": "323b5ff5707567bdf2d3d3097a22ae5d09ab4837c996f880cd15a1310fd673b6",
+  "schema_version": 1,
+  "settings": {
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVLGAAADDDDKAGWSHPQFEKGGGSGGGSGGGSWSHPQFEK",
+    "targetChains": "A",
+    "useMSA": false
+  },
+  "status": "pending_normalized_approval",
+  "type": "chai"
+}

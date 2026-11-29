@@ -1,0 +1,25 @@
+{
+  "candidate_id": "gc_mpnn_001",
+  "cap": {
+    "scope": "One binder-alone prediction for gc_mpnn_001; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "created_at": "2026-11-29T05:50:53Z",
+  "job_name": "stage2-gc-chai-monomer-001-fa020360",
+  "live_submitted": false,
+  "proposed_request_digest": "b64a04c3fc14f844038136bb210e07ece8b447695534bbe4087c96f16fa307a8",
+  "schema_version": 1,
+  "settings": {
+    "inputFormat": "sequence",
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": false,
+    "seed": 1,
+    "sequence": "SLEELKKLLEEKEKKEAEEKEKEELEKLAEEYESLSPSEEERRKAILKEHDEATWQRIENLIAVKKYLEE",
+    "useMSA": false
+  },
+  "status": "pending_normalized_approval",
+  "type": "chai"
+}

@@ -1,0 +1,45 @@
+{
+  "approval_evidence": "User explicitly approved the A5 control, reversed-sequence decoy, and candidate 1 binder-alone job through the interactive approval question.",
+  "approval_id": "STAGE2-GC-MONOMER-001-CORRECTED",
+  "approved": true,
+  "approved_at": "2026-11-29T05:55:12Z",
+  "candidate_id": "gc_mpnn_001",
+  "correction": {
+    "reason": "Both are interface-scoring cutoffs, but this monomer request has runIpsae=false. Submit-job rejects these normalized defaults in that case.",
+    "removed_fields": [
+      "pae_cutoff",
+      "dist_cutoff"
+    ]
+  },
+  "created_at": "2026-11-29T05:53:03Z",
+  "job_name": "stage2-gc-chai-monomer-001-fa020360",
+  "live_submitted": false,
+  "normalized_request_digest": "9a527d0a91ee9f474f33d6c23374adc6e12aae6c12541311b07e00365c722727",
+  "normalized_settings_redacted": {
+    "claude_inference_optimization": "off",
+    "inputFormat": "sequence",
+    "ipsaeInterface": false,
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": false,
+    "seed": 1,
+    "sequence": "SLEELKKLLEEKEKKEAEEKEKEELEKLAEEYESLSPSEEERRKAILKEHDEATWQRIENLIAVKKYLEE",
+    "targetChains": "",
+    "useMSA": false
+  },
+  "schema_version": 1,
+  "supersedes": {
+    "approval_id": "STAGE2-GC-MONOMER-001",
+    "normalized_request_digest": "7e023058e17391c457943d62dff1ba88e421f632ee305f5512aa5afef982e2db"
+  },
+  "total_cap": {
+    "scope": "One binder-alone prediction for gc_mpnn_001; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "type": "chai"
+}

@@ -1,0 +1,45 @@
+{
+  "approval_evidence": "User explicitly approved the A5 control, reversed-sequence decoy, and candidate 1 binder-alone job through the interactive approval question.",
+  "approval_id": "STAGE2-GC-MONOMER-001-CORRECTED-V2",
+  "approved": true,
+  "approved_at": "2026-11-29T05:56:08Z",
+  "candidate_id": "gc_mpnn_001",
+  "correction": {
+    "reason": "All four are interface-scoring fields and are invalid when runIpsae=false. pdb100Templates is also removed because useMSA=false. Only monomer-relevant settings remain.",
+    "removed_fields": [
+      "pae_cutoff",
+      "dist_cutoff",
+      "ipsaeInterface",
+      "targetChains"
+    ]
+  },
+  "created_at": "2026-11-29T05:55:30Z",
+  "job_name": "stage2-gc-chai-monomer-001-fa020360",
+  "live_submitted": true,
+  "normalized_request_digest": "67503000328c502a44c5a6d18da61fed9dbb92907536efae48370847068642a4",
+  "normalized_settings_redacted": {
+    "claude_inference_optimization": "off",
+    "inputFormat": "sequence",
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": false,
+    "seed": 1,
+    "sequence": "SLEELKKLLEEKEKKEAEEKEKEELEKLAEEYESLSPSEEERRKAILKEHDEATWQRIENLIAVKKYLEE",
+    "useMSA": false
+  },
+  "schema_version": 1,
+  "supersedes": {
+    "approval_id": "STAGE2-GC-MONOMER-001-CORRECTED",
+    "normalized_request_digest": "9a527d0a91ee9f474f33d6c23374adc6e12aae6c12541311b07e00365c722727"
+  },
+  "total_cap": {
+    "scope": "One binder-alone prediction for gc_mpnn_001; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "type": "chai"
+}

@@ -1,0 +1,30 @@
+{
+  "candidate_id": "gc_mpnn_002",
+  "candidate_sha256": "f704a199100dbf598d1bd0cd03002b2636e786f7a660260e30ef360d33bb3951",
+  "cap": {
+    "scope": "One Chai complex prediction for gc_mpnn_002; one seed, one sample, no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "created_at": "2026-11-29T05:39:49Z",
+  "interpretation": "Single-sequence Chai mode is faster but does not use evolutionary alignments; one prediction is not independent validation or measured binding.",
+  "job_name": "stage2-gc-chai-002-fa020360",
+  "live_submitted": false,
+  "proposed_request_digest": "4194600c4e6003a4be785b73bf833d208149fa2473a56bb67cdcce7af667a279",
+  "schema_version": 1,
+  "settings": {
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:SLEEILKELEKKKKEEEKKKEEEELKKLVEEMLALSPSKEERRKKILEKHNESYAKRLENRAAVEEFEKG",
+    "targetChains": "A",
+    "useMSA": false
+  },
+  "status": "pending_normalized_approval",
+  "target_reference_sha256": "827536b585ac97134e1b894704f3677839e92a9cec542fd3ac2f8d62c0239456",
+  "type": "chai"
+}

@@ -1,0 +1,120 @@
+{
+  "approval_id": "STAGE2-GC-MPNN-001",
+  "cap": {
+    "scope": "One ProteinMPNN job producing two sequences; no variants and no automatic structure-verification jobs",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "generated_at": "2026-11-29T05:38:33Z",
+  "input_sha256": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+  "live_submitted": true,
+  "normalized_settings_redacted": {
+    "designedResidues": {
+      "B": "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70"
+    },
+    "modelType": "proteinmpnn",
+    "noiseLevel": "0.2",
+    "numSequences": 2,
+    "omitAAs": "C",
+    "pdbFile": "<account>/stage2-gc-fa020360-backbone.pdb",
+    "seed": 1,
+    "temperature": 0.1,
+    "verifySequences": "verify-none"
+  },
+  "output_inventory": {
+    "archive_bytes": 93895,
+    "archive_path": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_results.zip",
+    "archive_sha256": "f2603936e88deddce73861a9cd6b99fec56148687332bd198f98e6cb567d32aa",
+    "candidate_manifest": "artifacts/stage2/gc-canary-fa020360/candidates.json",
+    "files": [
+      {
+        "bytes": 5132,
+        "compressed_bytes": 1774,
+        "name": "output.log",
+        "sha256": "bca1f8c8802dfd114c94e76ab7fc9b011e95d49861e6b689a5e417a24c225692"
+      },
+      {
+        "bytes": 1120,
+        "compressed_bytes": 452,
+        "name": "filtered_sequences.fa",
+        "sha256": "4862effad7e452c6fd3f7aa56a2f84b584b6ffd730e1288134db05d45f475be4"
+      },
+      {
+        "bytes": 1029,
+        "compressed_bytes": 446,
+        "name": "metrics.csv",
+        "sha256": "db93d785ad7e3fd7cd839ff64be6ee1f40e90e2e1b5138e9936adae966acc963"
+      },
+      {
+        "bytes": 604,
+        "compressed_bytes": 361,
+        "name": "settings.json",
+        "sha256": "b4603ae56787771abed96c0bd1bb94b8a080c34e66bd42e5960f5065d7b88c21"
+      },
+      {
+        "bytes": 6402,
+        "compressed_bytes": 2005,
+        "name": "metrics.parquet",
+        "sha256": "82b590607f0adbea8fc6f0cd9b2f2315867021d05e8a1a7e1ee4d557de79c0a3"
+      },
+      {
+        "bytes": 1799,
+        "compressed_bytes": 598,
+        "name": "1/seqs/stage2-gc-mpnn-fa020360.fa",
+        "sha256": "2d5b796b237ca2fd55f0cca872d78d04e739c6d019d171318af6637fed179544"
+      },
+      {
+        "bytes": 143916,
+        "compressed_bytes": 29878,
+        "name": "1/backbones/stage2-gc-mpnn-fa020360_1.pdb",
+        "sha256": "0f15629306461c26ee16f5e99dc23dab981efe331edb1e88be54bd2d9a194cc0"
+      },
+      {
+        "bytes": 143916,
+        "compressed_bytes": 29889,
+        "name": "1/backbones/stage2-gc-mpnn-fa020360_2.pdb",
+        "sha256": "3b75e5fa03a5e103d4506fe08d3a68806dc75fd2b4ac1ddd240434f63f6f0793"
+      },
+      {
+        "bytes": 169908,
+        "compressed_bytes": 26605,
+        "name": "1/stats/stage2-gc-mpnn-fa020360.pt",
+        "sha256": "225c8c104f7bacd305c0b2837bfdaf9e15333fb48ae41c8f78f8c97a285aea59"
+      },
+      {
+        "bytes": 1804,
+        "compressed_bytes": 605,
+        "name": "seqs/stage2-gc-mpnn-fa020360.fa",
+        "sha256": "d2d53ed0a0da405f2ad44eb30f6072adf06411ace8c147a630e0302b1e4741a5"
+      }
+    ],
+    "signed_url_persisted": false
+  },
+  "request_digest": "4ed6602a223431df5d021f6eaa0a5881633abda9dff5205c7a30f3a950bcebad",
+  "schema_version": 1,
+  "submission": {
+    "automatic_retries": 0,
+    "job_name": "stage2-gc-mpnn-fa020360",
+    "live_submitted": true,
+    "status": "submitted",
+    "stored_job_name": "stage2-gc-mpnn-fa020360",
+    "submission_attempts": 1
+  },
+  "terminal_job": {
+    "Completed": "2026-11-29 05:38:28",
+    "Created": "2026-11-29 05:37:13",
+    "JobName": "stage2-gc-mpnn-fa020360",
+    "JobStatus": "Complete",
+    "Started": "2026-11-29 05:38:21",
+    "Type": "proteinmpnn"
+  },
+  "timing": {
+    "completed": "2026-11-29 05:38:28",
+    "created": "2026-11-29 05:37:13",
+    "queue_seconds": 68,
+    "runtime_seconds": 7,
+    "started": "2026-11-29 05:38:21"
+  },
+  "variants_submitted": 0
+}

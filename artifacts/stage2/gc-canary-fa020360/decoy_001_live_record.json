@@ -1,0 +1,148 @@
+{
+  "approval_id": "STAGE2-GC-DECOY-001",
+  "cap": {
+    "scope": "One computational decoy prediction; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "generated_at": "2026-11-29T05:59:02Z",
+  "live_submitted": true,
+  "normalized_settings_redacted": {
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:EELYKKVAILNEIRQWTAEDHEKLIAKRREEESPSLSEYEEALKELEEKEKEEAEKKEKEELLKKLEELS",
+    "targetChains": "A",
+    "useMSA": false
+  },
+  "output_inventory": {
+    "analysis_path": "artifacts/stage2/gc-canary-fa020360/decoy_001_analysis.json",
+    "archive_bytes": 5518879,
+    "archive_path": "artifacts/stage2/gc-canary-fa020360/decoy_001_results.zip",
+    "archive_sha256": "51d1024e5bf0d10a75d627a019c2f7a3defcb08df8cb5f7ed79e76538dde369e",
+    "files": [
+      {
+        "bytes": 355043,
+        "compressed_bytes": 99033,
+        "name": "pred.model_idx_1.cif",
+        "sha256": "8d372ab9a9886aec88580ceb2dfac8638abf051c7bc9f07c6f4760a2b99aa0d6"
+      },
+      {
+        "bytes": 1891,
+        "compressed_bytes": 443,
+        "name": "scores.model_idx_1.npz",
+        "sha256": "c115456ce138aa857eb062327414326712f3a7ad2eb3f527873b4505bcc77df0"
+      },
+      {
+        "bytes": 80,
+        "compressed_bytes": 57,
+        "name": "sampling.json",
+        "sha256": "aa83490925a336e262d77c8505e03eba7ab9bfc9daef93d5dbb0e4c4fc51abe6"
+      },
+      {
+        "bytes": 17567117,
+        "compressed_bytes": 4814930,
+        "name": "scores.model_idx_1.json",
+        "sha256": "8035e502bb59c1bb695d8628aadf5b10a786e82fcfee02bc4c9f1c56122f8367"
+      },
+      {
+        "bytes": 561,
+        "compressed_bytes": 352,
+        "name": "input.fasta",
+        "sha256": "38aa61b8b2ecaa0b382829ff4c027f7ceab19c05859254e1dd07ee31cb62fafc"
+      },
+      {
+        "bytes": 18587,
+        "compressed_bytes": 3311,
+        "name": "output.log",
+        "sha256": "4557a74a1d496c0273a89463b759b58efebba273599fd2681bb80941cc727ac6"
+      },
+      {
+        "bytes": 432268,
+        "compressed_bytes": 417780,
+        "name": "pae_heatmap_1.png",
+        "sha256": "069d24a2b91e9f6b25fb28e86c4f7b4d22dc9094e532593bef727033eeb269cc"
+      },
+      {
+        "bytes": 334791,
+        "compressed_bytes": 84751,
+        "name": "pred.model_idx_1.pdb",
+        "sha256": "864b87e101c7bed6fc62643219c5c053ca529e12e7e03e82afb547b66cf9c06e"
+      },
+      {
+        "bytes": 835,
+        "compressed_bytes": 217,
+        "name": "pred.model_idx_1_ipsae.txt",
+        "sha256": "1adb65c2a3beb22dd340ccda0b1d45e33182f67081990711be638c8d80dce3ee"
+      },
+      {
+        "bytes": 88703,
+        "compressed_bytes": 7748,
+        "name": "pred.model_idx_1_ipsae_byres.txt",
+        "sha256": "4904a651fd69a2da8754f673e4aa332f78790c53182171d0a7a98e4db76d878b"
+      },
+      {
+        "bytes": 525,
+        "compressed_bytes": 259,
+        "name": "metrics.csv",
+        "sha256": "ae3abf372f30015d17b52f1e0829dff9dd3c12601561d0ea9a5ef06c09d0b6d2"
+      },
+      {
+        "bytes": 334791,
+        "compressed_bytes": 84751,
+        "name": "best.pdb",
+        "sha256": "864b87e101c7bed6fc62643219c5c053ca529e12e7e03e82afb547b66cf9c06e"
+      },
+      {
+        "bytes": 1016,
+        "compressed_bytes": 611,
+        "name": "settings.json",
+        "sha256": "4c76fd4d0aeaf8eca4511a7df9d96bb5a77a225f525db226349570683a4f4a35"
+      },
+      {
+        "bytes": 15689,
+        "compressed_bytes": 3068,
+        "name": "metrics.parquet",
+        "sha256": "6ba583e1a848aeeb179fd5cca7338547c5f21843e491f48f9e5b1dc6f8b972f1"
+      }
+    ],
+    "signed_url_persisted": false
+  },
+  "request_digest": "e389c394cf6724f93a6badf5ea229c049ddbc8d2aa878a25ef8c05e8d55abf8a",
+  "schema_version": 1,
+  "submission": {
+    "automatic_retries": 0,
+    "job_name": "stage2-gc-chai-decoy-001-fa020360",
+    "live_submitted": true,
+    "status": "submitted",
+    "stored_job_name": "stage2-gc-chai-decoy-001-fa020360",
+    "submission_attempts": 1
+  },
+  "terminal_job": {
+    "Completed": "2026-11-29 05:58:42",
+    "Created": "2026-11-29 05:52:39",
+    "JobName": "stage2-gc-chai-decoy-001-fa020360",
+    "JobStatus": "Complete",
+    "Started": "2026-11-29 05:56:05",
+    "Type": "chai"
+  },
+  "timing": {
+    "completed": "2026-11-29 05:58:42",
+    "created": "2026-11-29 05:52:39",
+    "queue_seconds": 206,
+    "runtime_seconds": 157,
+    "started": "2026-11-29 05:56:05"
+  },
+  "variants_submitted": 0
+}

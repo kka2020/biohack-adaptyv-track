@@ -1,0 +1,35 @@
+{
+  "archive_and_member_digests_verified": true,
+  "control_interpretation": "The reversed sequence scores zero as expected, but this does not validate the pipeline because the known A5 binder also scores zero despite substantial physical contact with its known site.",
+  "created_at": "2026-11-29T05:59:25Z",
+  "expected_decoy_result_observed": true,
+  "experimental_negative": false,
+  "hotspots": [
+    {
+      "nearest_decoy_distance_angstrom": 42.339,
+      "nearest_decoy_residue": 67,
+      "position": 234
+    },
+    {
+      "nearest_decoy_distance_angstrom": 40.384,
+      "nearest_decoy_residue": 67,
+      "position": 235
+    },
+    {
+      "nearest_decoy_distance_angstrom": 35.455,
+      "nearest_decoy_residue": 63,
+      "position": 237
+    }
+  ],
+  "metrics": {
+    "aggregate_score": 0.1659119427204132,
+    "avg_pae": 22.12072876802057,
+    "avg_plddt": 0.638274783597273,
+    "ipSAE_AB": 0.0,
+    "ipSAE_interface": 0.0,
+    "iptm": 0.09322846680879593,
+    "ptm": 0.45664578676223755
+  },
+  "schema_version": 1,
+  "status": "decoy_ipsae_zero_expected_but_control_not_validating"
+}

@@ -1,0 +1,150 @@
+{
+  "approval_id": "STAGE2-GC-CHAI-001-CORRECTED",
+  "candidate_id": "gc_mpnn_001",
+  "cap": {
+    "scope": "One Chai complex prediction for gc_mpnn_001; one seed, one sample, no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "cap_status": "within_cap",
+  "generated_at": "2026-11-29T05:47:16Z",
+  "input_sha256": "98f7bfab9a5a82ec6068a3668f18b77912771176a007ac1ac10c5fa2f5cfaf30",
+  "live_submitted": true,
+  "normalized_settings_redacted": {
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:SLEELKKLLEEKEKKEAEEKEKEELEKLAEEYESLSPSEEERRKAILKEHDEATWQRIENLIAVKKYLEE",
+    "targetChains": "A",
+    "useMSA": false
+  },
+  "output_inventory": {
+    "analysis_path": "artifacts/stage2/gc-canary-fa020360/chai_001_analysis.json",
+    "archive_bytes": 5526243,
+    "archive_path": "artifacts/stage2/gc-canary-fa020360/chai_001_results.zip",
+    "archive_sha256": "b59104539060032281f659f362a1f58370bf3d26c34892f3a124554356c98ebd",
+    "files": [
+      {
+        "bytes": 354703,
+        "compressed_bytes": 99026,
+        "name": "pred.model_idx_1.cif",
+        "sha256": "5fa763cd5475c896095d4c6f23f00273871e01f10250129031b7485be37a26f4"
+      },
+      {
+        "bytes": 1891,
+        "compressed_bytes": 443,
+        "name": "scores.model_idx_1.npz",
+        "sha256": "52f17304841426b429bcab1b5fe832c9379ccb2e8c3d5251e31478883b36bafc"
+      },
+      {
+        "bytes": 80,
+        "compressed_bytes": 57,
+        "name": "sampling.json",
+        "sha256": "aa83490925a336e262d77c8505e03eba7ab9bfc9daef93d5dbb0e4c4fc51abe6"
+      },
+      {
+        "bytes": 17563066,
+        "compressed_bytes": 4819764,
+        "name": "scores.model_idx_1.json",
+        "sha256": "9cb1b2e5c38ecec9f4ca7dcb58e8cca95d3f5bf2a687f512b79aa927683bf5e7"
+      },
+      {
+        "bytes": 561,
+        "compressed_bytes": 351,
+        "name": "input.fasta",
+        "sha256": "d27d9fafbbe2ba0de5268bd517ca238c611de744abdd8984f375fe2854b77696"
+      },
+      {
+        "bytes": 18581,
+        "compressed_bytes": 3268,
+        "name": "output.log",
+        "sha256": "a048726b3cc12082f5f1391dbf281558928693dacb6c3d87357a83eb7c926d87"
+      },
+      {
+        "bytes": 434819,
+        "compressed_bytes": 420074,
+        "name": "pae_heatmap_1.png",
+        "sha256": "86a2c5191a957e41be967fb6e6aa0f6762fec2e21fa0c6818be4699825f0d9a0"
+      },
+      {
+        "bytes": 334791,
+        "compressed_bytes": 84849,
+        "name": "pred.model_idx_1.pdb",
+        "sha256": "ecaa52af5765414f44026fd99e5c92262a9d5d7f5498cffed65a359964eea8a4"
+      },
+      {
+        "bytes": 835,
+        "compressed_bytes": 217,
+        "name": "pred.model_idx_1_ipsae.txt",
+        "sha256": "a648e0773b0f76dca7641ea0fb86d95ff4043279b93e43e55dfb9cc6ce088be9"
+      },
+      {
+        "bytes": 88703,
+        "compressed_bytes": 7837,
+        "name": "pred.model_idx_1_ipsae_byres.txt",
+        "sha256": "1d4550c9023fee9d1beaaa11f1f35febc04e081ae235f5b5fe47c6530c8621c6"
+      },
+      {
+        "bytes": 527,
+        "compressed_bytes": 259,
+        "name": "metrics.csv",
+        "sha256": "5a3e15ea370e8c7e4fee487974722b81ce5396cb26d4fb943364c8b02bc22e57"
+      },
+      {
+        "bytes": 334791,
+        "compressed_bytes": 84849,
+        "name": "best.pdb",
+        "sha256": "ecaa52af5765414f44026fd99e5c92262a9d5d7f5498cffed65a359964eea8a4"
+      },
+      {
+        "bytes": 1016,
+        "compressed_bytes": 610,
+        "name": "settings.json",
+        "sha256": "a8d1e6240415774c8d25e9d934859fed633bf82a4951261d45d7e0a491e404b1"
+      },
+      {
+        "bytes": 15689,
+        "compressed_bytes": 3071,
+        "name": "metrics.parquet",
+        "sha256": "fe4a41ee9dc64043ab5da4b8e17100fc3a6ab1503c91d6466f99ada9aeba893d"
+      }
+    ],
+    "signed_url_persisted": false
+  },
+  "request_digest": "324c1516c6c70d148f8db63fa0beb093b239e4cfe2b24161736aab8b5ce9162c",
+  "schema_version": 1,
+  "submission": {
+    "automatic_retries": 0,
+    "job_name": "stage2-gc-chai-001-fa020360",
+    "live_submitted": true,
+    "status": "submitted",
+    "stored_job_name": "stage2-gc-chai-001-fa020360",
+    "submission_attempts": 1
+  },
+  "terminal_job": {
+    "Completed": "2026-11-29 05:47:07",
+    "Created": "2026-11-29 05:41:21",
+    "JobName": "stage2-gc-chai-001-fa020360",
+    "JobStatus": "Complete",
+    "Started": "2026-11-29 05:44:27",
+    "Type": "chai"
+  },
+  "timing": {
+    "completed": "2026-11-29 05:47:07",
+    "created": "2026-11-29 05:41:21",
+    "queue_seconds": 186,
+    "runtime_seconds": 160,
+    "started": "2026-11-29 05:44:27"
+  },
+  "variants_submitted": 0
+}

@@ -1,0 +1,29 @@
+{
+  "candidate_id": "gc_mpnn_002",
+  "created_at": "2026-11-29T05:39:51Z",
+  "live_submitted": false,
+  "schema_version": 1,
+  "validation": {
+    "job_name": "stage2-gc-chai-002-fa020360",
+    "normalized": {
+      "claude_inference_optimization": "off",
+      "dist_cutoff": 10,
+      "inputFormat": "sequence",
+      "ipsaeInterface": true,
+      "msaDatabase": "uniref",
+      "numBatches": 1,
+      "numRecycles": 3,
+      "numSamples": 1,
+      "numSeeds": 1,
+      "numTrunkSamples": 1,
+      "pae_cutoff": 10,
+      "pdb100Templates": false,
+      "runIpsae": true,
+      "seed": 1,
+      "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:SLEEILKELEKKKKEEEKKKEEEELKKLVEEMLALSPSKEERRKKILEKHNESYAKRLENRAAVEEFEKG",
+      "targetChains": "A",
+      "useMSA": false
+    },
+    "valid": true
+  }
+}

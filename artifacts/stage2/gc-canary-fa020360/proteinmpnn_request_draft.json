@@ -1,0 +1,59 @@
+{
+  "before_submission_required": [
+    "Approve backbone upload and no-cost validation.",
+    "Inspect normalized settings and approve the final normalized request digest, input digest, and one-job cap before one live submission."
+  ],
+  "caveats": [
+    "The backbone is near the requested patch, but no hotspot has a binder contact within 5 angstrom; tight packing is unproven.",
+    "Two generated sequences will be computational designs, not evidence of expression or binding.",
+    "No additional designs, verification fan-out, samples, or seeds are authorized."
+  ],
+  "created_at": "2026-11-29T05:35:53Z",
+  "input": {
+    "backbone_evidence": "artifacts/stage2/gc-canary-fa020360/backbone_analysis.json",
+    "binder_chain_to_design": "B",
+    "binder_residue_range": "1-70",
+    "local_path": "artifacts/stage2/gc-canary-fa020360/backbone.pdb",
+    "registered_name_proposed": "stage2-gc-fa020360-backbone.pdb",
+    "sha256": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+    "target_chain_fixed": "A"
+  },
+  "job": {
+    "approval_artifact": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_normalized_approval.json",
+    "cap": {
+      "scope": "One ProteinMPNN job producing two sequences; no variants and no automatic structure-verification jobs",
+      "units": "provider_jobs",
+      "value": 1
+    },
+    "job_name": "stage2-gc-mpnn-fa020360",
+    "live_submitted": false,
+    "normalized_request_digest": "4ed6602a223431df5d021f6eaa0a5881633abda9dff5205c7a30f3a950bcebad",
+    "type": "proteinmpnn",
+    "validation_artifact": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_validation.json"
+  },
+  "purpose": "Generate two cysteine-free sequences for the one verified Gc binder backbone; no verification jobs",
+  "request": {
+    "proposed_request_digest": "7c48410ecc93fed12a9ee81f094c71fdf3cfa7eeb96ae54cad2f48a018fca9b1",
+    "settings": {
+      "designedResidues": {
+        "B": "1-70"
+      },
+      "modelType": "proteinmpnn",
+      "numSequences": 2,
+      "omitAAs": "C",
+      "pdbFile": "stage2-gc-fa020360-backbone.pdb",
+      "seed": 1,
+      "temperature": 0.1,
+      "verifySequences": "verify-none"
+    },
+    "type": "proteinmpnn"
+  },
+  "schema_evidence": {
+    "account_schema": "/tmp/biohack-stage2-proteinmpnn-schema.json",
+    "default_cysteine_behavior": "omitAAs defaults to C and is set explicitly",
+    "designed_residues_format": "Object keyed by chain ID; ranges are supported",
+    "verification_behavior": "verify-none; remove verifyTopK if normalization adds it"
+  },
+  "schema_version": 1,
+  "status": "normalized_pending_live_submission_approval"
+}

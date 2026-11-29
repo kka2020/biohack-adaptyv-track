@@ -1,0 +1,39 @@
+{
+  "approval_evidence": "User explicitly approved the A5 control, reversed-sequence decoy, and candidate 1 binder-alone job through the interactive approval question.",
+  "approval_id": "STAGE2-GC-A5-CONTROL-001",
+  "approved": true,
+  "approved_at": "2026-11-29T05:52:30Z",
+  "correction": {
+    "reason": "Submit-job rejects this normalized default when useMSA is false.",
+    "removed_field": "pdb100Templates"
+  },
+  "created_at": "2026-11-29T05:46:56Z",
+  "job_name": "stage2-gc-chai-a5-control-fa020360",
+  "live_submitted": true,
+  "normalized_request_digest": "c19c9cddaaa745e8da9219c2c2ea5b4b9daccbe500c69ed3af31550852225e71",
+  "normalized_settings_redacted": {
+    "claude_inference_optimization": "off",
+    "dist_cutoff": 10,
+    "inputFormat": "sequence",
+    "ipsaeInterface": true,
+    "msaDatabase": "uniref",
+    "numBatches": 1,
+    "numRecycles": 3,
+    "numSamples": 1,
+    "numSeeds": 1,
+    "numTrunkSamples": 1,
+    "pae_cutoff": 10,
+    "runIpsae": true,
+    "seed": 1,
+    "sequence": "SETPLTPVWNDNAHGVGSVPMHTDLELDFSLTSSSKYTYRRKLTNPLEEAQSIDLHIEIEEQTIGVDVHALGHWFDGRLNLKTSFHCYGACTKYEYPWHTAKCHYERDYQYETSWGCNPSDCPGVGTGCTACGLYLDQLKPVGSAYKIITIRYSRRVCVQFGEENLCKIIDMNDCFVSRHVKVCIIGTVSKFSQGDTLLFFGPLEGGGLIFKHWCTSTCQFGDPGDIMSPRDKGFLCPEFPGSFRKKCNFATTPICEYDGNMVSGYKKVMATIDSFQSFNTSTMHFTDERIEWKDPDGMLRDHINILVTKDIDFDNLGENPCKIGLQTSSIEGAWGSGVGFTLTCLVSLTECPTFLTSIKACDKAICYGAESVTLTRGQNTVKVSGKGGHSGSTFRCCHGEDCSQIGLHAAAPHLDKVNGISEIENSKVYDDGAPQCGIKCWFVKSGEWISGIFSGN:SLGAMAQVQLQESGPGLVKPSETLSLTCVVSGGSISSSNWWSWVRQPPGKGLEWIGEIYHSGSPNYNPSLKSRVTISVDKSKNQFSLKLSSVTAADTAVYYCARQMRQWGQGTLVTVSSGGGGSGGGGSGGSALSSELTQDPAVSVALGQTVRITCQGDSLRSYYASWYQQKPGQAPVLVIYGKNNRPSGIPDRFSGSSSGNTASLTITGAQAEDEADYYCNSRDSSGNHNVFGGGTKLTVLGAAADDDDKAGWSHPQFEKGGGSGGGSGGGSWSHPQFEK",
+    "targetChains": "A",
+    "useMSA": false
+  },
+  "schema_version": 1,
+  "total_cap": {
+    "scope": "One A5 positive-control prediction; no variants",
+    "units": "provider_jobs",
+    "value": 1
+  },
+  "type": "chai"
+}

@@ -1,0 +1,10 @@
+{
+  "active_jobs": [],
+  "candidate_submission_recommended": false,
+  "checkpoint": "minimal_pilot_complete_control_failed_no_candidate_submission",
+  "path": "artifacts/stage2/gc-canary-fa020360",
+  "run_id": "gc-canary-fa020360",
+  "schema_version": 1,
+  "status": "minimal_pilot_complete_control_failed_no_candidate_submission",
+  "updated_at": "2026-11-29T05:59:25Z"
+}

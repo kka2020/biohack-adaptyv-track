@@ -1,0 +1,18 @@
+{
+  "archive_and_member_digests_verified": true,
+  "candidate_id": "gc_mpnn_001",
+  "created_at": "2026-11-29T05:58:56Z",
+  "interpretation": "The sequence shows some ability to fold by itself, but this does not rescue its failed target-interface prediction and is not evidence of binding.",
+  "metrics": {
+    "aggregate_score": 0.10827231407165527,
+    "avg_pae": 7.0359977230064725,
+    "avg_pde": 2.1803737163969448,
+    "avg_plddt": 0.7787035592964717,
+    "ptm": 0.5413615703582764
+  },
+  "schema_version": 1,
+  "self_consistency_ca_rmsd_angstrom": 2.477,
+  "self_consistency_method": "Bio.PDB.Superimposer over all 70 corresponding C-alpha atoms between the RFdiffusion binder chain B and Chai monomer chain A",
+  "single_prediction_not_experimental_fold_validation": true,
+  "status": "monomer_fold_plausible_but_binding_unsupported"
+}
