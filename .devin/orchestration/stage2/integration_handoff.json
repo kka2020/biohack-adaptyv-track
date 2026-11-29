@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "local_integration_complete_pending_push",
+  "created_utc": "2026-11-29T06:23:16Z",
+  "scope": "Integrated Stage 1 provider observations, the reduced Stage 2 pilot, offline policy/control evaluation, and the completed A5 confidence and pose reviews. No provider jobs or real submission CSV were created during integration.",
+  "commits": [
+    {
+      "sha256": "93691da83522d8c852fb51fcf6fbd3c2d8894003",
+      "subject": "Record observed provider baseline and pilot guidance"
+    },
+    {
+      "sha256": "9190a90821e6f904959a760031a370cde131df6d",
+      "subject": "Record reduced Stage 2 pilot and controls"
+    },
+    {
+      "sha256": "1c5999cb42636924dc673bbdbacb66ed24df4406",
+      "subject": "Document A5 confidence and pose review findings"
+    }
+  ],
+  "prior_offline_commits": [
+    {
+      "sha256": "4cbfb5017258d45f64b35fbf008086defd68d2a1",
+      "subject": "Preserve offline Stage 2 evaluation and control evidence"
+    },
+    {
+      "sha256": "b69cd4d186884a6a3f182b3acbab2f9c6c789194",
+      "subject": "Separate source snapshots from candidate adaptation"
+    }
+  ],
+  "verification": {
+    "full_tests": "154/154 passed",
+    "compileall": "passed",
+    "pip_check": "passed",
+    "secret_review": "93 changed/untracked files and 177 text/archive blobs scanned before the baseline addition; zero high-confidence secret or unsafe-archive-path findings. The completed baseline archive and all six member digests were separately verified.",
+    "candidate_records_sha256": "7aa31227a0ce34ea5789ca970815b181776892a6e2551237c896c266c83f4c29",
+    "evaluation_sha256": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a",
+    "confidence_review_sha256": "ccb2730676a0b177ed055468c601b4cd6b0d395a836884879c705f67353ac741",
+    "pose_review_sha256": "e00b27e88798e0f3a6f9bb872ec5d18f396e96cb5d4a37b50825d9456225ef28",
+    "control_comparison": "Control outcomes, metrics, provenance, and decisions match the offline checkpoint after excluding only the timestamped matrix digest dependency."
+  },
+  "handoffs": {
+    "stage1_latest": "artifacts/stage1/latest.json",
+    "stage2_original_pilot": "artifacts/stage2/gc-canary-fa020360/handoff.json",
+    "a5_confidence_review": "artifacts/stage2/a5-confidence-review/handoff.json",
+    "a5_pose_review": "artifacts/stage2/a5-pose-review/handoff.json",
+    "msa_quota_block": "artifacts/stage2/a5-msa-control/handoff.json",
+    "offline_control_review": "artifacts/stage2/control-review/control_results.json"
+  },
+  "latest_pointer_decision": "The other agent intentionally left artifacts/stage2/latest.json unchanged. It remains as a historical pilot pointer. AGENTS.md now directs fresh sessions to the completed confidence and pose handoffs; no historical handoff was rewritten during integration.",
+  "scientific_state": {
+    "candidate_submission_recommended": false,
+    "pipeline_usable_for_candidate_ranking": false,
+    "a5_immediate_confidence_finding": "No A5 inter-chain residue pair has PAE below the requested ipSAE cutoff.",
+    "a5_pose_finding": "The no-MSA Chai prediction does not recover the deposited target/complex geometry; the earlier full-construct footprint is not pose-specific.",
+    "underlying_model_uncertainty": "unresolved",
+    "candidate_tiers_changed": false
+  },
+  "provider_state": {
+    "active_jobs": [],
+    "completed_stage2_jobs": 7,
+    "msa_control_status": "blocked_monthly_quota_no_job_created",
+    "msa_new_provider_jobs_created": 0,
+    "msa_submission_attempts": 0,
+    "new_provider_jobs_requested_during_integration": false
+  },
+  "remaining_steps": [
+    "Verify a fresh local clone and all tracked evidence links before any push.",
+    "Obtain explicit user approval before pushing main or publishing a Stage 2 release.",
+    "After quota is available, decide whether one normalized MSA-enabled A5 control is worth separate approval and spend; do not bypass the quota or resubmit completed jobs.",
+    "Keep both candidates unpromoted unless a separately documented future evidence review supports a different decision."
+  ]
+}

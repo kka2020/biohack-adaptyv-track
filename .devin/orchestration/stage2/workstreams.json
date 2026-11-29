@@ -44,6 +44,7 @@
       "owned_paths": [
         ".devin/orchestration/stage2/workstreams.json",
         ".devin/orchestration/stage2/refactor_plan.json",
+        ".devin/orchestration/stage2/integration_handoff.json",
         ".devin/agents/stage2-implementation-reviewer.md",
         "config/stage2_evaluation_policy_hackathon.json",
         "config/stage2_evaluation_policy_hackathon_v2.json",
