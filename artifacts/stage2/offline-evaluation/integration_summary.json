@@ -1,0 +1,58 @@
+{
+  "control_results_used": false,
+  "created_utc": "2026-11-29T05:56:41Z",
+  "evaluation": {
+    "candidate_count": 2,
+    "output": "artifacts/stage2/offline-evaluation/evaluation.json",
+    "tier_counts": {
+      "A_evaluated": 2
+    }
+  },
+  "outputs": {
+    "candidate_records": {
+      "path": "artifacts/stage2/offline-evaluation/candidate_records.json",
+      "sha256": "7aa31227a0ce34ea5789ca970815b181776892a6e2551237c896c266c83f4c29"
+    },
+    "control_matrix": {
+      "path": "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json",
+      "sha256": "a9b572f5a864ed9547360c2018fd1af6584180b8a17b85a3627e2c85986fd888"
+    },
+    "evaluation": {
+      "path": "artifacts/stage2/offline-evaluation/evaluation.json",
+      "sha256": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a"
+    }
+  },
+  "policy_path": "config/stage2_evaluation_policy_hackathon_v2.json",
+  "policy_sha256": "0640440872a63a15b0e231a539054c4ced5250b45719d14b41500a912c751233",
+  "schema_version": 1,
+  "source": {
+    "candidate_count": 2,
+    "source_digests": {
+      "artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_config.json": "039429419b9f49a3ebcc924bd46aae9bb0677396e90324218cd830b7282c111d",
+      "artifacts/stage2/gc-canary-fa020360/a5_control_request_draft.json": "f25d82d1e2101182a9b1c84bb48dccb7ab11527b9b32d8399164ea5120afc092",
+      "artifacts/stage2/gc-canary-fa020360/backbone_analysis.json": "b491c350a2f1476f1c9971e733d613a800582db8b9fe6407f5f9a9d1b8c72fc3",
+      "artifacts/stage2/gc-canary-fa020360/candidates.json": "d89ca542ac5d12a46a7f684947b8ada64c5c50ff380eff1c3cd16f6dba65537a",
+      "artifacts/stage2/gc-canary-fa020360/chai_001_analysis.json": "a33c7adcf27712f81e8e8ba681a10d70e61dc855f7494dd3e6997e425155e1f6",
+      "artifacts/stage2/gc-canary-fa020360/chai_001_corrected_approval.json": "e73f25a6c443ab57ecdf466fb208191efc8de569d98baeca4435cb3d9c45b1c0",
+      "artifacts/stage2/gc-canary-fa020360/chai_001_live_record.json": "d80700afb5a0aa4f5f496ba57d9a6757790f26a97ba4a89da6d99570aa7d1ed6",
+      "artifacts/stage2/gc-canary-fa020360/chai_001_results.zip": "b59104539060032281f659f362a1f58370bf3d26c34892f3a124554356c98ebd",
+      "artifacts/stage2/gc-canary-fa020360/chai_002_analysis.json": "dec63f27ff193c8994eefa1c26f1ae91201e2522182a09f27165809e55a0210f",
+      "artifacts/stage2/gc-canary-fa020360/chai_002_corrected_approval.json": "bdded7d20f9af96f78887e9668e1d2decedb65a17d2d0ee309be828446aeea36",
+      "artifacts/stage2/gc-canary-fa020360/chai_002_live_record.json": "2858a72a1f9c36143a475c63b62f9ee6f34c3e284127ce367b3292562456b800",
+      "artifacts/stage2/gc-canary-fa020360/chai_002_results.zip": "7523c28944181d1c34b8061dad8e4b1f73eb2810dfe400f961b082ef01717967",
+      "artifacts/stage2/gc-canary-fa020360/chai_analysis_summary.json": "3ecabd363f163dbb48fa7f63723aa893b69629df6d5be9c04899753934708bf2",
+      "artifacts/stage2/gc-canary-fa020360/decoy_001_request_draft.json": "639b869de9a274fa06f701d83a374ee250dedb3fb2699402626066b4a454aa39",
+      "artifacts/stage2/gc-canary-fa020360/monomer_001_request_draft.json": "3cd14c856fddd9595ba19334b214d656879bfadd847b391ee04a84e796679822",
+      "artifacts/stage2/gc-canary-fa020360/proteinmpnn_live_record.json": "14e11006a288b41fa914986ad0f33a907703cce7c1fad2e4ea0d1265b4aedca7",
+      "artifacts/stage2/gc-canary-fa020360/proteinmpnn_normalized_approval.json": "4ec5bc53004cdec905dd206b79ebde005dcac0614a4586f261ed06434d46c3d9",
+      "artifacts/stage2/gc-canary-fa020360/proteinmpnn_results.zip": "f2603936e88deddce73861a9cd6b99fec56148687332bd198f98e6cb567d32aa"
+    },
+    "source_directory": "artifacts/stage2/gc-canary-fa020360",
+    "source_promoted_candidates": [],
+    "source_summary_status": "no_candidates_promoted"
+  },
+  "source_promotion_decision_preserved": true,
+  "source_unchanged": true,
+  "status": "evaluation_complete_no_submission_csv",
+  "submission_csv_created": false
+}

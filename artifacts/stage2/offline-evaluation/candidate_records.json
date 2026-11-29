@@ -1,0 +1,263 @@
+[
+  {
+    "candidate_id": "gc_mpnn_001",
+    "caveats": [
+      "These are real generated sequences, not experimental binders or measured affinity predictions.",
+      "ProteinMPNN confidence is a sequence-design score, not binding confidence; no threshold is calibrated for this assay.",
+      "The backbone has no hotspot contact within 5 angstrom; tight interface packing remains unproven.",
+      "Both sequences have charged-residue features that require developability and non-specific-binding caveats.",
+      "High charged-residue fraction; assess solubility and non-specific binding risk",
+      "One amino acid is strongly overrepresented; assess sequence complexity",
+      "Zero ipSAE means no residue pairs passed the interface-confidence cutoffs. Physical proximity alone would not rescue a candidate without a confident intended interface.",
+      "Source analysis decision: do_not_promote_interface_evidence_insufficient. Policy eligibility is not scientific promotion.",
+      "Complex prediction used one seed and one sample; this is not independent validation.",
+      "Complex predictions have completed; A5, reversed-sequence decoy, and binder-alone controls remain unresolved."
+    ],
+    "evaluations": {
+      "complex_prediction": {
+        "analysis_path": "artifacts/stage2/gc-canary-fa020360/chai_001_analysis.json",
+        "analysis_sha256": "a33c7adcf27712f81e8e8ba681a10d70e61dc855f7494dd3e6997e425155e1f6",
+        "approval_id": "STAGE2-GC-CHAI-001-CORRECTED",
+        "archive_path": "artifacts/stage2/gc-canary-fa020360/chai_001_results.zip",
+        "archive_sha256": "b59104539060032281f659f362a1f58370bf3d26c34892f3a124554356c98ebd",
+        "evidence_status": "real_observed",
+        "job_name": "stage2-gc-chai-001-fa020360",
+        "normalized_request_digest": "324c1516c6c70d148f8db63fa0beb093b239e4cfe2b24161736aab8b5ce9162c",
+        "single_seed_single_sample": true,
+        "state": "weak"
+      },
+      "intended_epitope_check": {
+        "evidence_status": "computed_provisional",
+        "hotspots": [
+          {
+            "binder_residues_within_10_angstrom": [],
+            "binder_residues_within_5_angstrom": [],
+            "nearest_binder_distance_angstrom": 46.897,
+            "nearest_binder_residue": 12,
+            "position": 234
+          },
+          {
+            "binder_residues_within_10_angstrom": [],
+            "binder_residues_within_5_angstrom": [],
+            "nearest_binder_distance_angstrom": 43.611,
+            "nearest_binder_residue": 12,
+            "position": 235
+          },
+          {
+            "binder_residues_within_10_angstrom": [],
+            "binder_residues_within_5_angstrom": [],
+            "nearest_binder_distance_angstrom": 38.336,
+            "nearest_binder_residue": 12,
+            "position": 237
+          }
+        ],
+        "source_decision": "do_not_promote_interface_evidence_insufficient",
+        "state": "weak"
+      }
+    },
+    "evidence_status": "real_observed",
+    "metrics": {
+      "chai_aggregate_score": 0.17602403461933136,
+      "chai_avg_pae": 21.96574754676447,
+      "chai_avg_pde": 9.320660814989456,
+      "chai_avg_plddt": 0.6369217645511229,
+      "chai_binder_target_pairs_below_2_angstrom": 0,
+      "chai_hotspot_nearest_distances_angstrom": {
+        "234": 46.897,
+        "235": 43.611,
+        "237": 38.336
+      },
+      "chai_ipSAE_AB": 0.0,
+      "chai_ipSAE_AB_min": 0.0,
+      "chai_ipSAE_interface": 0.0,
+      "chai_iptm": 0.10570650547742844,
+      "chai_minimum_binder_target_distance_angstrom": 2.433,
+      "chai_pDockQ2_interface": 0.0087,
+      "chai_ptm": 0.45729413628578186,
+      "proteinmpnn_charged_fraction": 0.5571,
+      "proteinmpnn_hydrophobic_fraction": 0.3143,
+      "proteinmpnn_longest_homopolymer": 3,
+      "proteinmpnn_max_single_residue_fraction": 0.3286,
+      "proteinmpnn_nll_loss": 1.4032370818502027,
+      "proteinmpnn_overall_confidence": 0.2458,
+      "proteinmpnn_sequence_recovery": 0.0
+    },
+    "provenance": {
+      "chai_approval": "artifacts/stage2/gc-canary-fa020360/chai_001_corrected_approval.json",
+      "chai_live_record": "artifacts/stage2/gc-canary-fa020360/chai_001_live_record.json",
+      "input_sha256": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+      "mpnn_live_record": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_live_record.json",
+      "output_digest_kind": "sequence_ascii_sha256",
+      "output_sha256": "98f7bfab9a5a82ec6068a3668f18b77912771176a007ac1ac10c5fa2f5cfaf30",
+      "run_id": "gc-canary-fa020360",
+      "sequence_archive_path": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_results.zip",
+      "sequence_archive_sha256": "f2603936e88deddce73861a9cd6b99fec56148687332bd198f98e6cb567d32aa",
+      "source_path": "artifacts/stage2/gc-canary-fa020360/candidates.json"
+    },
+    "provider": {
+      "approval_id": "STAGE2-GC-MPNN-001",
+      "job_authorized": true,
+      "job_name": "stage2-gc-mpnn-fa020360",
+      "normalized_request_digest": "4ed6602a223431df5d021f6eaa0a5881633abda9dff5205c7a30f3a950bcebad",
+      "used": true,
+      "within_spend_cap": true
+    },
+    "schema_version": 1,
+    "sequence": "SLEELKKLLEEKEKKEAEEKEKEELEKLAEEYESLSPSEEERRKAILKEHDEATWQRIENLIAVKKYLEE",
+    "source_evidence_status": "real_observed_sequence_design_unvalidated_binding",
+    "source_promotion": {
+      "candidate_status": "do_not_promote_interface_evidence_insufficient",
+      "promoted": false,
+      "summary_status": "no_candidates_promoted"
+    },
+    "target": {
+      "chain": "A",
+      "evidence_status": "computed_provisional",
+      "hotspots": [
+        234,
+        235,
+        237
+      ],
+      "hotspots_present_with_observed_coordinates": true,
+      "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+      "site_certification": false
+    },
+    "unknowns": [
+      "A5, reversed-sequence decoy, and binder-alone control outcomes remain unresolved.",
+      "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+    ],
+    "work_completed": "ProteinMPNN designed this real sequence from the verified RFdiffusion backbone, and the named Chai job completed one target\u2013binder complex prediction."
+  },
+  {
+    "candidate_id": "gc_mpnn_002",
+    "caveats": [
+      "These are real generated sequences, not experimental binders or measured affinity predictions.",
+      "ProteinMPNN confidence is a sequence-design score, not binding confidence; no threshold is calibrated for this assay.",
+      "The backbone has no hotspot contact within 5 angstrom; tight interface packing remains unproven.",
+      "Both sequences have charged-residue features that require developability and non-specific-binding caveats.",
+      "High charged-residue fraction; assess solubility and non-specific binding risk",
+      "One amino acid is strongly overrepresented; assess sequence complexity",
+      "Zero ipSAE means no residue pairs passed the interface-confidence cutoffs. Physical proximity alone would not rescue a candidate without a confident intended interface.",
+      "Source analysis decision: do_not_promote_interface_evidence_insufficient. Policy eligibility is not scientific promotion.",
+      "Complex prediction used one seed and one sample; this is not independent validation.",
+      "Complex predictions have completed; A5, reversed-sequence decoy, and binder-alone controls remain unresolved."
+    ],
+    "evaluations": {
+      "complex_prediction": {
+        "analysis_path": "artifacts/stage2/gc-canary-fa020360/chai_002_analysis.json",
+        "analysis_sha256": "dec63f27ff193c8994eefa1c26f1ae91201e2522182a09f27165809e55a0210f",
+        "approval_id": "STAGE2-GC-CHAI-002-CORRECTED",
+        "archive_path": "artifacts/stage2/gc-canary-fa020360/chai_002_results.zip",
+        "archive_sha256": "7523c28944181d1c34b8061dad8e4b1f73eb2810dfe400f961b082ef01717967",
+        "evidence_status": "real_observed",
+        "job_name": "stage2-gc-chai-002-fa020360",
+        "normalized_request_digest": "2ab8cd86bb55c5efb458859e5c345a5d24b5ed2fff886a2f48a8da76d998e99e",
+        "single_seed_single_sample": true,
+        "state": "weak"
+      },
+      "intended_epitope_check": {
+        "evidence_status": "computed_provisional",
+        "hotspots": [
+          {
+            "binder_residues_within_10_angstrom": [],
+            "binder_residues_within_5_angstrom": [],
+            "nearest_binder_distance_angstrom": 16.877,
+            "nearest_binder_residue": 5,
+            "position": 234
+          },
+          {
+            "binder_residues_within_10_angstrom": [],
+            "binder_residues_within_5_angstrom": [],
+            "nearest_binder_distance_angstrom": 13.35,
+            "nearest_binder_residue": 5,
+            "position": 235
+          },
+          {
+            "binder_residues_within_10_angstrom": [
+              5,
+              9
+            ],
+            "binder_residues_within_5_angstrom": [],
+            "nearest_binder_distance_angstrom": 8.451,
+            "nearest_binder_residue": 5,
+            "position": 237
+          }
+        ],
+        "source_decision": "do_not_promote_interface_evidence_insufficient",
+        "state": "weak"
+      }
+    },
+    "evidence_status": "real_observed",
+    "metrics": {
+      "chai_aggregate_score": 0.17654946446418762,
+      "chai_avg_pae": 22.429172010908697,
+      "chai_avg_pde": 9.893666061963533,
+      "chai_avg_plddt": 0.6219091997879506,
+      "chai_binder_target_pairs_below_2_angstrom": 7,
+      "chai_hotspot_nearest_distances_angstrom": {
+        "234": 16.877,
+        "235": 13.35,
+        "237": 8.451
+      },
+      "chai_ipSAE_AB": 0.0,
+      "chai_ipSAE_AB_min": 0.0,
+      "chai_ipSAE_interface": 0.0,
+      "chai_iptm": 0.10960659384727478,
+      "chai_minimum_binder_target_distance_angstrom": 0.737,
+      "chai_pDockQ2_interface": 0.0086,
+      "chai_ptm": 0.4443208873271942,
+      "proteinmpnn_charged_fraction": 0.5857,
+      "proteinmpnn_hydrophobic_fraction": 0.2857,
+      "proteinmpnn_longest_homopolymer": 4,
+      "proteinmpnn_max_single_residue_fraction": 0.3,
+      "proteinmpnn_nll_loss": 1.4237885655474711,
+      "proteinmpnn_overall_confidence": 0.2408,
+      "proteinmpnn_sequence_recovery": 0.0143
+    },
+    "provenance": {
+      "chai_approval": "artifacts/stage2/gc-canary-fa020360/chai_002_corrected_approval.json",
+      "chai_live_record": "artifacts/stage2/gc-canary-fa020360/chai_002_live_record.json",
+      "input_sha256": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+      "mpnn_live_record": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_live_record.json",
+      "output_digest_kind": "sequence_ascii_sha256",
+      "output_sha256": "f704a199100dbf598d1bd0cd03002b2636e786f7a660260e30ef360d33bb3951",
+      "run_id": "gc-canary-fa020360",
+      "sequence_archive_path": "artifacts/stage2/gc-canary-fa020360/proteinmpnn_results.zip",
+      "sequence_archive_sha256": "f2603936e88deddce73861a9cd6b99fec56148687332bd198f98e6cb567d32aa",
+      "source_path": "artifacts/stage2/gc-canary-fa020360/candidates.json"
+    },
+    "provider": {
+      "approval_id": "STAGE2-GC-MPNN-001",
+      "job_authorized": true,
+      "job_name": "stage2-gc-mpnn-fa020360",
+      "normalized_request_digest": "4ed6602a223431df5d021f6eaa0a5881633abda9dff5205c7a30f3a950bcebad",
+      "used": true,
+      "within_spend_cap": true
+    },
+    "schema_version": 1,
+    "sequence": "SLEEILKELEKKKKEEEKKKEEEELKKLVEEMLALSPSKEERRKKILEKHNESYAKRLENRAAVEEFEKG",
+    "source_evidence_status": "real_observed_sequence_design_unvalidated_binding",
+    "source_promotion": {
+      "candidate_status": "do_not_promote_interface_evidence_insufficient",
+      "promoted": false,
+      "summary_status": "no_candidates_promoted"
+    },
+    "target": {
+      "chain": "A",
+      "evidence_status": "computed_provisional",
+      "hotspots": [
+        234,
+        235,
+        237
+      ],
+      "hotspots_present_with_observed_coordinates": true,
+      "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+      "site_certification": false
+    },
+    "unknowns": [
+      "A5, reversed-sequence decoy, and binder-alone control outcomes remain unresolved.",
+      "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown."
+    ],
+    "work_completed": "ProteinMPNN designed this real sequence from the verified RFdiffusion backbone, and the named Chai job completed one target\u2013binder complex prediction."
+  }
+]

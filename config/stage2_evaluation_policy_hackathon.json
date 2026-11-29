@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "policy_id": "stage2-hackathon-evaluation-2026-11-29T05-34-47Z",
+  "created_utc": "2026-11-29T05:34:47Z",
+  "status": "frozen",
+  "policy_mode": "hackathon_provisional",
+  "origin": {
+    "type": "deadline_driven_stage2_successor",
+    "reason": "Produce the best real, traceable, eligible hackathon deliverable available. Scientific weakness and incomplete optional validation lower evidence strength and normally rank, but do not automatically reject a candidate.",
+    "constitution_path": ".devin/rules/hackathon_constitution.md",
+    "pre_registered_before_gc_canary_metrics_review": true,
+    "review_type": "provisional_use",
+    "independent_scientific_certification": false
+  },
+  "supersedes": {
+    "document_id": "ROADMAP Stage 2 pilot and Stage 5 completeness baseline",
+    "path": "ROADMAP.md",
+    "sha256": "fcfc3311efe24ad23fa0531512f17c4d303649518508651ae97dc67f54bd2cc1",
+    "sections": ["Stage 2 — Prove one end-to-end pilot", "Stage 5 — Rank and package the submission"],
+    "scope": "This successor narrows only interpretations that would reject a real candidate solely for weak predictions or incomplete optional validation. It preserves the roadmap's integrity, provenance, ranking, and truthful-reporting requirements.",
+    "preserved_stage1_policy": {
+      "policy_id": "stage1-hackathon-provisional-2026-11-29T04-56-31Z",
+      "path": "config/site_decision_policy_hackathon.json",
+      "sha256": "7fb084360174b7c1d23bd0c1d9a21600f8e8c62be3d8c0e9b556279d80271d92"
+    }
+  },
+  "scope": {
+    "purpose": "Classify and rank real Stage 2 candidates into evaluated, partially evaluated, and unscreened fallback tiers while retaining every caveat and failed check.",
+    "candidate_claim": "Exploratory computational design only; not measured binding, affinity, or viral neutralisation.",
+    "large_generation_authorized": false,
+    "additional_provider_jobs_authorized": false,
+    "provider_rule": "Every provider job still requires separate explicit approval of its normalized request, input digest, and total spend cap.",
+    "target": {
+      "sha256": "fa02036018aab98515dccf313ce8476b2092621b999e6d0bc7fcbfdab0ab40e6",
+      "chain": "A",
+      "hotspots": [234, 235, 237],
+      "evidence_status": "computed_provisional",
+      "site_certification": false
+    }
+  },
+  "record_contract": {
+    "required_candidate_fields": ["candidate_id", "evidence_status", "sequence", "target", "provenance", "provider", "work_completed"],
+    "required_provenance_fields": ["run_id", "source_path", "input_sha256", "output_sha256"],
+    "provider_fields": ["used", "job_authorized", "within_spend_cap"],
+    "provider_job_name_required_when_used": true,
+    "digest_format": "64 lowercase hexadecimal SHA-256 characters",
+    "sequence": {
+      "alphabet": "ACDEFGHIKLMNPQRSTVWY",
+      "maximum_length": 250,
+      "single_bare_chain_only": true,
+      "tags_allowed": false
+    },
+    "evaluations": "A mapping from evaluation check ID to a record with evidence_status and state. Completed and weak real or computed-provisional checks are supporting; failed, missing, dry-run, mock, and unresolved checks are not supporting and are never upgraded."
+  },
+  "evaluation_checks": {
+    "complex_prediction": {"candidate_screen": true, "required_for_tier_a": true},
+    "binder_alone": {"candidate_screen": true, "required_for_tier_a": false},
+    "intended_epitope_check": {"candidate_screen": true, "required_for_tier_a": false},
+    "fold_consistency_check": {"candidate_screen": true, "required_for_tier_a": false},
+    "developability": {"candidate_screen": true, "required_for_tier_a": false},
+    "multi_seed": {"candidate_screen": true, "required_for_tier_a": false},
+    "second_model": {"candidate_screen": true, "required_for_tier_a": false},
+    "alternate_structure": {"candidate_screen": true, "required_for_tier_a": false},
+    "A5_control": {"candidate_screen": false, "required_for_tier_a": false},
+    "computational_decoys": {"candidate_screen": false, "required_for_tier_a": false}
+  },
+  "supporting_evidence_statuses": ["real_observed", "computed_provisional"],
+  "supporting_states": ["completed", "weak"],
+  "non_supporting_states": ["failed", "missing"],
+  "hard_stops": [
+    {"id": "non_real_candidate_evidence", "rule": "Reject mock, dry-run, unresolved, fabricated, or otherwise non-real candidate evidence. A real candidate may retain non-supporting mock or failed checks only when they are labelled and not counted as validation."},
+    {"id": "untraceable_provenance", "rule": "Reject missing candidate identity, work description, run/source paths, or invalid input/output digests."},
+    {"id": "wrong_target_identity", "rule": "Reject a target digest, chain, or hotspot set that differs from the frozen provisional target."},
+    {"id": "hotspots_missing_coordinates", "rule": "Reject selected hotspots that are not all verified present with observed coordinates in the target."},
+    {"id": "ineligible_sequence", "rule": "Reject empty, nonstandard-alphabet, multichain, tagged, or over-length submission sequences."},
+    {"id": "unapproved_provider_spend", "rule": "Reject provider-derived candidates without recorded job authorization, job identity, and compliance with the approved cap."}
+  ],
+  "advisory_not_hard_stops": [
+    "Low or suboptimal model scores",
+    "Weak but parseable geometry or interface packing",
+    "Only one prediction seed",
+    "No second model",
+    "No binder-alone prediction",
+    "No A5 control or computational decoys",
+    "Incomplete developability or alternate-structure checks",
+    "Uncertain assay conformation, glycan occupancy, domain boundaries, or tag placement",
+    "Failed or missing optional evaluations"
+  ],
+  "tiers": {
+    "A_evaluated": {
+      "rank_group": 0,
+      "rule": "A real eligible sequence has a supporting complex prediction and at least one other supporting candidate-specific structural check. Weak outcomes remain evaluated but carry their caveats."
+    },
+    "B_partially_evaluated": {
+      "rank_group": 1,
+      "rule": "A real eligible sequence has at least one supporting candidate-specific screen but does not meet Tier A completeness."
+    },
+    "C_generated_unscreened": {
+      "rank_group": 2,
+      "rule": "A real eligible traceable sequence has no supporting candidate-specific screen. It is a fallback only and has no established predicted binding mode."
+    },
+    "rejected": {
+      "rank_group": null,
+      "rule": "One or more integrity, identity, coordinate, provenance, eligibility, evidence-label, or provider-spend hard stops applies."
+    }
+  },
+  "ranking": {
+    "rule": "Sort by tier first, then apply the declared candidate metrics within each tier. Missing metrics remain null and are never treated as zero or favourable values. Weak scores affect ordering and caveats, not basic eligibility.",
+    "submission_cap": 50,
+    "quota": false,
+    "partial_or_weak_candidates_allowed": true,
+    "unscreened_fallback_allowed": true,
+    "claim_rule": "Do not call any tier experimentally validated, an affinity measurement, or proof of binding or neutralisation."
+  },
+  "caveat_ledger": {
+    "required_for_every_non_rejected_candidate": true,
+    "required_fields": [
+      "what_was_done",
+      "evidence_type",
+      "source_input_digest",
+      "source_output_digest",
+      "unknowns",
+      "missing_checks",
+      "failed_checks",
+      "weak_checks",
+      "interpretation_limitations"
+    ],
+    "generation_rule": "The evaluator derives the ledger from the candidate record, checks, and supplied caveats. Missing optional checks are listed explicitly and do not themselves cause rejection."
+  }
+}

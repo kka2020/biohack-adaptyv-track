@@ -1,0 +1,129 @@
+{
+  "calibration_discrepancy": {
+    "cause": "unresolved",
+    "interpretation": "Physical A5 contact coexists with zero interface confidence. This is not proof of a wrong pose, a broken ipSAE implementation, or candidate non-binding.",
+    "ipSAE": 0.0,
+    "physical_pose_present": true
+  },
+  "candidate_promotion_blocked_by_failed_control": true,
+  "candidate_submission_recommended": false,
+  "candidate_tiers_changed": false,
+  "controls": {
+    "A5_control": {
+      "control_passed": false,
+      "evidence_status": "real_observed_analysis_with_provisional_interpretation",
+      "footprint_coverage_within_10_angstrom": 0.7917,
+      "interpretation": "The known A5 interface does not pass the current Chai/ipSAE control. Candidate failures cannot be interpreted as evidence against binding. Physical proximity is checked separately to distinguish pose failure from scoring-adapter failure.",
+      "metrics": {
+        "aggregate_score": 0.1648809015750885,
+        "avg_pae": 23.352669197157798,
+        "avg_plddt": 0.6683316395130907,
+        "ipSAE_AB": 0.0,
+        "ipSAE_interface": 0.0,
+        "iptm": 0.10790693014860153,
+        "ptm": 0.3927767872810364
+      },
+      "physical_pose_present": true,
+      "pipeline_usable_for_candidate_ranking": false,
+      "provenance": {
+        "analysis_path": "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json",
+        "analysis_sha256": "7e4a4406a6e84b9577cf09975566d7039e3e43b6912d037c31d0c63c248453fb",
+        "approval_id": "STAGE2-GC-A5-CONTROL-001",
+        "archive_path": "artifacts/stage2/gc-canary-fa020360/a5_control_results.zip",
+        "archive_sha256": "791b5178e4ff4c63b63323534a78bc5d5ebeb85aa071bb2fafca595ec2efccea",
+        "job_name": "stage2-gc-chai-a5-control-fa020360",
+        "normalized_request_digest": "c19c9cddaaa745e8da9219c2c2ea5b4b9daccbe500c69ed3af31550852225e71"
+      },
+      "selected_matrix_outcome": {
+        "candidate_action": "Investigate the instrument before interpreting candidate negatives or positives.",
+        "interpretation": "The scoring or prediction pipeline may be miscalibrated for this system, so candidate zeros cannot be treated as clean scientific rejection.",
+        "observation": "A5 also has ipSAE zero or no intended interface"
+      },
+      "state": "weak",
+      "status": "physical_pose_present_but_ipsae_zero"
+    },
+    "binder_alone": {
+      "candidate_id": "gc_mpnn_001",
+      "evidence_status": "real_observed_analysis_with_provisional_interpretation",
+      "interpretation": "The sequence shows some ability to fold by itself, but this does not rescue its failed target-interface prediction and is not evidence of binding.",
+      "metrics": {
+        "aggregate_score": 0.10827231407165527,
+        "avg_pae": 7.0359977230064725,
+        "avg_pde": 2.1803737163969448,
+        "avg_plddt": 0.7787035592964717,
+        "ptm": 0.5413615703582764
+      },
+      "provenance": {
+        "analysis_path": "artifacts/stage2/gc-canary-fa020360/monomer_001_analysis.json",
+        "analysis_sha256": "74351642f4dc3d2c89f4736072a726f00260095b233b59a793d7919f25547c12",
+        "approval_id": "STAGE2-GC-MONOMER-001-CORRECTED-V2",
+        "archive_path": "artifacts/stage2/gc-canary-fa020360/monomer_001_results.zip",
+        "archive_sha256": "70ab713de408151c7cdcbedef26d2965fb97752d5ed09d3d8bdfca7bfe4a19bb",
+        "job_name": "stage2-gc-chai-monomer-001-fa020360",
+        "normalized_request_digest": "67503000328c502a44c5a6d18da61fed9dbb92907536efae48370847068642a4"
+      },
+      "selected_matrix_outcome": {
+        "candidate_action": "Record foldability separately from interface evidence.",
+        "interpretation": "Sequence foldability is supported computationally, while target binding remains unproven.",
+        "observation": "Binder-alone structure is self-consistent with the designed backbone"
+      },
+      "self_consistency_ca_rmsd_angstrom": 2.477,
+      "state": "completed",
+      "status": "monomer_fold_plausible_but_binding_unsupported"
+    },
+    "reversed_sequence_decoy": {
+      "evidence_status": "real_observed_analysis_with_provisional_interpretation",
+      "expected_decoy_result_observed": true,
+      "experimental_negative": false,
+      "interpretation": "The reversed sequence scores zero as expected, but this does not validate the pipeline because the known A5 binder also scores zero despite substantial physical contact with its known site.",
+      "metrics": {
+        "aggregate_score": 0.1659119427204132,
+        "avg_pae": 22.12072876802057,
+        "avg_plddt": 0.638274783597273,
+        "ipSAE_AB": 0.0,
+        "ipSAE_interface": 0.0,
+        "iptm": 0.09322846680879593,
+        "ptm": 0.45664578676223755
+      },
+      "provenance": {
+        "analysis_path": "artifacts/stage2/gc-canary-fa020360/decoy_001_analysis.json",
+        "analysis_sha256": "3706e506fe3dba684cd78517cd72897513a428c17d502ac90f4fda1c090e81eb",
+        "approval_id": "STAGE2-GC-DECOY-001",
+        "archive_path": "artifacts/stage2/gc-canary-fa020360/decoy_001_results.zip",
+        "archive_sha256": "51d1024e5bf0d10a75d627a019c2f7a3defcb08df8cb5f7ed79e76538dde369e",
+        "job_name": "stage2-gc-chai-decoy-001-fa020360",
+        "normalized_request_digest": "e389c394cf6724f93a6badf5ea229c049ddbc8d2aa878a25ef8c05e8d55abf8a"
+      },
+      "selected_matrix_outcome": {
+        "candidate_action": "Retain the control caveat and evaluate candidates on their own evidence.",
+        "interpretation": "This is consistent with useful pipeline behavior but does not prove specificity.",
+        "observation": "The decoy receives a weak interface score"
+      },
+      "state": "weak",
+      "status": "decoy_ipsae_zero_expected_but_control_not_validating"
+    }
+  },
+  "matrix_sha256": "a9b572f5a864ed9547360c2018fd1af6584180b8a17b85a3627e2c85986fd888",
+  "new_provider_jobs_requested": false,
+  "next_action": "Review the A5 physical-pose versus zero-confidence discrepancy before new designs or candidate submission; do not resubmit completed jobs.",
+  "pipeline_usable_for_candidate_ranking": false,
+  "schema_version": 1,
+  "source_digests": {
+    "artifacts/stage2/gc-canary-fa020360/a5_control_analysis.json": "7e4a4406a6e84b9577cf09975566d7039e3e43b6912d037c31d0c63c248453fb",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_live_record.json": "6cb039982bd74c194d26880c294445b68b262034a5080819ab9107bb2de887d5",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_normalized_approval.json": "3d542b684c7016dd1cd732e912a9e5f299ca075098208ce11f1af0f6a8b3f928",
+    "artifacts/stage2/gc-canary-fa020360/a5_control_results.zip": "791b5178e4ff4c63b63323534a78bc5d5ebeb85aa071bb2fafca595ec2efccea",
+    "artifacts/stage2/gc-canary-fa020360/candidates.json": "d89ca542ac5d12a46a7f684947b8ada64c5c50ff380eff1c3cd16f6dba65537a",
+    "artifacts/stage2/gc-canary-fa020360/decoy_001_analysis.json": "3706e506fe3dba684cd78517cd72897513a428c17d502ac90f4fda1c090e81eb",
+    "artifacts/stage2/gc-canary-fa020360/decoy_001_live_record.json": "9e83caa357c0dfa24faf7fdf497cd98adbe6fcbdbf9b5e2afd19e6d2c835171e",
+    "artifacts/stage2/gc-canary-fa020360/decoy_001_normalized_approval.json": "12213470cc014a898d937991163c54b0e7e49e8442b4fb9762217f33566e301b",
+    "artifacts/stage2/gc-canary-fa020360/decoy_001_results.zip": "51d1024e5bf0d10a75d627a019c2f7a3defcb08df8cb5f7ed79e76538dde369e",
+    "artifacts/stage2/gc-canary-fa020360/monomer_001_analysis.json": "74351642f4dc3d2c89f4736072a726f00260095b233b59a793d7919f25547c12",
+    "artifacts/stage2/gc-canary-fa020360/monomer_001_corrected_v2_approval.json": "d12c7e664d8fe832bd9369a8b9db2d2ba8d79c7d8806611a4042037dc5da5f9b",
+    "artifacts/stage2/gc-canary-fa020360/monomer_001_live_record.json": "fb1bd252e55124d93052ef99f731caa8a9dbdd89b613ee304ab76e8f1303c32c",
+    "artifacts/stage2/gc-canary-fa020360/monomer_001_results.zip": "70ab713de408151c7cdcbedef26d2965fb97752d5ed09d3d8bdfca7bfe4a19bb",
+    "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json": "a9b572f5a864ed9547360c2018fd1af6584180b8a17b85a3627e2c85986fd888",
+    "artifacts/stage2/offline-evaluation/evaluation.json": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a"
+  },
+  "status": "control_failed_no_candidate_submission"
+}

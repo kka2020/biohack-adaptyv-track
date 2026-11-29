@@ -1,0 +1,70 @@
+{
+  "control_results_read": false,
+  "controls": {
+    "A5_control": {
+      "job_name": "stage2-gc-chai-a5-control-fa020360",
+      "outcomes": [
+        {
+          "candidate_action": "Retain candidate evidence with its caveats; do not promote automatically.",
+          "interpretation": "The pipeline can recover a known binder, making weak candidate interfaces more meaningful.",
+          "observation": "A confident intended A5 interface is recovered"
+        },
+        {
+          "candidate_action": "Investigate the instrument before interpreting candidate negatives or positives.",
+          "interpretation": "The scoring or prediction pipeline may be miscalibrated for this system, so candidate zeros cannot be treated as clean scientific rejection.",
+          "observation": "A5 also has ipSAE zero or no intended interface"
+        }
+      ],
+      "purpose": "Test whether the same prediction and scoring pipeline recovers a known A5 interface without supplying its known pose as a template.",
+      "status": "unresolved"
+    },
+    "binder_alone": {
+      "candidate_id": "gc_mpnn_001",
+      "job_name": "stage2-gc-chai-monomer-001-fa020360",
+      "outcomes": [
+        {
+          "candidate_action": "Record foldability separately from interface evidence.",
+          "interpretation": "Sequence foldability is supported computationally, while target binding remains unproven.",
+          "observation": "Binder-alone structure is self-consistent with the designed backbone"
+        },
+        {
+          "candidate_action": "Record the folding caveat; do not describe the candidate as a validated binder.",
+          "interpretation": "A sequence or folding problem may explain the weak complex interface.",
+          "observation": "Binder-alone structure is inconsistent with the designed backbone"
+        }
+      ],
+      "purpose": "Check whether the designed binder is predicted to retain a coherent fold without Gc; this does not test binding.",
+      "status": "unresolved"
+    },
+    "reversed_sequence_decoy": {
+      "job_name": "stage2-gc-chai-decoy-001-fa020360",
+      "outcomes": [
+        {
+          "candidate_action": "Investigate before trusting any positive candidate result.",
+          "interpretation": "The pipeline may reward nonspecific or implausible interfaces.",
+          "observation": "The decoy receives a strong intended-interface score"
+        },
+        {
+          "candidate_action": "Retain the control caveat and evaluate candidates on their own evidence.",
+          "interpretation": "This is consistent with useful pipeline behavior but does not prove specificity.",
+          "observation": "The decoy receives a weak interface score"
+        }
+      ],
+      "purpose": "Check for obviously nonspecific interface scores using a computational decoy, not an experimentally verified negative.",
+      "source_candidate": "gc_mpnn_001",
+      "status": "unresolved"
+    }
+  },
+  "created_utc": "2026-11-29T05:56:41Z",
+  "matrix_id": "stage2-control-interpretation-2026-11-29",
+  "predeclared_before_control_result_review": true,
+  "rules": [
+    "One seed and one sample are not independent experimental validation.",
+    "A computational decoy is not an experimentally verified negative control.",
+    "Control outcomes inform interpretation but do not automatically promote or reject a candidate.",
+    "Preserve the source no_candidates_promoted decision until a separately documented review.",
+    "Prediction confidence is not measured affinity or proof of binding or viral neutralisation."
+  ],
+  "schema_version": 1,
+  "source_candidate_status": "no_candidates_promoted"
+}

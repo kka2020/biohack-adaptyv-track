@@ -1,0 +1,178 @@
+{
+  "candidate_count": 2,
+  "evidence_claim": "Exploratory computational design only; not measured binding, affinity, or viral neutralisation.",
+  "policy_id": "stage2-hackathon-evaluation-2026-11-29T05-44-44Z",
+  "policy_sha256": "0640440872a63a15b0e231a539054c4ced5250b45719d14b41500a912c751233",
+  "results": [
+    {
+      "candidate_id": "gc_mpnn_001",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "These are real generated sequences, not experimental binders or measured affinity predictions.",
+          "ProteinMPNN confidence is a sequence-design score, not binding confidence; no threshold is calibrated for this assay.",
+          "The backbone has no hotspot contact within 5 angstrom; tight interface packing remains unproven.",
+          "Both sequences have charged-residue features that require developability and non-specific-binding caveats.",
+          "High charged-residue fraction; assess solubility and non-specific binding risk",
+          "One amino acid is strongly overrepresented; assess sequence complexity",
+          "Zero ipSAE means no residue pairs passed the interface-confidence cutoffs. Physical proximity alone would not rescue a candidate without a confident intended interface.",
+          "Source analysis decision: do_not_promote_interface_evidence_insufficient. Policy eligibility is not scientific promotion.",
+          "Complex prediction used one seed and one sample; this is not independent validation.",
+          "Complex predictions have completed; A5, reversed-sequence decoy, and binder-alone controls remain unresolved.",
+          "Sequence-only charge, complexity, and hydrophobic heuristics do not establish expression, exposure, aggregation, folding, or binding.",
+          "Sequence-only checks cannot distinguish intended residues from an in-alphabet purification tag; tag removal must be verified from provenance.",
+          "Model confidence and structural scores are not measured affinity or proof of binding.",
+          "Weak check outcomes are retained as limitations rather than converted into passes."
+        ],
+        "missing_checks": [
+          "binder_alone",
+          "fold_consistency_check",
+          "multi_seed",
+          "second_model",
+          "alternate_structure",
+          "A5_control",
+          "computational_decoys"
+        ],
+        "source_input_digest": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+        "source_output_digest": "98f7bfab9a5a82ec6068a3668f18b77912771176a007ac1ac10c5fa2f5cfaf30",
+        "unknowns": [
+          "A5, reversed-sequence decoy, and binder-alone control outcomes remain unresolved.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "complex_prediction",
+          "intended_epitope_check"
+        ],
+        "what_was_done": "ProteinMPNN designed this real sequence from the verified RFdiffusion backbone, and the named Chai job completed one target\u2013binder complex prediction."
+      },
+      "eligible": true,
+      "hard_stops": [],
+      "metrics": {
+        "chai_aggregate_score": 0.17602403461933136,
+        "chai_avg_pae": 21.96574754676447,
+        "chai_avg_pde": 9.320660814989456,
+        "chai_avg_plddt": 0.6369217645511229,
+        "chai_binder_target_pairs_below_2_angstrom": 0,
+        "chai_hotspot_nearest_distances_angstrom": {
+          "234": 46.897,
+          "235": 43.611,
+          "237": 38.336
+        },
+        "chai_ipSAE_AB": 0.0,
+        "chai_ipSAE_AB_min": 0.0,
+        "chai_ipSAE_interface": 0.0,
+        "chai_iptm": 0.10570650547742844,
+        "chai_minimum_binder_target_distance_angstrom": 2.433,
+        "chai_pDockQ2_interface": 0.0087,
+        "chai_ptm": 0.45729413628578186,
+        "proteinmpnn_charged_fraction": 0.5571,
+        "proteinmpnn_hydrophobic_fraction": 0.3143,
+        "proteinmpnn_longest_homopolymer": 3,
+        "proteinmpnn_max_single_residue_fraction": 0.3286,
+        "proteinmpnn_nll_loss": 1.4032370818502027,
+        "proteinmpnn_overall_confidence": 0.2458,
+        "proteinmpnn_sequence_recovery": 0.0,
+        "sequence_cysteine_count": 0,
+        "sequence_distinct_residues": 16,
+        "sequence_hydrophobic_fraction": 0.314286,
+        "sequence_length": 70,
+        "sequence_max_homopolymer": 3,
+        "sequence_max_hydrophobic_run": 4,
+        "sequence_max_residue_fraction": 0.328571,
+        "sequence_net_charge": -9
+      },
+      "rank_group": 0,
+      "submission_eligible": true,
+      "tier": "A_evaluated"
+    },
+    {
+      "candidate_id": "gc_mpnn_002",
+      "caveat_ledger": {
+        "evidence_type": "real_observed",
+        "failed_checks": [],
+        "interpretation_limitations": [
+          "These are real generated sequences, not experimental binders or measured affinity predictions.",
+          "ProteinMPNN confidence is a sequence-design score, not binding confidence; no threshold is calibrated for this assay.",
+          "The backbone has no hotspot contact within 5 angstrom; tight interface packing remains unproven.",
+          "Both sequences have charged-residue features that require developability and non-specific-binding caveats.",
+          "High charged-residue fraction; assess solubility and non-specific binding risk",
+          "One amino acid is strongly overrepresented; assess sequence complexity",
+          "Zero ipSAE means no residue pairs passed the interface-confidence cutoffs. Physical proximity alone would not rescue a candidate without a confident intended interface.",
+          "Source analysis decision: do_not_promote_interface_evidence_insufficient. Policy eligibility is not scientific promotion.",
+          "Complex prediction used one seed and one sample; this is not independent validation.",
+          "Complex predictions have completed; A5, reversed-sequence decoy, and binder-alone controls remain unresolved.",
+          "Sequence-only charge, complexity, and hydrophobic heuristics do not establish expression, exposure, aggregation, folding, or binding.",
+          "Sequence-only checks cannot distinguish intended residues from an in-alphabet purification tag; tag removal must be verified from provenance.",
+          "Model confidence and structural scores are not measured affinity or proof of binding.",
+          "Weak check outcomes are retained as limitations rather than converted into passes."
+        ],
+        "missing_checks": [
+          "binder_alone",
+          "fold_consistency_check",
+          "multi_seed",
+          "second_model",
+          "alternate_structure",
+          "A5_control",
+          "computational_decoys"
+        ],
+        "source_input_digest": "c096d25e85fee7cc129a5e0655452a0ea36c097d36e9556fd9161dc9892560ec",
+        "source_output_digest": "f704a199100dbf598d1bd0cd03002b2636e786f7a660260e30ef360d33bb3951",
+        "unknowns": [
+          "A5, reversed-sequence decoy, and binder-alone control outcomes remain unresolved.",
+          "Expression, experimental binding, affinity, specificity, and viral neutralisation remain unknown.",
+          "Experimental binding, affinity, and viral neutralisation remain unobserved."
+        ],
+        "weak_checks": [
+          "complex_prediction",
+          "intended_epitope_check"
+        ],
+        "what_was_done": "ProteinMPNN designed this real sequence from the verified RFdiffusion backbone, and the named Chai job completed one target\u2013binder complex prediction."
+      },
+      "eligible": true,
+      "hard_stops": [],
+      "metrics": {
+        "chai_aggregate_score": 0.17654946446418762,
+        "chai_avg_pae": 22.429172010908697,
+        "chai_avg_pde": 9.893666061963533,
+        "chai_avg_plddt": 0.6219091997879506,
+        "chai_binder_target_pairs_below_2_angstrom": 7,
+        "chai_hotspot_nearest_distances_angstrom": {
+          "234": 16.877,
+          "235": 13.35,
+          "237": 8.451
+        },
+        "chai_ipSAE_AB": 0.0,
+        "chai_ipSAE_AB_min": 0.0,
+        "chai_ipSAE_interface": 0.0,
+        "chai_iptm": 0.10960659384727478,
+        "chai_minimum_binder_target_distance_angstrom": 0.737,
+        "chai_pDockQ2_interface": 0.0086,
+        "chai_ptm": 0.4443208873271942,
+        "proteinmpnn_charged_fraction": 0.5857,
+        "proteinmpnn_hydrophobic_fraction": 0.2857,
+        "proteinmpnn_longest_homopolymer": 4,
+        "proteinmpnn_max_single_residue_fraction": 0.3,
+        "proteinmpnn_nll_loss": 1.4237885655474711,
+        "proteinmpnn_overall_confidence": 0.2408,
+        "proteinmpnn_sequence_recovery": 0.0143,
+        "sequence_cysteine_count": 0,
+        "sequence_distinct_residues": 15,
+        "sequence_hydrophobic_fraction": 0.285714,
+        "sequence_length": 70,
+        "sequence_max_homopolymer": 4,
+        "sequence_max_hydrophobic_run": 4,
+        "sequence_max_residue_fraction": 0.3,
+        "sequence_net_charge": -1
+      },
+      "rank_group": 0,
+      "submission_eligible": true,
+      "tier": "A_evaluated"
+    }
+  ],
+  "schema_version": 1,
+  "tier_counts": {
+    "A_evaluated": 2
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "plan_id": "stage2-behavior-preserving-refactor-2026-11-29T06-01-54Z",
+  "created_utc": "2026-11-29T06:01:54Z",
+  "status": "active",
+  "goal": "Improve separation of source snapshotting, provider/approval validation, candidate mapping, and orchestration without changing scientific policy, evidence labels, public commands, artifact schemas, or real evaluation outputs.",
+  "baseline": {
+    "git_commit_at_inspection": "cd29026bdecd633a66ea4c17c8dd490eac5cbd38",
+    "working_tree": "Contains separate uncommitted offline-tooling and other-agent artifacts; no broad staging or branch switching is permitted.",
+    "stage2_tests": "67/67 passed",
+    "full_tests": "143/143 passed",
+    "golden_outputs": {
+      "candidate_records": {
+        "path": "artifacts/stage2/offline-evaluation/candidate_records.json",
+        "sha256": "7aa31227a0ce34ea5789ca970815b181776892a6e2551237c896c266c83f4c29"
+      },
+      "evaluation": {
+        "path": "artifacts/stage2/offline-evaluation/evaluation.json",
+        "sha256": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a"
+      },
+      "control_results": {
+        "path": "artifacts/stage2/control-review/control_results.json",
+        "sha256": "ca9216b13ee719047b80388a04b5ad39b47e29c2ca5b30bcce6a98dbb00c0f09"
+      }
+    },
+    "timestamped_outputs_not_byte_stable": [
+      "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json",
+      "artifacts/stage2/offline-evaluation/integration_summary.json"
+    ]
+  },
+  "public_contracts": [
+    "PYTHONPATH=src .venv/bin/python -m stage2 evaluate remains available with existing arguments.",
+    "PYTHONPATH=src .venv/bin/python -m stage2.real_integration remains available with existing arguments.",
+    "Policy v2 remains digest 0640440872a63a15b0e231a539054c4ced5250b45719d14b41500a912c751233; the original remains preserved.",
+    "Evidence statuses, candidate tiers, hard stops, caveat ledgers, and source no-promotion decisions retain their meanings.",
+    "Candidate records and evaluation JSON remain deterministic and byte-identical after behavior-preserving refactors.",
+    "No provider calls, real submission CSV, or edits to other-agent source artifacts occur in this workstream."
+  ],
+  "modules": [
+    {
+      "path": "src/stage2/evaluation_policy.py",
+      "role": "Pure candidate integrity checks, evidence tiers, and caveat ledgers",
+      "dependencies": ["Python standard library"],
+      "refactor_priority": "low_keep_stable"
+    },
+    {
+      "path": "src/stage2/submission.py",
+      "role": "Pure submission validation, deterministic ordering, and CSV serialization plus atomic file output",
+      "dependencies": ["stage1.util", "stage2.sequence"],
+      "refactor_priority": "low_keep_stable"
+    },
+    {
+      "path": "src/stage2/real_records.py",
+      "role": "Source snapshots, digest verification, provider/approval checks, Chai analysis reconciliation, metric mapping, and candidate construction",
+      "dependencies": ["stage1.util", "stage2.candidates"],
+      "largest_function": "adapt_candidate_records: 146 lines",
+      "refactor_priority": "high_first_split"
+    },
+    {
+      "path": "src/stage2/real_integration.py",
+      "role": "Real-integration orchestration and CLI",
+      "dependencies": ["stage1.util", "stage2.cli", "stage2.control_matrix", "stage2.evaluation_policy", "stage2.real_records", "stage2.sequence"],
+      "refactor_priority": "medium_review_after_source_split"
+    },
+    {
+      "path": "src/stage2/cli.py",
+      "role": "Evaluation and submission orchestration and CLI",
+      "dependencies": ["stage1.util", "stage2.candidates", "stage2.evaluation_policy", "stage2.sequence", "stage2.submission"],
+      "largest_function": "run_evaluation: 69 lines",
+      "refactor_priority": "medium_do_not_merge_with_real_integration_without_a_characterized_contract"
+    }
+  ],
+  "active_exclusions": [
+    "src/stage1/provider/ and live provider records",
+    "src/stage1/report.py and tests/test_report.py while owned by the other agent",
+    "artifacts/stage2/gc-canary-fa020360/ source bytes",
+    "Frozen policy contents and scientific thresholds",
+    "Large Stage 1 rewrites"
+  ],
+  "control_checkpoint": {
+    "status": "All seven provider jobs are terminal in the local handoff.",
+    "candidate_submission_recommended": false,
+    "a5_result": "Substantial physical footprint but ipSAE zero; the positive-control confidence check failed and requires calibration/scoring review.",
+    "adapter_rule": "Apply the predeclared control matrix without automatically changing candidate tiers or promotion decisions.",
+    "new_provider_jobs": "Not authorized or needed for this refactor workstream."
+  },
+  "ordered_steps": [
+    {
+      "id": "architecture_and_control_characterization",
+      "action": "Record this map and add A5, decoy, monomer, running/failed/malformed, provenance-mismatch, and no-promotion-upgrade tests.",
+      "risk": "low",
+      "acceptance": "New control tests pass and existing golden outputs remain unchanged."
+    },
+    {
+      "id": "isolated_checkpoint",
+      "action": "Move review transcripts to permanent reviewed storage and create a path-limited checkpoint containing only declared offline-workstream files.",
+      "risk": "medium_requires_exact_allowlist",
+      "acceptance": "Staged paths contain no other-agent modifications, credentials, signed URLs, or active provider outputs."
+    },
+    {
+      "id": "split_source_snapshotting",
+      "action": "Move SourceDocuments and path/digest helpers from real_records.py into source_documents.py; keep adapter behavior unchanged.",
+      "risk": "low_after_checkpoint",
+      "acceptance": "Golden candidate_records.json and evaluation.json SHA-256 values remain identical and all tests pass."
+    },
+    {
+      "id": "later_validation_cleanup",
+      "action": "Consider separating provider/approval validation from candidate mapping and clarifying multi-file orchestration only after the first split is verified.",
+      "risk": "medium_requires_separate_commit"
+    },
+    {
+      "id": "later_stage1_refactor",
+      "action": "Consider larger Stage 1 modules only after the other agent supplies a stable handoff and ownership is released.",
+      "risk": "high_currently_blocked"
+    }
+  ],
+  "review_evidence": {
+    "current_transcripts": [
+      "artifacts/stage2/implementation-review/initial-review-session.json",
+      "artifacts/stage2/implementation-review/final-review-session.json"
+    ],
+    "permanent_directory": "artifacts/stage2/implementation-review/",
+    "requirement": "Complete: transcripts have permanent paths and SHA-256 records; the staged checkpoint passed a high-confidence secret scan with zero findings."
+  }
+}

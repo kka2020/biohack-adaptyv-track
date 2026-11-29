@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "stage": 2,
+  "created_utc": "2026-11-29T05:34:47Z",
+  "requirements": {
+    "path": "ROADMAP.md",
+    "lines": "78-90",
+    "hackathon_constitution": ".devin/rules/hackathon_constitution.md",
+    "note": "Use the smallest real end-to-end pilot that the approved jobs can support. Missing optional validation and weak results are caveats, not permission to fabricate, mislabel, or submit ineligible outputs."
+  },
+  "active_canary": {
+    "run_id": "gc-canary-fa020360",
+    "handoff_path": "artifacts/stage2/gc-canary-fa020360/handoff.json",
+    "job_name": "stage2-gc-rfdiffusion-fa020360",
+    "status_at_split_creation": "running",
+    "provider_job_cap": 1,
+    "rule": "Poll and download only the existing accepted job. Never resubmit it, start a variant, or infer additional authorization from this offline work split."
+  },
+  "workers": {
+    "canary_provider_agent": {
+      "owner": "other_running_agent",
+      "owned_paths": [
+        "artifacts/stage2/gc-canary-fa020360/",
+        "artifacts/stage2/latest.json",
+        "artifacts/stage1/audit-e293c149206e3e48/provider_account/",
+        "src/stage1/provider/live_baseline.py",
+        "src/stage1/provider/live_variant.py",
+        "src/stage1/report.py",
+        "tests/test_report.py"
+      ],
+      "responsibilities": [
+        "Own the existing canary lifecycle, polling, output download, provider records, and live evidence labels.",
+        "Preserve approved job caps and record terminal states, real outputs, failures, runtime, and billing only when observed.",
+        "Read config/stage2_evaluation_policy_hackathon.json after its status becomes frozen; do not edit the offline policy workstream's files."
+      ],
+      "forbidden": [
+        "Duplicate or automatically retry the canary",
+        "Start additional designs, verification, samples, seeds, or variants without separate explicit approval",
+        "Read or expose credentials for the offline policy workstream"
+      ]
+    },
+    "offline_evaluation_policy_agent": {
+      "owner": "Devin",
+      "owned_paths": [
+        ".devin/orchestration/stage2/workstreams.json",
+        ".devin/orchestration/stage2/refactor_plan.json",
+        ".devin/agents/stage2-implementation-reviewer.md",
+        "config/stage2_evaluation_policy_hackathon.json",
+        "config/stage2_evaluation_policy_hackathon_v2.json",
+        "artifacts/stage2/offline-evaluation/",
+        "artifacts/stage2/control-review/",
+        "artifacts/stage2/implementation-review/",
+        "src/stage2/",
+        "tests/test_stage2_*.py"
+      ],
+      "responsibilities": [
+        "Create a successor hackathon policy that keeps scientific quality checks advisory while retaining integrity, identity, eligibility, provenance, and spend hard stops.",
+        "Implement a deterministic offline candidate evaluator and tests for evaluated, partial, unscreened, and rejected records.",
+        "Require plain-language caveat ledgers and preserve missing or failed evaluations without upgrading their evidence status.",
+        "Implement offline candidate intake, sequence preflight, an evaluation CLI, and submission validation/export using only synthetic fixtures until real sequence records arrive.",
+        "Obtain a fresh independent DeepSeek V4 Pro implementation review before marking the tooling ready for integration.",
+        "Adapt the two static real ProteinMPNN/Chai candidates into policy records with digest, provenance, and source-promotion checks, then run evaluation-only integration without a real submission CSV.",
+        "Predeclare the A5, reversed-sequence decoy, and binder-alone interpretation matrix without reading or changing the running control results."
+      ],
+      "forbidden": [
+        "Provider or network calls",
+        "Polling, downloading, editing, or deleting the active canary outputs",
+        "Editing Stage 1 artifacts, shared reports, AGENTS.md, provider code, or other pre-existing modified files",
+        "Generating real candidates, assigning real binding claims, or creating any real submission CSV during this evaluation-only integration; fixture-only CSVs in tests are permitted",
+        "Committing or staging the other agent's changes"
+      ]
+    }
+  },
+  "policy_handoff": {
+    "path": "config/stage2_evaluation_policy_hackathon_v2.json",
+    "status": "frozen",
+    "sha256": "0640440872a63a15b0e231a539054c4ced5250b45719d14b41500a912c751233",
+    "supersedes": {
+      "path": "config/stage2_evaluation_policy_hackathon.json",
+      "sha256": "859307808e199ac742951faafeb925d939eb3725db8aae795038cfc001efb7cc",
+      "scope": "Ordering clarification only; the original frozen policy remains preserved and its eligibility, tiers, hard stops, and caveats are unchanged."
+    },
+    "evaluator": "src/stage2/evaluation_policy.py",
+    "tests": [
+      "tests/test_stage2_evaluation_policy.py",
+      "tests/test_stage2_review_regressions.py"
+    ],
+    "frozen_utc": "2026-11-29T05:44:44Z",
+    "verification": "55/55 Stage 2 tests passed; 131/131 full repository tests passed; compileall and pip check passed; second fresh DeepSeek V4 Pro review returned READY for offline integration.",
+    "limitations": [
+      "The evaluator classifies candidate records; it does not parse provider archives, poll jobs, or independently recalculate structural coordinates and model metrics.",
+      "Target coordinate trust comes from the digest-bound Stage 1 verification record. No real candidate sequence was inspected or exported by this workstream.",
+      "This is a provisional-use hackathon policy, not independent scientific certification or permission for additional provider jobs."
+    ],
+    "integration_rule": "Use v2 and verify its SHA-256. The original remains preserved for provenance. Later changes require a new successor ID and supersedes relationship; do not silently rewrite either frozen policy."
+  },
+  "implementation_handoff": {
+    "status": "ready_for_offline_integration",
+    "components": [
+      "Candidate-record builder and local sequence preflight",
+      "Offline evaluation CLI",
+      "Submission validator and deterministic exporter"
+    ],
+    "integration_command": "PYTHONPATH=src .venv/bin/python -m stage2 evaluate --policy config/stage2_evaluation_policy_hackathon_v2.json --candidates <records.json> --output <evaluation.json> [--preflight --submission-csv <ranked.csv> --submission-audit <audit.json>]",
+    "verification": {
+      "stage2_tests": "55/55 passed",
+      "full_tests": "131/131 passed",
+      "compileall": "passed",
+      "pip_check": "passed",
+      "real_candidate_sequences_used": false,
+      "provider_or_network_calls": false
+    },
+    "independent_review": {
+      "status": "complete_ready",
+      "profile_path": ".devin/agents/stage2-implementation-reviewer.md",
+      "model": "deepseek-v4-pro-high",
+      "fresh_session_required": true,
+      "fresh_sessions_used": 2,
+      "review_method": "Two fresh non-interactive Devin CLI reviewer sessions. The built-in subagent launcher failed before review; the exact requested model was pinned explicitly for both CLI sessions.",
+      "initial_review_transcript": "artifacts/stage2/implementation-review/initial-review-session.json",
+      "final_review_transcript": "artifacts/stage2/implementation-review/final-review-session.json",
+      "final_verdict": "READY for offline integration; no unresolved correctness or evidence-integrity defects found.",
+      "review_evidence_limit": "Both reviews were static because non-interactive execution permission was unavailable. The parent independently ran all reported tests, compileall, pip check, and digest checks.",
+      "edit_permission": false,
+      "provider_or_network_permission": false,
+      "scope": "Correctness, edge cases, deterministic behavior, CSV and file safety, evidence labels, policy compliance, tests, and residual limitations"
+    },
+    "residual_limitations": [
+      "Evaluation JSON, submission CSV, and audit writes are individually atomic but not transactional as a multi-file group; an I/O failure can leave a partial set.",
+      "Unrecognized check states appear both in missing_checks and in the unknowns explanation; they are never counted as validation.",
+      "Recognized-state sets and the 50-row cap match the frozen policy but remain implementation constants and require review if a successor changes those policy values.",
+      "The standalone submission API expects evaluated candidate records with string candidate_id values; the CLI enforces this through evaluate_candidate.",
+      "There is no stage2 console-script entry in pyproject.toml; use PYTHONPATH=src .venv/bin/python -m stage2.",
+      "Sequence-only developability heuristics do not establish expression, exposure, aggregation, folding, binding, or removal of an in-alphabet purification tag."
+    ]
+  },
+  "static_real_data_integration": {
+    "status": "complete_evaluation_only",
+    "completed_utc": "2026-11-29T05:56:41Z",
+    "source_directory_read_only": "artifacts/stage2/gc-canary-fa020360/",
+    "source_status_at_declaration": "Two real ProteinMPNN sequences and two completed Chai analyses; source decision no_candidates_promoted. A5, reversed-sequence decoy, and binder-alone controls are unresolved.",
+    "output_directory": "artifacts/stage2/offline-evaluation/",
+    "verification": "60/60 Stage 2 tests and 136/136 full repository tests passed; compileall and pip check passed; every registered source digest and all output digests were independently rechecked after integration.",
+    "source_unchanged": true,
+    "submission_csv_created": false,
+    "control_results_used": false,
+    "evaluation_outcome": {
+      "candidate_count": 2,
+      "tier_counts": {"A_evaluated": 2},
+      "ipSAE_AB_min": {"gc_mpnn_001": 0.0, "gc_mpnn_002": 0.0},
+      "source_promoted_candidates": [],
+      "source_summary_status": "no_candidates_promoted",
+      "interpretation": "A_evaluated records evidence completeness only. Both complex and intended-epitope checks are weak, controls remain missing, and policy eligibility is not scientific promotion or binding evidence."
+    },
+    "outputs": {
+      "integration_summary": "artifacts/stage2/offline-evaluation/integration_summary.json",
+      "candidate_records": {
+        "path": "artifacts/stage2/offline-evaluation/candidate_records.json",
+        "sha256": "7aa31227a0ce34ea5789ca970815b181776892a6e2551237c896c266c83f4c29"
+      },
+      "control_matrix": {
+        "path": "artifacts/stage2/offline-evaluation/control_interpretation_matrix.json",
+        "sha256": "a9b572f5a864ed9547360c2018fd1af6584180b8a17b85a3627e2c85986fd888"
+      },
+      "evaluation": {
+        "path": "artifacts/stage2/offline-evaluation/evaluation.json",
+        "sha256": "d759dea4afddc7d5b7dca28f7be95b573a18bd6885c42043744485ada398a24a"
+      }
+    },
+    "integration_command": "PYTHONPATH=src .venv/bin/python -m stage2.real_integration --root . --run-dir artifacts/stage2/gc-canary-fa020360 --output-dir artifacts/stage2/offline-evaluation --policy config/stage2_evaluation_policy_hackathon_v2.json --target-config artifacts/stage1/audit-e293c149206e3e48/target_hackathon/target_config.json",
+    "limitations": [
+      "The adapter consumes the other agent's digest-verified analyses and does not independently recompute Chai metrics, interface coordinates, or model confidence.",
+      "A5, reversed-sequence decoy, and binder-alone outcomes remain unresolved; the matrix was built from request drafts without reading control outcomes.",
+      "No candidate is promoted or represented as experimentally validated binding, affinity, specificity, or neutralisation evidence."
+    ],
+    "forbidden_operations": [
+      "Provider or network calls",
+      "Editing source artifacts or control records",
+      "Reading control results as predeclared matrix inputs",
+      "Creating a real submission CSV or overriding the source no-promotion decision"
+    ]
+  },
+  "shared_workspace_rule": "The Git working tree contains active changes owned by the canary provider agent. The offline policy agent creates only its declared new files and leaves every pre-existing file and live artifact untouched.",
+  "completion_protocol": "Offline policy work returns DONE with new paths, observed test results, and limitations. Provider work continues under its existing approval and handoff. Neither workstream may report the other's outputs as its own."
+}
